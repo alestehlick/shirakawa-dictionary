@@ -12,5 +12,28 @@
     "exaggerated speech",
     "falsehood"
   ],
-  "explanation": "誕 is a phono-semantic character: the left side 言 signals speech, while the right side 延 serves as the phonetic, yielding the reading tan and the sense of something extended or drawn out. In archaic usage, as noted in the Shuowen, it meant “many words”—speech spun out grandly or beyond the facts—hence the nuances of exaggeration and deceit seen in compounds like 虚誕 and 妄誕. Its connection with birth in modern compounds such as 誕生 and 生誕 does not stem from the original sense of the graph, but from the classical context of the Book of Odes (Major Odes, “Sheng Min”), where the line 誕彌厥月，先生如達 describes a woman whose months are fulfilled and who gives birth gently, “like a lamb.” From that revered verse, 誕 came to be used in expressions relating to birth."
+  "explanation": "言 is speech and 延 supplies the sound. The early expression is extravagant speech, words enlarged beyond what can be believed. 誕 could thus mean to exaggerate or speak falsely.\n\nThe familiar sense of birth has a distinct history. In an old poem 誕 introduces a line describing a birth, with the force of ‘then’ or ‘indeed.’ Its repeated association with 生 gave rise to 誕生 and the use of 誕 for coming into the world.",
+  "sources": [
+    {
+      "title": "常用字解 · 誕 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16811287.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 誕",
+      "url": "https://kotobank.jp/word/%E8%AA%95-563591#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 149,
+    "selection_order": 75
+  }
 }

@@ -13,5 +13,28 @@
     "change",
     "easy"
   ],
-  "explanation": "In early forms, 易 combines 日 and 勿: Shirakawa takes the “sun” element as a gleaming jade, while 勿 traces the rays of light it emits. A related graph, 昜, depicts jade set on a stand and is the prototype of 陽, “sunlight.” Since jade’s radiance was believed to possess spiritual power that could transform things, 易 came to mean “to change,” and by extension “easy.” In usage, the sense “change” takes the on reading eki, and the sense “easy” takes i."
+  "explanation": "At the top of 易 the round form now written 日 is a jade. Below it 勿 shows the light issuing from it. Ritual use of the jewel drew on the power of its light to renew vitality and bring about a change.\n\n易 thus came to mean ‘change’ or ‘alter.’ The other sense is ease, what is readily done or lies comfortably within reach. In Japanese the reading *eki* belongs to change and *i* to ease.",
+  "sources": [
+    {
+      "title": "常用字解 · 易 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5097092.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 易",
+      "url": "https://kotobank.jp/word/%E6%98%93-36156#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 89,
+    "selection_order": 46
+  }
 }

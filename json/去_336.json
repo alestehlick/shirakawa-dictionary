@@ -14,5 +14,28 @@
     "to depart",
     "the past"
   ],
-  "explanation": "This character combines the frontal figure of a person standing with arms and legs outstretched (大) and an opened covenant vessel—a sacred container for written oaths—shown with its lid removed to mark the oath as invalid. In ancient trials by ordeal, disputants swore before the gods; when a claim proved false, the loser (the person, 大) was put to death and, together with the invalidated writing, cast away along with the opened vessel. From this ritual act arose the original sense “to throw away,” which then broadened to leaving a place—“to go away, depart”—and further to the idea of time passing, “the past.” Related characters preserve facets of this scene: 法 evokes casting off into water, and 却 the removal of the defeated person."
+  "explanation": "A person stands over a prayer vessel whose lid has been removed. In a trial by divine judgment the losing party's oath was void, and the uncovered vessel was discarded along with the person condemned by the judgment.\n\nThe first meaning is to remove or cast away. From removal comes leaving a place, and from leaving it behind comes the use for a time that has passed.",
+  "sources": [
+    {
+      "title": "常用字解 · 去 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9051501.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 去",
+      "url": "https://kotobank.jp/word/%E5%8E%BB-477522#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 146,
+    "selection_order": 72
+  }
 }

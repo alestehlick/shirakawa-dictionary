@@ -1,0 +1,33 @@
+{
+  "id": "U+5F17",
+  "kanji": "弗",
+  "on_readings_romaji": [
+    "futsu",
+    "hitsu"
+  ],
+  "kun_readings_romaji": [
+    "harau",
+    "arazu"
+  ],
+  "meanings": [
+    "not",
+    "clear away"
+  ],
+  "explanation": "Several upright lengths of wood are pulled together and bound with cord. Bent branches have to be twisted and drawn into the bundle.\n\nThis is the older image behind 弗, which also wrote the act of clearing or brushing away later assigned to 払. The form was borrowed very early to express negation. In classical prose it commonly goes before a verb to say that the action does not take place.",
+  "sources": [
+    {
+      "title": "字通 · 弗",
+      "url": "https://kotobank.jp/word/%E5%BC%97-586155#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 139,
+    "selection_order": 68
+  }
+}

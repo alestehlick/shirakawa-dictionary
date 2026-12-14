@@ -1,0 +1,33 @@
+{
+  "id": "U+4E4E",
+  "kanji": "乎",
+  "on_readings_romaji": [
+    "ko"
+  ],
+  "kun_readings_romaji": [
+    "yobu",
+    "ya",
+    "ka"
+  ],
+  "meanings": [
+    "question or exclamation particle",
+    "at or in"
+  ],
+  "explanation": "The old form shows loose tongues attached to a board that rattles when it is shaken. The sound was probably used in calling a god, and 乎 originally wrote the verb later distinguished as 呼.\n\nIt came to mark the voice in classical sentences, often in a question or exclamation. It can also connect a verb to a place or object, much as 於 does, or complete a description of a state.",
+  "sources": [
+    {
+      "title": "字通 · 乎",
+      "url": "https://kotobank.jp/word/%E4%B9%8E-493407#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 248,
+    "selection_order": 144
+  }
+}

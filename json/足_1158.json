@@ -16,5 +16,28 @@
     "to be sufficient",
     "to add"
   ],
-  "explanation": "A pictograph: the upper part sketches the lower leg with its knee joint, while the element below—originally the footprint form of 止—shows the foreleg. Rather than depicting the entire limb, the graph isolates the ashi, the foot, by combining the knee with the fore part of the leg. By contrast, 疋 draws the whole lower leg and, by extension, came to be used with the sense of “help,” often interchanged with 胥. From the concrete notion of the foot, 足 broadened to mean “to suffice, be worthy” and “to add, make up,” and it stands very close to 疋 both in form and in associated sounds and meanings."
+  "explanation": "At the top is the knee joint, while the lower sign 止 shows the end of the foot. Together they indicate the leg below the knee.\n\n足 also denotes the base of something, which stands as a foot does. A separate, very early use of related forms expresses sufficiency. In that sense 足 means to be enough, to fill a need, or to make up what is lacking.",
+  "sources": [
+    {
+      "title": "常用字解 · 足 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15298963.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 足",
+      "url": "https://kotobank.jp/word/%E8%B6%B3-25145#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 270,
+    "selection_order": 158
+  }
 }

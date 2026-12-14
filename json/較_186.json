@@ -12,5 +12,28 @@
     "to compare",
     "clear"
   ],
-  "explanation": "A phono-semantic compound: the vehicle radical evokes a chariot, while the phonetic element 交—originally shown as 爻, two crossed sticks—gives the sound and image. In early forms the graph pictured the crosspiece that juts from the front balustrade of a chariot, a bar one could lean over. From the idea of two bars set against and projecting past each other, the senses of setting things side by side to compare, and of making distinctions clear, naturally developed."
+  "explanation": "The earlier 䡈 joins 車 to 爻. The crossing strokes represent woodwork projecting forward from the side rests of a carriage. Two such rails could be built one above the other.\n\nThe paired timbers probably suggested laying things alongside each other to distinguish them. In the later form 交 supplies the sound, and ‘compare’ is the sense that has remained most familiar.",
+  "sources": [
+    {
+      "title": "常用字解 · 較 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8178942.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 較",
+      "url": "https://kotobank.jp/word/%E8%BC%83-460015#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 97,
+    "selection_order": 48
+  }
 }

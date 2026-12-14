@@ -17,5 +17,28 @@
     "to catch up",
     "to reach"
   ],
-  "explanation": "This character is a compound of the element written as 启 and the movement sign 辵. The former depicts sacrificial meat (shinniku) borne and offered in rites of prayer for victory at the army shrine or ancestral mausoleum as troops prepared to depart; expeditions proceeded with this consecrated offering held aloft. With 辵, “to walk, go,” the graph pictures advancing while bearing the sacrifice, and thus came to signify driving on in pursuit of a fleeing enemy. In later usage it broadened to the general senses of following up, catching up, and reaching."
+  "explanation": "𠂤 shows the sacrificial meat taken along when troops set out. 辶 gives the motion. The pursuing force goes out carrying the meat from the rite.\n\n追 first describes following an enemy and coming up with them. It widens to pursuing anyone or anything, catching up, or following after something already gone, as when remembering a person or a time.",
+  "sources": [
+    {
+      "title": "常用字解 · 追 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/19966881.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 追",
+      "url": "https://kotobank.jp/word/%E8%BF%BD-570170#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 332,
+    "selection_order": 195
+  }
 }

@@ -14,5 +14,28 @@
     "adjacent",
     "next to"
   ],
-  "explanation": "Bronze inscriptions already show 隣 as a compound of the left-hand boundary/ladder element and the right-hand 粦. In 粦, a large human figure (大) is set over splayed legs (舛), with dots marking fresh blood, depicting a crucified victim offered in sacrifice; by extension it evoked the eerie corpse-fire (onibi) that was believed to arise there. The left element is understood as the gods’ ladder by which deities ascend and descend. Placing a human offering before this divine ladder and letting the death-fire burn created a potent curse-barrier at the frontier with other tribes. Thus 隣 originally named a sacred boundary site guarded by such interdiction, and only later came to mean a neighboring place or being side by side. In this view, 隣 preserves the older form, while 鄰 is a later reshaping; adding the fire radical to 粦 gives 燐, the graph for the corpse-light."
+  "explanation": "阝 is the ladder for a god's descent. Early forms of 粦 show a person with limbs spread, with points of light around the body. A sacrifice at the foot of the ladder was believed to give off a ghostly fire.\n\nSuch a rite guarded a boundary, and 隣 first named a sacred place established there. From the situation of such sites at boundaries comes the sense of neighbouring or adjoining.",
+  "sources": [
+    {
+      "title": "常用字解 · 隣 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28403431.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 隣",
+      "url": "https://kotobank.jp/word/%E9%9A%A3-584300#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 287,
+    "selection_order": 170
+  }
 }

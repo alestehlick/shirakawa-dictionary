@@ -11,5 +11,28 @@
   "meanings": [
     "older sister"
   ],
-  "explanation": "姉 is a phonosemantic character: the element 女 signals a woman, while 市 serves as the phonetic that gives the on-reading shi. The earlier form was 姊. It belongs to a family of terms for elder women—alongside 姐 and 婆—that once marked rank and social roles among women, from a motherly figure to the matron who led female ritual attendants. Within this lineage of titles for senior women, 姉 came to denote the elder sister."
+  "explanation": "The older 姊 has 女 beside the sound sign 𠂔. Its ordinary sense is ‘elder sister.’ 姊 belongs to a group of forms used for women in different positions.\n\n姐 could refer to a mother, and 嬃 occurs in a title for a chief woman ritualist. They probably preserve a related vocabulary of rank and respect. That helps account for the older use of 姉 as an affectionate or respectful address beyond the literal family relationship.",
+  "sources": [
+    {
+      "title": "常用字解 · 姉 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12309838.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 姉",
+      "url": "https://kotobank.jp/word/%E5%A7%89-426247#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 21,
+    "selection_order": 10
+  }
 }

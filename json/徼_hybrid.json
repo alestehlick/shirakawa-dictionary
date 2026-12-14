@@ -1,0 +1,33 @@
+{
+  "id": "U+5FBC",
+  "kanji": "徼",
+  "on_readings_romaji": [
+    "kyō",
+    "yō"
+  ],
+  "kun_readings_romaji": [
+    "motomeru",
+    "toride"
+  ],
+  "meanings": [
+    "border or outpost",
+    "seek"
+  ],
+  "explanation": "彳 is the movement element. The sound-bearing 敫 depicts a blow dealt to an exposed corpse with a skull above it. At a frontier such a rite directed the dead person's power against threats from outside.\n\nThe border where it was performed gives 徼 its sense of an outer boundary or frontier post. Circling or watching that boundary is another use. The ritual appeal also gives rise to ‘seek,’ especially to seek divine help or protection.",
+  "sources": [
+    {
+      "title": "字通 · 徼",
+      "url": "https://kotobank.jp/word/%E5%BE%BC-2785916",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 40,
+    "selection_order": 19
+  }
+}

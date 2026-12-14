@@ -14,5 +14,28 @@
     "another",
     "elsewhere"
   ],
-  "explanation": "他 is a phono-semantic character: the person radical 亻 marks a human referent, while 它 provides the sound and the sense of “other.” In bronze inscriptions we find expressions like 也邦, “another country,” where 也/它 carry the meaning “other” or “elsewhere.” The Book of Odes (Yong, “Cypress Boat”) likewise uses 它 in a vow “till death I will have no other,” evoking the idea of a “second heart,” that is, duplicity. Building on this early use of 也 and 它 for “other” and “some other place,” 他 adopts 亻 with the phonetic 它 to write the notion of “another (person)” with precision."
+  "explanation": "亻 gives the reference to a person and 也 is the sound element in the current form. In early writing 也 and 它 could both write ‘other.’ The two signs had different pictures behind them, a water vessel and a snake.\n\n他 made the reference to someone else explicit. It now includes what belongs to another person, a different place, or whatever lies outside the matter in hand.",
+  "sources": [
+    {
+      "title": "常用字解 · 他 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15483154.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 他",
+      "url": "https://kotobank.jp/word/%E4%BB%96-556030#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 262,
+    "selection_order": 152
+  }
 }

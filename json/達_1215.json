@@ -15,5 +15,28 @@
     "pierce",
     "realize"
   ],
-  "explanation": "達 is a phono-semantic character. Its semantic side is the “walk/go” radical 辶, while its phonetic, read tatsu, is the ancient form 羍, a depiction of a lamb dropping at birth beneath the ewe’s hips, shown as 大. This lively image of a newborn slipping out swiftly and cleanly gives the character the core sense of unhindered movement. In the Book of Odes (Major Odes, Sheng Min), the line 先生如達, “Her first-born came forth like a lamb,” uses 達 to mean smoothly, without trouble. From this idea of proceeding without obstruction, the character came to mean to pass through and to pierce, and by extension to reach, arrive at, and ultimately to realize or become aware."
+  "explanation": "The sound sign takes its shape from a ewe seen from behind as a lamb slips out. The delivery is swift and free of obstruction.\n\nAdded 辶 takes that smooth motion into travel, giving the sense of getting through or reaching a goal. A message that reaches its hearer, an intention clearly conveyed, and a person thoroughly versed in a subject all retain the idea of a passage successfully made.",
+  "sources": [
+    {
+      "title": "常用字解 · 達 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16271010.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 達",
+      "url": "https://kotobank.jp/word/%E9%81%94-560856#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 192,
+    "selection_order": 106
+  }
 }

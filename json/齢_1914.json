@@ -13,5 +13,28 @@
     "age",
     "years of age"
   ],
-  "explanation": "In its original form 齡, this is a phono‑semantic compound: 令 supplies the sound and points to the on‑yomi rei, while 齒 “teeth” provides the meaning. Classical lexica gloss it simply as “years, age.” The choice of the tooth component reflects a familiar practice—one judges the age of animals like dogs or horses by the condition of their teeth—and in human life too, the early passage of years shows clearly in the sequence of teeth erupting and being shed. From this concrete index of time, the character came to signify a person’s years."
+  "explanation": "齡 combines teeth, 齒, with the sound sign 令. The age of an animal can be judged by the condition of its teeth. That visible measure of the years gives the graph its meaning ‘age.’ In compounds it can specify age at a particular stage, such as school age, or the number of years something living has attained.",
+  "sources": [
+    {
+      "title": "常用字解 · 齢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28667944.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 齢",
+      "url": "https://kotobank.jp/word/%E9%BD%A2-151212#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 172,
+    "selection_order": 91
+  }
 }

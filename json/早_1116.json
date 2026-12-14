@@ -18,5 +18,28 @@
     "young",
     "quick"
   ],
-  "explanation": "Shirakawa takes 早 as a loan graph whose original shape depicts the bowl of a spoon—the part used to scoop or scrape things up. When a handle is added, this base form yields the full character for spoon (匙). Because 早 shows that scooping, scraping tip, it alternates with 蚤 in early texts; Mencius, for example, writes 蚤起 for rise early. Although 早 is not used with the literal sense spoon, its sound was borrowed, and the character came to write ideas such as early, morning, and young."
+  "explanation": "The old outline is the bowl of a spoon. A related drawing with the handle extended is preserved in 是.\n\nThe spoon outline was borrowed for its sound to write ‘early,’ the sense in which 早 is familiar. It can refer to the early part of a day or of a life. It can also mark something done promptly or sooner than expected.",
+  "sources": [
+    {
+      "title": "常用字解 · 早 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15049877.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 早",
+      "url": "https://kotobank.jp/word/%E6%97%A9-510884#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 45,
+    "selection_order": 22
+  }
 }

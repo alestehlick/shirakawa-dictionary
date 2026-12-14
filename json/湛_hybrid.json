@@ -1,0 +1,35 @@
+{
+  "id": "U+6E5B",
+  "kanji": "湛",
+  "on_readings_romaji": [
+    "tan",
+    "chin",
+    "shin"
+  ],
+  "kun_readings_romaji": [
+    "shizumu",
+    "tanoshimu",
+    "fukeru"
+  ],
+  "meanings": [
+    "sink deep",
+    "be immersed"
+  ],
+  "explanation": "氵 sets the action in water and 甚 supplies the sound. 湛 is to sink or be deeply immersed.\n\nA bronze inscription uses it of a house sunk in hardship, applying the sense to something that has become thoroughly enveloped. With the related sense of indulging in something, the immersion can be pleasurable. It can also describe water in its settled, calm state.",
+  "sources": [
+    {
+      "title": "字通 · 湛",
+      "url": "https://kotobank.jp/word/%E6%B9%9B-2059428#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 222,
+    "selection_order": 126
+  }
+}

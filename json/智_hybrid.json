@@ -1,0 +1,32 @@
+{
+  "id": "U+667A",
+  "kanji": "智",
+  "on_readings_romaji": [
+    "chi"
+  ],
+  "kun_readings_romaji": [
+    "chie",
+    "satoi"
+  ],
+  "meanings": [
+    "wisdom",
+    "discernment"
+  ],
+  "explanation": "The early form combines an arrow and a shield, sacred objects used in giving an oath, with the vessel holding the pledge. A stroke showing the words inside makes the lower sign 曰. 智 is the discernment that comes of making the terms plain and abiding by them.\n\nIt often names wisdom or knowledge, where the related 知 commonly expresses the act of knowing. Early texts can also use 智 as a verb.",
+  "sources": [
+    {
+      "title": "字通 · 智",
+      "url": "https://kotobank.jp/word/%E6%99%BA-564904#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 187,
+    "selection_order": 101
+  }
+}

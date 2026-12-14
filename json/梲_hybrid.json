@@ -1,0 +1,39 @@
+{
+  "id": "U+68B2",
+  "kanji": "梲",
+  "on_readings_romaji": [
+    "setsu",
+    "tatsu"
+  ],
+  "kun_readings_romaji": [
+    "udachi"
+  ],
+  "meanings": [
+    "short upright above a beam",
+    "wooden staff"
+  ],
+  "explanation": "木 gives the material and 兌 supplies the sound, through its connection with the reading *setsu* of 説. 梲 has two old uses for pieces of wood.\n\nIt can be a staff carried in the hand, or the short upright set on top of a beam to support the structure above it. The second is the short post called *udachi* in Japanese. In chapter nine of the Tao Te Ching, some versions write 梲 where others write 銳.",
+  "sources": [
+    {
+      "title": "字通 · 梲",
+      "url": "https://kotobank.jp/word/%E3%81%9B%E3%81%A4%E3%81%9F%E3%81%A4%E3%81%86%E3%81%A0%E3%81%A1-2788296",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "Tao Te Ching · Chapter 9",
+      "url": "https://ctext.org/heshanggong/9/zh",
+      "work": "老子",
+      "scope": "Textual form 梲 only",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 312,
+    "selection_order": 181
+  }
+}

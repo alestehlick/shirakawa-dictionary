@@ -15,5 +15,28 @@
     "yet",
     "furthermore"
   ],
-  "explanation": "Shirakawa explains 尚 as a compound of 向 and 八. In early forms, 向 shows a ritual sai—a covenant vessel for written prayers—set at a window where light streams in as one worships the gods. The 八 marks the sign that appears and seems to hang in the air. Thus 尚 depicts the faint manifestation of a divine sign at that sacred moment. This epiphany, associated with a trance-like state during supplication, gave rise to senses such as to esteem and high, and by extension the adverbial uses still, yet, and furthermore."
+  "explanation": "向 depicts the window where daylight enters a house. A prayer vessel is set there to receive the god. The two strokes above it suggest the trace of divine presence gathering over the vessel.\n\nThe worshipper's wish to receive that presence gives the sense ‘hope for’ or ‘pray for,’ and the god is held high in reverence. 尚 also came to express continuance or addition, ‘still’ or ‘further.’",
+  "sources": [
+    {
+      "title": "常用字解 · 尚 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13455834.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 尚",
+      "url": "https://kotobank.jp/word/%E5%B0%9A-530378#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 148,
+    "selection_order": 74
+  }
 }

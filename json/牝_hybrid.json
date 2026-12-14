@@ -1,0 +1,32 @@
+{
+  "id": "U+725D",
+  "kanji": "牝",
+  "on_readings_romaji": [
+    "hin",
+    "bin"
+  ],
+  "kun_readings_romaji": [
+    "mesu",
+    "men"
+  ],
+  "meanings": [
+    "female animal"
+  ],
+  "explanation": "牛 puts the word among domesticated animals. 匕 gives the sound and stood for the female in early writing, where the sex could already be marked beside cattle or sheep. 牝 usually names the female of a beast.\n\nThe distinction also extends to yin and to the hollow part of an object such as a lock. In ‘mysterious female’ (玄牝), the word belongs to this wider language of generative yin.",
+  "sources": [
+    {
+      "title": "字通 · 牝",
+      "url": "https://kotobank.jp/word/%E7%89%9D-614493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 271,
+    "selection_order": 159
+  }
+}

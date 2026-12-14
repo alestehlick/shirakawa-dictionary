@@ -13,5 +13,28 @@
     "emperor",
     "heavenly deity"
   ],
-  "explanation": "This character began as a pictograph of a grand ritual altar—a sturdy, elevated stand on which food and wine were set out as offerings to the gods. Whereas 示 shows an ordinary altar, here the cross-legs are firmly braced to signify the great altar reserved for the highest powers of heaven. Originally, 帝 named the deity worshiped at that great altar: the amatsukami, a nature god, with 上帝—the Supreme Deity—at the pinnacle. Bronze inscriptions depict ancestral spirits dwelling in heaven, attending at the left and right of this Supreme Deity. The state sacrifice in honor of 帝 was called 禘. From the same ritual sphere arise related graphs, such as 啻 (the proto-form of 嫡), created by adding a covenant vessel in which recited prayers were placed; 商 and 嫡 thus point to those socially entitled to conduct worship of the heavenly god. In later usage, 帝 came to designate the emperor, the Son of Heaven."
+  "explanation": "The old graph shows a tall altar with crossed legs fastened where they meet. It held the food and wine offered to the highest ancestor worshipped in heaven. From the rite and its equipment the name passed to the ancestral power itself.\n\nThe closely related 啇 adds a prayer vessel and belongs to the language of the direct line entitled to serve that ancestor. The title 帝 later designated a sovereign or emperor.",
+  "sources": [
+    {
+      "title": "常用字解 · 帝 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20313969.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 帝",
+      "url": "https://kotobank.jp/word/%E5%B8%9D-556235#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 231,
+    "selection_order": 131
+  }
 }

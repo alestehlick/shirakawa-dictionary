@@ -1,0 +1,32 @@
+{
+  "id": "U+6590",
+  "kanji": "斐",
+  "on_readings_romaji": [
+    "hi"
+  ],
+  "kun_readings_romaji": [
+    "utsukushii",
+    "ayaaru"
+  ],
+  "meanings": [
+    "beautiful pattern",
+    "finely accomplished"
+  ],
+  "explanation": "The sound sign 非 pictures a fine comb with teeth in ordered rows on both sides. Below it, 文 supplies the idea of pattern or ornament.\n\n斐 describes markings whose arrangement stands out clearly and beautifully. The image can be applied to a cultivated person or accomplished writing. What draws notice in that use is the same distinctness and finish that makes a pattern worth admiring.",
+  "sources": [
+    {
+      "title": "字通 · 斐",
+      "url": "https://kotobank.jp/word/%E6%96%90-607578#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 34,
+    "selection_order": 16
+  }
+}

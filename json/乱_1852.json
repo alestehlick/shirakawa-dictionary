@@ -14,5 +14,28 @@
     "to be disordered",
     "to set in order"
   ],
-  "explanation": "The original form is 亂. It depicts thread (yo) wound on a reel (kei), with the strands in a tangle. Hands are shown above and below (爪 and 又, both archaic hand forms) working to tease the knots apart, and a bone spatula (乙) serves as the tool used to loosen and straighten the threads. From this graphic scene the character expressed both the state of being in disorder and the deliberate act of restoring order. The later vulgar form 乱 became the standard, and it now stands for 亂 with both senses."
+  "explanation": "In the older 亂, 𤔔 depicts two hands at tangled thread on a frame. The slender 乙 is a bone tool used to separate the strands.\n\nThe tangle by itself gave ‘be in disorder,’ and working it out with the tool gave ‘put in order.’ The complete character eventually took on the meaning of the tangled-thread sign as well. Modern 乱 chiefly preserves that sense of disorder and of throwing something into it.",
+  "sources": [
+    {
+      "title": "常用字解 · 乱 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/27582239.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 乱",
+      "url": "https://kotobank.jp/word/%E4%B9%B1-138779#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 169,
+    "selection_order": 89
+  }
 }

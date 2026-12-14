@@ -1,0 +1,33 @@
+{
+  "id": "U+548E",
+  "kanji": "咎",
+  "on_readings_romaji": [
+    "kyū",
+    "kō"
+  ],
+  "kun_readings_romaji": [
+    "toga",
+    "soshiru"
+  ],
+  "meanings": [
+    "fault or blame",
+    "punishment"
+  ],
+  "explanation": "各 shows a descending foot above a vessel holding a prayer. In 咎 a person is added to the figure. The prayer calls a god down to bring punishment upon someone, and 咎 names the misfortune or penalty that falls on that person.\n\nFrom incurring punishment comes being at fault. The word can also mean to blame, rebuke, or call someone to account for what happened.",
+  "sources": [
+    {
+      "title": "字通 · 咎",
+      "url": "https://kotobank.jp/word/%E5%92%8E-476552#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 329,
+    "selection_order": 193
+  }
+}

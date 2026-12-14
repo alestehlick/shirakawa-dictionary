@@ -13,5 +13,28 @@
     "yet",
     "moreover"
   ],
-  "explanation": "This is a phono-semantic character built on 酋 as the phonetic, which signals the on-reading yuu and originally referred to ritual liquor offered to the gods. The earliest form of the graph is written 猶, but in bronze inscriptions it often appears as 猷, depicting a dog offered together with libations—an image of worship and divination to seek the gods’ will. Hence in the Zong Zhou Zhong inscription we find 朕猷, “my plan,” where the word denotes a plan or stratagem derived from divine consultation. Over time the two graphs were interchanged and then differentiated: 猷 came to be used specifically for ‘plan/stratagem,’ while 猶, in association with 由, developed adverbial senses such as ‘still, yet, moreover,’ and, through association with 誘, it could also shade into meanings like ‘to entice or delude.’"
+  "explanation": "酋 has the shape of a vessel for aged wine. In early 猷 the wine and a sacrificial dog are offered in order to consult the god before deciding what to do. 猷 came to keep the sense ‘plan’ or ‘counsel.’ The same elements in reverse order form 猶, which has been used for certain animals and, by borrowing, for ‘still’ or ‘as though.’ In ‘hesitation’ (猶予) it is the lingering before a decision that matters.",
+  "sources": [
+    {
+      "title": "常用字解 · 猶 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26877712.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 猶",
+      "url": "https://kotobank.jp/word/%E7%8C%B6-587468#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 242,
+    "selection_order": 139
+  }
 }

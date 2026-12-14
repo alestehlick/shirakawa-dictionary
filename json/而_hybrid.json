@@ -1,0 +1,31 @@
+{
+  "id": "U+800C",
+  "kanji": "而",
+  "on_readings_romaji": [
+    "ji"
+  ],
+  "kun_readings_romaji": [
+    "shikōshite"
+  ],
+  "meanings": [
+    "and then",
+    "yet"
+  ],
+  "explanation": "The old drawing shows a person from the front with the hair cut and left unbound. It represents the appearance of a woman ritualist who prayed for rain. The shape remains visible in 需, where it is placed beneath the rain being sought.\n\nClassical 而 was borrowed for its sound as a connecting word. It may carry an action forward as ‘and then’ or turn it as ‘yet.’ The relation between the clauses determines the reading.",
+  "sources": [
+    {
+      "title": "字通 · 而",
+      "url": "https://kotobank.jp/word/%E8%80%8C-515310#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 52,
+    "selection_order": 24
+  }
+}

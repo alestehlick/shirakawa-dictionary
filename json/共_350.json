@@ -16,5 +16,28 @@
     "to share",
     "all"
   ],
-  "explanation": "共 goes back to a figure of two hands set side by side, built on the hand-sign 廾, showing both hands holding up various offerings. In early forms it depicts those hands respectfully raising a ritual implement used in divine ceremonies, an image that gives the character a tone of reverent restraint and deference—senses that later nourish the character 恭. From the fact that the act is performed with left and right hands together, the meaning “together, in common” naturally arises. The same two-handed offering stance also stands behind 供, “to offer, to provide.”"
+  "explanation": "Two hands rise together to present an object, probably a vessel used in a rite. Holding the offering reverently gives the sense later distinguished as 恭.\n\nPresenting it is the action carried forward in 供. With the two hands acting as one, 共 also comes to mean ‘together’ or ‘in common.’",
+  "sources": [
+    {
+      "title": "常用字解 · 共 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9241560.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 共",
+      "url": "https://kotobank.jp/word/%E5%85%B1-477596#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 59,
+    "selection_order": 30
+  }
 }

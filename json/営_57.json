@@ -14,5 +14,28 @@
     "to engage in",
     "camp"
   ],
-  "explanation": "Originally written 營, this is a phono-semantic character. In early forms the upper element depicts a safeguard fire kept burning before military quarters or the palace as a protective signal, while the lower part, shaped like 呂, stacks two square 口 to suggest the floor plan of barracks or palace rooms. From the scene of strenuous activity and organized effort in such settings, the character came to mean to conduct, manage, and carry on affairs. The phonetic element provides the on-reading ei."
+  "explanation": "營 places fire above adjoining buildings, represented below by 呂. The fires are torches or watchfires set around a camp or palace to guard it. The graph can name the encampment or the buildings themselves and the act of setting them up.\n\nIt also came to mean attending to the work that keeps such an establishment running. The everyday sense of conducting a business retains that use.",
+  "sources": [
+    {
+      "title": "常用字解 · 営 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5068720.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 営",
+      "url": "https://kotobank.jp/word/%E5%96%B6-442941#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 334,
+    "selection_order": 197
+  }
 }

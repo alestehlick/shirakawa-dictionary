@@ -17,5 +17,28 @@
     "source",
     "support"
   ],
-  "explanation": "根 is a phono-semantic character: 木 “tree” gives the semantic field, while 艮 supplies both sound (kon) and image. 艮 shows an eye above a figure turning back—the baleful, curse-like gaze that makes one retreat—so it carries the sense of being checked or unable to advance. Joined with 木, it originally evoked a compacted, hardened patch of ground where a tree’s roots cannot easily penetrate. From this concrete scene the character came to mean the root itself; and because the root is what allows a tree to grow large, 根 naturally extended to the underlying basis or foundation of things—the supporting or authoritative ground upon which something rests."
+  "explanation": "The sound sign 艮 shows a figure checked by a dangerous eye. Being held back or hemmed in suggests the knotting and thickening of roots where they cannot extend freely.\n\nWith 木, 根 is the firm mass that anchors a plant and sustains its growth. Its wider uses name the basis of a thing, the place where it takes hold, or the source from which an effect develops.",
+  "sources": [
+    {
+      "title": "常用字解 · 根 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11369075.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 根",
+      "url": "https://kotobank.jp/word/%E6%A0%B9-7021#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 273,
+    "selection_order": 160
+  }
 }

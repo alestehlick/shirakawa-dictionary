@@ -15,5 +15,28 @@
     "to proceed",
     "finally, at last"
   ],
-  "explanation": "A phono-semantic character: the walk/road element (辵) indicates movement along a path, while the accompanying component depicts a spiritually potent animal used in divination. Originally, it referred to divining with such an animal to determine whether to continue an undertaking while on the road, and then proceeding on that basis. From this, 遂 came to mean to keep on and bring something to completion—hence senses like “to do, to accomplish” and “to carry through”—and, through usage in compounds such as 遂行 (carrying a matter through to the end), it also developed the adverbial sense “finally, at last” (tsui ni). A related graph, 術, shows divination performed at a crossroads using the potent 朮 plant."
+  "explanation": "㒸 depicts an animal associated with spiritual power, with its ears hanging down. Such an animal was offered when consulting the gods about whether to continue a journey or military action.\n\nThe addition of 辶 puts the divination on the road. After the decision, proceeding on the course and carrying it through give the senses ‘accomplish’ and ‘finally.’",
+  "sources": [
+    {
+      "title": "常用字解 · 遂 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14140902.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 遂",
+      "url": "https://kotobank.jp/word/%E9%81%82-539453#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 330,
+    "selection_order": 194
+  }
 }

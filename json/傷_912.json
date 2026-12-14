@@ -16,5 +16,28 @@
     "to hurt",
     "to injure"
   ],
-  "explanation": "Shirakawa reads 傷 as a phono-semantic character: the person radical 亻 sets the sphere of human affairs, while the right-hand element 昜 serves as the phonetic and preserves the imagery of 易. In that older form, a sacred jade is set on a stand with its radiance streaming downward, evoking the tamafuri rite that stirs the spirit and enriches human vitality. 昜, however, shows that force being covered from above—an obstruction of the rite—and thus signifies a weakening or depletion of human energy. Joined to the person element, it describes a state in which a person’s vitality is impeded or harmed. From this it comes to mean not only bodily wounds but also injuries of the heart—hurt, aching, grief, and sorrow."
+  "explanation": "The sound-bearing part covers 昜 from above. In 昜 a jade on a stand sends its light downward. The jade was used in a rite meant to renew a person's vital force.\n\nCovering it cuts off that power and spoils the rite. With 亻 added, the harm falls on a person. 傷 came to name a wound or the act of inflicting it, and can also describe the pain that an injury or sorrow leaves behind.",
+  "sources": [
+    {
+      "title": "常用字解 · 傷 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13594628.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 傷",
+      "url": "https://kotobank.jp/word/%E5%82%B7-473885#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 25,
+    "selection_order": 11
+  }
 }

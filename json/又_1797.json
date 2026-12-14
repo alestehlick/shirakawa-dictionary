@@ -13,5 +13,28 @@
     "again",
     "also"
   ],
-  "explanation": "This character began as a pictograph of a right hand with its fingers extended, and in that sense it was the original graph later differentiated as 右 “right.” In oracle-bone and bronze inscriptions it often functions with the sense of “to have, to exist,” a usage that aligns with 有. Over time its everyday meanings shifted toward “again” and “twice,” and it could also convey the idea of “to help.” Once 右 was established for the specific meaning “right,” this graph carried the newer senses, while its counterpart for the left hand was the form ナ, which became the basis of 左."
+  "explanation": "A right hand with fingers extended supplies the old shape of 又. The same hand appears in 右, where it holds a vessel containing a prayer. 又 is frequent as a hand in other characters.\n\nUsed by itself it later came to mean ‘again,’ ‘further,’ or ‘also,’ and it once wrote the act of helping or supporting as well. These uses took over as 右 became the usual character for the direction.",
+  "sources": [
+    {
+      "title": "常用字解 · 又 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26741581.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 又",
+      "url": "https://kotobank.jp/word/%E5%8F%88-634425#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 60,
+    "selection_order": 31
+  }
 }

@@ -1,0 +1,33 @@
+{
+  "id": "U+9B44",
+  "kanji": "魄",
+  "on_readings_romaji": [
+    "haku"
+  ],
+  "kun_readings_romaji": [
+    "tamashii",
+    "karada",
+    "shiroi"
+  ],
+  "meanings": [
+    "bodily soul",
+    "pale part of the moon"
+  ],
+  "explanation": "白 gives the sound and pictures a skull from which vital force has departed. With 鬼, 魄 denotes the earthly aspect of the spirit associated with the body. At death, this aspect was thought to return to the ground while 魂 rose to heaven.\n\n魄 also writes the pale, lightless part of the moon in old accounts of its phases. The lunar use shares the idea of lost brightness with the old graph 覇.",
+  "sources": [
+    {
+      "title": "字通 · 魄",
+      "url": "https://kotobank.jp/word/%E9%AD%84-600028#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 336,
+    "selection_order": 199
+  }
+}

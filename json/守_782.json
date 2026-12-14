@@ -14,5 +14,28 @@
     "to protect",
     "to guard"
   ],
-  "explanation": "This character combines 宀, the roofline of an ancestral shrine or other important building, with 寸. In bronze forms the lower part shifts into a hand (又) grasping a shield, so the whole graph pictures the act of defending a revered structure. Bronze inscriptions even record phrases such as “guarded together with the you-official (友官),” showing 守 as the concrete act of protection. From this image it broadened to the general sense of protecting and guarding."
+  "explanation": "宀 is the roof of a shrine. In some bronze forms the lower hand holds a shield, giving a clear picture of someone defending the building. 守 extends from keeping watch over the sacred place to guarding a post or territory.\n\nThe act of keeping something safe can also be inward. The word is used for holding to a pledge, preserving a principle, or observing a rule.",
+  "sources": [
+    {
+      "title": "常用字解 · 守 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12858866.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 守",
+      "url": "https://kotobank.jp/word/%E5%AE%88-76658#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 263,
+    "selection_order": 153
+  }
 }

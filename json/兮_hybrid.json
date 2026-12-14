@@ -1,0 +1,30 @@
+{
+  "id": "U+516E",
+  "kanji": "兮",
+  "on_readings_romaji": [
+    "kei"
+  ],
+  "kun_readings_romaji": [
+    "ya"
+  ],
+  "meanings": [
+    "exclamation or pause in verse"
+  ],
+  "explanation": "The old figure is a wooden clapper with two loose tongues that rattle when shaken. It may have been used to mark the beginning or end of a musical passage.\n\nIn verse 兮 often works as a mark of voice or rhythm at a break in the line. It can draw out an exclamation or give emphasis to what precedes it. Some versions of the Tao Te Ching use the related 乎 in its place.",
+  "sources": [
+    {
+      "title": "字通 · 兮",
+      "url": "https://kotobank.jp/word/%E5%85%AE-2786113",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 205,
+    "selection_order": 115
+  }
+}

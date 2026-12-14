@@ -13,5 +13,28 @@
     "wrong",
     "to be contrary to"
   ],
-  "explanation": "This character began as a pictograph of a fine-toothed comb, its teeth aligned to left and right; in antiquity it was called hiyo (written 非余). Its later use to mean “not” (arazu) is a phonetic loan based on its sound. From the sense of denial it came to mark what runs counter to accepted norms and institutions, as seen in compounds like hido (injustice), hiho (illegality), and hirei (discourtesy), and by extension it conveys “to be contrary to,” “to oppose,” or “to be off target.” The graph 匪 was also used at times in place of 非 to write this negative sense."
+  "explanation": "The early figure is a fine comb, its small teeth set in rows on both sides. Bronze inscriptions record such a comb among gifts bestowed on a recipient.\n\nThe figure was also borrowed for its sound to write a negative, ‘is not.’ 非 could carry a stronger sense than an ordinary negative. It marks something that runs against what is right or expected, and so came to mean ‘oppose,’ ‘find fault with,’ and ‘wrong.’",
+  "sources": [
+    {
+      "title": "常用字解 · 非 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23702958.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 非",
+      "url": "https://kotobank.jp/word/%E9%9D%9E-607539#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 6,
+    "selection_order": 3
+  }
 }

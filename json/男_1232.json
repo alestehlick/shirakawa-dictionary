@@ -13,5 +13,28 @@
     "male",
     "man"
   ],
-  "explanation": "Shirakawa reads 男 as a compound of 田, the cultivated field, and 力, which in early forms depicts a plow. The pairing vividly evokes the act of working the land—ploughing and cultivation—and originally pointed to the person who managed agricultural fields. From this base it generalized to mean a man, and in later usage it also served to write the lowest of the five noble ranks (公・侯・伯・子・男), the title now rendered as “baron” in 男爵. In classical poetry, the character 士 often appears for the upright “man” of the warrior class, standing alongside 男’s agricultural and social nuances."
+  "explanation": "田 is the field and 力 is the plough worked in it. The combination represents the work of cultivation and originally named someone charged with managing farmland.\n\nBronze inscriptions can use 男 for such a rank, and it later became one of the five titles of nobility. The ordinary use for a man, boy, or son became established alongside 女.",
+  "sources": [
+    {
+      "title": "常用字解 · 男 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16959546.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 男",
+      "url": "https://kotobank.jp/word/%E7%94%B7-448348#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 216,
+    "selection_order": 121
+  }
 }

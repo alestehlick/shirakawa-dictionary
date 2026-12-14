@@ -13,5 +13,28 @@
     "age",
     "years old"
   ],
-  "explanation": "In its oldest form, this character centers on the broadax element (戊). Later hands added the shapes of footprints (止) above and below the blade, which in the present form appear as 止 at the top and 少 below, together forming 歩 (步) alongside the ax. Originally, 歳 was the name of a ritual in which meat cut with a broadax was offered in worship. Because this ceremony was held once a year, it became a marker of the annual cycle, and the character came to mean “year” or “one year.” Historically, it served as the year-counting term in the Xia dynasty, was replaced by 祀 in the Yin (Shang), and by 年 in the Zhou."
+  "explanation": "An axe, 戉, is the starting figure. It was used to cut up the meat for a sacrifice, and the axe itself could write the name of that rite. Later forms add the footprints of 歩 near the blade.\n\nThe sacrifice was probably a major observance held once a year. Counting from one observance to the next gives the sense ‘year,’ which in turn gives a measure of someone's age.",
+  "sources": [
+    {
+      "title": "常用字解 · 歳 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11622211.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 歳",
+      "url": "https://kotobank.jp/word/%E6%AD%B3-507098#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 188,
+    "selection_order": 102
+  }
 }

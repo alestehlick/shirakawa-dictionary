@@ -17,5 +17,28 @@
     "to work hard",
     "service"
   ],
-  "explanation": "A phono-semantic compound, 勤 sets 堇 as the sound marker for kin while drawing on its stark imagery: an ancient shaman, bearing a ritual covenant vessel for petitions on the head, hands crossed and bound, a figure tied to ceremonies seeking rain in famine. The accompanying 力 is taken as the outline of a plow (耒), the implement of cultivation. Together they evoke exertion in the fields to stave off hunger, and from this scene the character comes to mean to strive and apply oneself in service—working diligently, being fit for duty, and making sustained effort."
+  "explanation": "堇 shows a ritualist bound before a fire in a rite held during famine to seek rain. 力 is the plough. With the plough added, the effort falls on the work of the fields and the need to avert hunger.\n\nThe urgency of that work gives 勤 the sense of labouring diligently. It extends to attending to a duty, serving in a post, and devoting steady effort to an undertaking.",
+  "sources": [
+    {
+      "title": "常用字解 · 勤 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9599653.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 勤",
+      "url": "https://kotobank.jp/word/%E5%8B%A4-480716#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 278,
+    "selection_order": 164
+  }
 }

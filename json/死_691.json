@@ -12,5 +12,28 @@
     "death",
     "to die"
   ],
-  "explanation": "A compound graph combining 歹 and 人/匕. In early forms, 歹 was written as 肖, a depiction of the remaining upper bones of a corpse. In ancient practice, bodies were first left in the brush; once the flesh had withered, the bones were gathered and buried—this is the original sense of 葬, and the later “double funeral” (複葬) reflects that rite. The character shows a person bowed in reverent mourning before the collected, abandoned bones, and from this funerary scene it came to mean death and to die."
+  "explanation": "One side shows the bones remaining from a body and the other shows a person kneeling to mourn them. The burial practice behind the graph involved waiting for the body to weather, then gathering and burying the bones.\n\n死 depicts the act of mourning those remains. It came to mean death, dying, or bringing a life to its end, and can also describe something that has withered or ceased to function.",
+  "sources": [
+    {
+      "title": "常用字解 · 死 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12222149.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 死",
+      "url": "https://kotobank.jp/word/%E6%AD%BB-71667#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 269,
+    "selection_order": 157
+  }
 }

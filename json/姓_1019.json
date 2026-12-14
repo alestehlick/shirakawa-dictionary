@@ -15,5 +15,28 @@
     "family name",
     "clan name"
   ],
-  "explanation": "A phono-semantic character: 女 supplies the semantic ground of kinship—originally suggesting groups traced through the maternal line—while 生, the picture of a sprouting plant, provides the sound sei and the idea of birth. 姓 thus names those “born of the same blood,” a lineage or kin group. As such blood ties broadened, they formed larger associations that shared a common surname. In Zhou times, for example, the royal house bore the 姬 (Ji) surname. Shirakawa also distinguishes 姓 from 氏: 氏 depicts the knife used to carve sacrificial meat and denotes those who participate together in the communal rituals and feasts after ancestor worship, whereas 姓 marks a group united by descent from the same ancestors. This sense of 姓 is not the same as the ancient Japanese kabane system."
+  "explanation": "女 is paired with 生, the sound sign, which depicts a shoot coming up and carries the idea of birth. 姓 concerns the group to which a person belongs by birth.\n\nOld accounts sometimes express a lineage's origin as the story of a mother giving birth through contact with heaven. The birth connection gives the senses of blood kin, a lineage, and the family name that identifies it.",
+  "sources": [
+    {
+      "title": "常用字解 · 姓 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14245808.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 姓",
+      "url": "https://kotobank.jp/word/%E5%A7%93-46080#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 240,
+    "selection_order": 138
+  }
 }

@@ -18,5 +18,28 @@
     "to spread",
     "biography"
   ],
-  "explanation": "Shirakawa traces this character to the older form 傳, composed of the person element and 專. In 專 he sees an object packed into a bag and pounded by a hand until it becomes a compact, rounded bundle. When set beside the person, the graph depicts someone bearing that bundle on the back, giving the sense of carrying something to another person. From this concrete image arise the meanings to convey and teach, to hand down to later generations, to send on, and to spread, which also underlie its use for a biography."
+  "explanation": "In 傳 a person carries what 專 depicts. The lower hand of 專 packs the contents of a sack into a rounded load that can be taken on the back.\n\nCarrying something onward to someone else gives the first sense of ‘transmit.’ A message, a teaching, or an account of a life can be carried onward in the same way. In 伝 the elaborate carrying sign has been simplified to 云.",
+  "sources": [
+    {
+      "title": "常用字解 · 伝 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20934786.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 伝",
+      "url": "https://kotobank.jp/word/%E4%BC%9D-572022#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 130,
+    "selection_order": 63
+  }
 }

@@ -1,0 +1,32 @@
+{
+  "id": "U+9A55",
+  "kanji": "驕",
+  "on_readings_romaji": [
+    "kyō"
+  ],
+  "kun_readings_romaji": [
+    "ogoru",
+    "takaburu"
+  ],
+  "meanings": [
+    "be arrogant",
+    "unruly horse"
+  ],
+  "explanation": "馬 gives the horse, and 喬 supplies the sound. 喬 itself shows a sacred marker raised on a high structure to invite the god.\n\nAn early meaning of 驕 was a tall horse or a powerful, unruly wild one. The unrestrained force of such an animal, along with the loftiness associated with 喬, passes into the sense of carrying oneself above others, giving pride, arrogance, and contempt.",
+  "sources": [
+    {
+      "title": "字通 · 驕",
+      "url": "https://kotobank.jp/word/%E9%A9%95-477642#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 325,
+    "selection_order": 189
+  }
+}

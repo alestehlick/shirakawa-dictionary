@@ -1,0 +1,34 @@
+{
+  "id": "U+63E3",
+  "kanji": "揣",
+  "on_readings_romaji": [
+    "shi",
+    "sui",
+    "ta",
+    "tan"
+  ],
+  "kun_readings_romaji": [
+    "hakaru"
+  ],
+  "meanings": [
+    "gauge",
+    "estimate"
+  ],
+  "explanation": "The sound sign 耑 probably shows a long-haired ritualist sitting upright. Someone sought an estimate of what was going to happen through such a person.\n\n揣 comes to mean testing or gauging something, including estimating its extent or another person's intention. In classical writing, what is being measured may have to be inferred from small signs or estimated before anything can be observed directly.",
+  "sources": [
+    {
+      "title": "字通 · 揣",
+      "url": "https://kotobank.jp/word/%E6%8F%A3-2787224",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 310,
+    "selection_order": 179
+  }
+}

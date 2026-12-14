@@ -14,5 +14,28 @@
     "beautiful",
     "good"
   ],
-  "explanation": "In the ancient script, 美 is a pictograph of a sheep shown in its complete, harmonious form. The upper part renders the animal from the front—its head and horns—while the lower element, written as 大, evokes the hindquarters: the stance associated with a ewe’s hips and the way a newborn lamb drops down at birth. Together they depict the sheep from horns to hind legs, and thus name the beauty of a fully grown, well-formed animal. In ritual practice, a sacrificial sheep had to be flawless; the same ideal appears in 義, which combines 羊 with 我 (a saw) to signify something perfectly sound and correct. From this image of a beautiful, perfect sheep, 美 came to mean “beautiful” in general, and by extension “good” and praiseworthy."
+  "explanation": "The whole figure is a sheep, from horns to feet. The part shaped like 大 at the bottom shows the hindquarters of the ewe.\n\nThe appearance of a mature animal could be admired, and an animal chosen for sacrifice was praised for its excellence. 美 extends that praise to whatever is beautiful or fine.",
+  "sources": [
+    {
+      "title": "常用字解 · 美 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23836452.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 美",
+      "url": "https://kotobank.jp/word/%E7%BE%8E-118751#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 71,
+    "selection_order": 37
+  }
 }

@@ -12,5 +12,28 @@
     "humaneness",
     "compassion"
   ],
-  "explanation": "Shirakawa sees 仁 as a compound built from the person graph (人) set over a small two-stroke element that originally depicted a mat. In early forms, it shows a person seated on a warm mat, an image that evokes gentle warmth and composure. From this picture arose senses such as being warmhearted and calming, which naturally broadened into tenderness and mercy. Over time, this concrete image of a warmed, composed person was abstracted into the high ideal of benevolence that Confucianism calls ren."
+  "explanation": "In early forms a seated person has two short strokes near the waist. They probably show the mat laid out for sitting or resting.\n\nThe warmth and ease of a person settled on that mat gave a concrete beginning to the sense of being at ease with others. 仁 came to refer to affectionate regard, compassion, and the virtue of treating others humanely.",
+  "sources": [
+    {
+      "title": "常用字解 · 仁 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14030490.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 仁",
+      "url": "https://kotobank.jp/word/%E4%BB%81-81299#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 233,
+    "selection_order": 133
+  }
 }

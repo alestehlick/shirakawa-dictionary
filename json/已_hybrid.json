@@ -1,0 +1,32 @@
+{
+  "id": "U+5DF2",
+  "kanji": "已",
+  "on_readings_romaji": [
+    "i"
+  ],
+  "kun_readings_romaji": [
+    "yamu",
+    "sude ni"
+  ],
+  "meanings": [
+    "cease",
+    "already"
+  ],
+  "explanation": "The early outline represents a plough, a use taken over by 耜. Some early instances of the shape are read as 以.\n\nThe familiar senses of 已 were written with the old form by sound borrowing. As a verb it can mark a process coming to an end, so it means ‘cease’ or ‘be over.’ As an adverb it marks something as already the case, and at the end of a clause it can limit the statement to ‘that is all.’",
+  "sources": [
+    {
+      "title": "字通 · 已",
+      "url": "https://kotobank.jp/word/%E5%B7%B2-429902#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 78,
+    "selection_order": 42
+  }
+}

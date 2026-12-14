@@ -17,5 +17,28 @@
     "to be mistaken for",
     "to mix with"
   ],
-  "explanation": "紛 is a phono-semantic character: the thread element evokes strands, while 分 serves as the phonetic, giving the on reading fun and originally expressing the idea of cutting or dividing. The character pictures many threads in disorder, snarled and entangled. From this image it came to signify a state of things being out of order, getting tangled, mixing with others and being mistaken for them, and by extension the acts of diverting or confusing."
+  "explanation": "分 supplies the sound and suggests things parted into many strands. With 糸, the picture is of threads scattered and tangled together.\n\n紛 describes a tangle or a mixture in which the separate strands are hard to follow. Applied to people and affairs it gives confusion and disputes, as in ‘conflict’ (紛争). It can also describe things coming thick and fast.",
+  "sources": [
+    {
+      "title": "常用字解 · 紛 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24604471.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 紛",
+      "url": "https://kotobank.jp/word/%E7%B4%9B-622915#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 217,
+    "selection_order": 122
+  }
 }

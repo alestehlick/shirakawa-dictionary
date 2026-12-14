@@ -1,0 +1,34 @@
+{
+  "id": "U+65BC",
+  "kanji": "於",
+  "on_readings_romaji": [
+    "o",
+    "u",
+    "yo"
+  ],
+  "kun_readings_romaji": [
+    "aa",
+    "oite"
+  ],
+  "meanings": [
+    "at, to, or from",
+    "ah"
+  ],
+  "explanation": "The bronze figure shows a crow's feathers taken apart and strung on a line. The suspended feathers served to frighten birds away. The cry used to drive them off gave the exclamation ‘ah,’ found in early inscriptions.\n\nIn classical prose 於 serves most often as a particle. It can give the place of an action, its recipient, or the point from which something proceeds.",
+  "sources": [
+    {
+      "title": "字通 · 於",
+      "url": "https://kotobank.jp/word/%E6%96%BC-2784834",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 300,
+    "selection_order": 176
+  }
+}

@@ -15,16 +15,31 @@
     "countenance",
     "facial appearance"
   ],
-  "explanation": "The fuller form 顏 combines 頁 with the phonetic 彥. Shirakawa reads 彥 through a forehead decorated with ritual body markings; 彡 expresses the beautiful colour or sheen of the decoration. 頁 supplies the person presenting a formal ritual appearance.\n\nThe original word in this account concerns the forehead, particularly the marked upper face displayed in an initiation ceremony. Classical glosses identifying 顏 with the forehead support that narrower starting point. From the marked area, the word broadens to the face and its visible expression or appearance.\n\nShirakawa also discusses personal and courtesy names that relate 顏 to groups associated with body marking, while noting that such customs existed within ancient China as well. Modern 顔 preserves the face meaning but largely hides the more particular ceremonial appearance through which he explains the fuller graph.",
+  "explanation": "彥 supplies the sound and depicts a marked forehead, with 彡 showing the finish of the ornament. 頁 adds a person in formal posture. The face shown is that of someone taking part in an initiation with the forehead tattooed.\n\n顔 first names the forehead bearing that mark and then the face as a whole. It can also mean the look that comes over a person's face.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 顔",
-      "url": "https://kotobank.jp/word/%E9%A1%94-43237#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "常用字解 · 顔 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8626257.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 顔",
+      "url": "https://kotobank.jp/word/%E9%A1%94-43237",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 1615,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 293,
+    "selection_order": 173
+  }
 }

@@ -14,5 +14,28 @@
     "long-lasting",
     "eternity"
   ],
-  "explanation": "This character began as a pictograph of a human corpse propped from behind with a stick. From that image, the act of placing the body in a wooden container yielded 柩 (wood + 久), the word for a coffin. As a verb, 久す meant to support or prop up. Because a corpse evoked the realm beyond, and ancient people saw the afterlife as endless in contrast to the brief span of human life, the graph came to signify long duration and even eternity (as in 久遠). A similar shift is seen in 真, originally depicting a person dead by the roadside, which later developed the meanings of truth and reality."
+  "explanation": "The figure is a dead body with a piece of wood bracing it from behind. The oldest action it records is propping the body up.\n\nA support of this kind also appears in descriptions of laying out the dead. 久 came to mean ‘a long time’ from the enduring condition after death.",
+  "sources": [
+    {
+      "title": "常用字解 · 久 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8964068.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 久",
+      "url": "https://kotobank.jp/word/%E4%B9%85-476537#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 280,
+    "selection_order": 166
+  }
 }

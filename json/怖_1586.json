@@ -15,5 +15,28 @@
     "be afraid",
     "frightening"
   ],
-  "explanation": "怖 is a phono-semantic character: the heart radical signals an inner, emotional state, while the right-hand element 布 (also related to 甫) supplies the sound fu. Already in the Shuowen it is glossed as “to fear,” with 怖 recorded as a form bearing the same meaning. Shirakawa views 布 and 甫 as sounds that vividly carry the feeling of a heart seized by terror. Hence its use in compounds such as 畏怖 (ifu), 恐怖 (kyofu), and 驚怖 (kyofu), where it denotes fear and the shuddering that accompanies it. In Japanese it is read kowai (“frightening”) and appears in expressions like 怖いもの無し, “afraid of nothing.”"
+  "explanation": "忄 places the experience in the heart. 布 supplies the sound, while the older 悑 uses the related 甫. Those sounds may have been felt to express the state of mind of someone in fear.\n\n怖 conveys apprehension or trembling, and it can also name the effect of frightening someone else. In Japanese ‘frightening’ (*kowai*) covers what makes the person afraid.",
+  "sources": [
+    {
+      "title": "常用字解 · 怖 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24203824.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 怖",
+      "url": "https://kotobank.jp/word/%E6%80%96-505695#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 214,
+    "selection_order": 120
+  }
 }

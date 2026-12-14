@@ -13,5 +13,28 @@
     "to resemble",
     "to be like"
   ],
-  "explanation": "This is a phono-semantic character: the person radical on the left points to a human subject, while the right-hand 以 supplies the sound. In early script 以 appears in a form connected with the plowshare graph read shi, part of a sound series that in bronze forms also combines with a covenant vessel sign; related shapes surface in graphs such as 始 and 姒. In the Book of Odes (Zhou Hymns, Liang Si), the phrase 以似以續 uses 似 in the sense “to follow, to take after,” and from the notion that what succeeds resembles what precedes, the character comes to mean “to resemble, to be alike.”"
+  "explanation": "以 gives the sound, going back to the plough-shaped 㠯. An early use of 似 is to succeed someone or carry on a line, a sense shared with 嗣.\n\nIts familiar meaning concerns the likeness between two things. It can mean to resemble another person, to imitate an appearance, or to seem as if something is the case.",
+  "sources": [
+    {
+      "title": "常用字解 · 似 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12486891.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 似",
+      "url": "https://kotobank.jp/word/%E4%BC%BC-515313#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 207,
+    "selection_order": 116
+  }
 }

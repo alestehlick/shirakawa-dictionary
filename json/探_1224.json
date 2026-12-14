@@ -16,5 +16,28 @@
     "to probe",
     "to inquire"
   ],
-  "explanation": "探 is a phono-semantic character: the hand radical shows the act, while the phonetic 罙 supplies the sound and the image. In early forms 罙 depicts a light being lowered into a pit—fire used to look for something hidden. The same phonetic appears in 琛 (chin, “jewel”), marking the series. Thus 探 originally meant to hold up a light and search within a hole, and by extension came to mean seeking what is concealed: to feel one’s way, investigate, inquire, or pay a visit to ask. The Shuowen glosses it as “to take something distant,” capturing the idea of reaching out for what lies beyond immediate sight."
+  "explanation": "The sound sign 罙 shows fire held up inside a cavity so that a person can see what is hidden in it. With the hand at the left, 探 is to probe and find what lies in the dark.\n\nIt can describe feeling for an object, searching a place, or investigating something whose nature is still unknown. The same search may be made into a matter that offers no visible clues at first.",
+  "sources": [
+    {
+      "title": "常用字解 · 探 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16630384.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 探",
+      "url": "https://kotobank.jp/word/%E6%8E%A2-563576#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 225,
+    "selection_order": 128
+  }
 }

@@ -17,5 +17,28 @@
     "to succeed",
     "to layer garments"
   ],
-  "explanation": "This character combines 龍, not as a sound element but as a dragon motif, with 衣, clothing. It evokes a dragon-patterned robe laid over other garments—originally the layering of such attire upon the clothes of the dead, and, in later rites of investiture, the ceremonial act of putting one robe over another when assuming office. From this ritual of layering came the senses of succeeding and inheriting, and in turn the later extension to attacking."
+  "explanation": "In bronzes the garment is flanked by dragon designs. A robe decorated in this way was probably laid over another garment in a funeral or at the assumption of rank. To put the robe on again at a succession gives the sense of inheriting what another held.\n\nThe related sense of taking possession also underlies uses for falling upon or attacking. The older image is the act of putting one garment over another.",
+  "sources": [
+    {
+      "title": "常用字解 · 襲 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13107068.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 襲",
+      "url": "https://kotobank.jp/word/%E8%A5%B2-452589#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 290,
+    "selection_order": 172
+  }
 }

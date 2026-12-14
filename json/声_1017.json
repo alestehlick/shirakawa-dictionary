@@ -16,5 +16,28 @@
     "echo",
     "rumor"
   ],
-  "explanation": "Originally written as 聲, the graph shows a suspended stone chime (磬) being struck, set beside an ear to depict sound as it is heard. In oracle-bone and bronze forms a small “sai” element appears below—the shape of a ritual receptacle that held covenant texts offered to the gods—indicating a prayerful summons and revealing that the chime served to call the deities. From this scene the character first meant sound and echo; later it came to denote the human voice and, by extension, rumor."
+  "explanation": "The older 聲 contains 殸, a hand striking a suspended stone chime, and 耳, the ear that hears it. Such a chime was sounded in calling a god to a rite. Its resonance is the earliest kind of sound conveyed by the character.\n\nThe modern form retains the shape of the suspended instrument at the upper left of 聲. The audible sound of a person came within the same sense, and ‘voice’ is now the usual Japanese gloss.",
+  "sources": [
+    {
+      "title": "常用字解 · 声 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14236487.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 声",
+      "url": "https://kotobank.jp/word/%E5%A3%B0-63453#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 105,
+    "selection_order": 52
+  }
 }

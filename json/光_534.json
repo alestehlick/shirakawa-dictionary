@@ -14,5 +14,28 @@
     "radiance",
     "to shine"
   ],
-  "explanation": "This character is a compound of fire (火) and person (人/儿). In early forms, 儿 shows a kneeling human figure, above whose head a large flame is drawn to stress the presence of fire—built on the same principle as 見, which sets an enlarged eye on a person, and 先, which places the form of footsteps atop a person. Because fire was sacred in antiquity, there were attendants charged with guarding and serving the divine flame; 光 originally depicts such a fire-keeper. The meaning then shifted to the light of the fire itself, and from the beauty of illumination it developed senses like “to shine, to sparkle,” which further extended to honor and distinguished glory, as seen in words such as 光栄 and 光烈."
+  "explanation": "A flame rises above a kneeling person. The person tends the sacred fire, and the flame is enlarged to make that role visible.\n\nThe light of the flame gives the ordinary sense ‘shine’ or ‘light.’ Bronze dedications already use the word of making an ancestor shine with honour. The radiance of the fire also becomes the splendour or distinction that a person or deed can bring.",
+  "sources": [
+    {
+      "title": "常用字解 · 光 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10817676.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 光",
+      "url": "https://kotobank.jp/word/%E5%85%89-119206#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 219,
+    "selection_order": 124
+  }
 }

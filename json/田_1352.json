@@ -14,5 +14,28 @@
     "to till",
     "hunting"
   ],
-  "explanation": "A pictograph of a field divided into plots. In oracle-bone script a single plot is drawn as a rectangle, while in bronze inscriptions it settles into a neat square. Bronze evidence suggests 田 denoted roughly the area a single man could cultivate, hence its core sense of “field” and, by extension, “to till a paddy field.” In the oracle inscriptions, however, it often stands for “hunting, chase,” a usage still found in the Book of Odes and the Book of Documents; later, that hunting sense came to be written with 畋."
+  "explanation": "A tract of cultivated ground is divided into plots. The outlines can be irregular in oracle-bone writing and become squarer on bronzes. Awards recorded on bronzes sometimes pair one such allotment with one worker, suggesting a plot measured by what one person could cultivate.\n\n田 names the field and the work of cultivating it. In early texts it could also write the hunt, later distinguished as 畋.",
+  "sources": [
+    {
+      "title": "常用字解 · 田 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20934377.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 田",
+      "url": "https://kotobank.jp/word/%E7%94%B0-90700#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 267,
+    "selection_order": 155
+  }
 }

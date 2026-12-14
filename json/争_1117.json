@@ -13,5 +13,28 @@
     "to strive",
     "to fight"
   ],
-  "explanation": "Originally written as 爭, the character shows two hands—爪 above and 又 below—grasping a staff-like object from opposite ends and pulling against one another, which gives the sense of contending or struggling. The same 争 form appears in 静 (靜), where it depicts hands holding the plow-shaped 力 from above and below; although the shape is the same, its internal structure there is different. In 浄 (淨), the 争 element corresponds to that component from 静. From this pictorial basis the meanings “to contend” and “to strive” developed."
+  "explanation": "In 爭 two hands take hold of opposite ends of a stick. Each pulls toward itself. The struggle over a single object gives the literal sense of contending for it.\n\nThe word then covers rivalry, argument, and battle, where each side presses its own claim. 爪 and 又 still show the two hands clearly in the older form.",
+  "sources": [
+    {
+      "title": "常用字解 · 争 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15049909.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 争",
+      "url": "https://kotobank.jp/word/%E4%BA%89-551689#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 155,
+    "selection_order": 81
+  }
 }

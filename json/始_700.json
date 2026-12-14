@@ -16,5 +16,28 @@
     "beginning",
     "to give birth"
   ],
-  "explanation": "Shirakawa reads 始 as a phono-semantic graph anchored in ritual. The left side, 女, sets the scene of woman and childbirth. The right side, written with 台 as the phonetic shi, points to an inaugural agricultural ceremony: prayers were inscribed and placed in a covenant vessel, and the plow—shown as a stylized implement—was ritually purified before the first tilling so that insects would not ravage the harvest. Because human birth was understood in parallel with the sprouting of crops, the same purificatory rite attended an infant’s arrival. The character thus depicts a woman holding the plow and covenant vessel as she prays for a safe delivery. From this core sense of bringing forth life, the meaning broadened to ‘to begin,’ ‘start,’ and ‘beginning.’"
+  "explanation": "The old form joins 女 to the implement sign also found in 以. It is a plough. In 台 the implement is set before a vessel holding a prayer, part of the rite that purifies the plough when cultivation begins.\n\nThe same rite appears in connection with birth, where a woman prays for a safe delivery. The beginning of the farming cycle and the beginning of a life meet in the character that came to mean ‘begin.’",
+  "sources": [
+    {
+      "title": "常用字解 · 始 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12300893.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 始",
+      "url": "https://kotobank.jp/word/%E5%A7%8B-515235#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 20,
+    "selection_order": 9
+  }
 }

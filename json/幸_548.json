@@ -15,5 +15,28 @@
     "good fortune",
     "luck"
   ],
-  "explanation": "In its oldest forms, 幸 depicts a pair of hand shackles, a penal device that fastens both wrists. Related characters preserve this image: in 執 (“to seize”), the shackle secures both hands, and in 報 (“to requite”), a kneeling figure is pressed down from behind, with bound hands indicated by 又 (“hand”). Against this backdrop, 幸 came to mean saiwai—good fortune—as in the idea of being spared a harsher penalty: to get off with shackles alone is 僥倖, an unexpected stroke of luck. From that sense of reprieve and relief grew the broader meanings of happiness and blessed good fortune."
+  "explanation": "The early figure is a set of handcuffs. Putting them on someone is the action shown in 執, and the restraints are also visible in 報.\n\nThe good fortune associated with 幸 was probably that of getting off with the restraints and escaping a heavier penalty. It came to mean good luck more generally, then happiness or the favour someone hopes to receive.",
+  "sources": [
+    {
+      "title": "常用字解 · 幸 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10966834.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 幸",
+      "url": "https://kotobank.jp/word/%E5%B9%B8-493753#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 156,
+    "selection_order": 82
+  }
 }

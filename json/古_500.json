@@ -14,5 +14,28 @@
     "ancient",
     "antiquity"
   ],
-  "explanation": "古 is a compound sign joining 十 and 口. Here 十 is a shortened form of 干, the rectangular sacred shield, while 口 represents the covenant vessel (sai) into which written prayers to the deity were placed. Setting the shield upon this vessel signifies safeguarding and preserving the efficacy of those prayers over a long span, which gives the character its meanings of “old,” “from of old,” and “antiquity.” When 囗 (an enclosure) is added to 古, it forms 固, expressing the enclosing and firming of that preserved power—“hard, solid.” When 攴 (to strike) is added, it becomes 故, an act that violates that preservation, hence “deliberately, on purpose.”"
+  "explanation": "The 十 at the top is a shortened shield. It is placed over 口, the vessel containing a prayer, to keep the prayer effective for a long time.\n\nThe continued force of what had been established gives 古 its sense of the ancient, the long-standing, and the precedents inherited from earlier times. In 故 a striking hand is added to the same figure, threatening what the shield was set there to preserve.",
+  "sources": [
+    {
+      "title": "常用字解 · 古 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10542960.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 古",
+      "url": "https://kotobank.jp/word/%E5%8F%A4-435229#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 162,
+    "selection_order": 85
+  }
 }

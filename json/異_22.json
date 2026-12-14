@@ -15,5 +15,28 @@
     "strange",
     "unusual"
   ],
-  "explanation": "In its ancient form, this character depicts a demon or spirit seen from the front, both arms raised in a fearsome display. The square element 田 marks the head of the spirit. It contrasts with 畏, which shows the same numinous figure in profile, grasping a staff; 異 is the frontal, confrontational view. From this image of a mysteriously powerful being assuming a terrifying guise, the graph came to signify what is extraordinary and out of the ordinary, hence “different,” and by extension “surpassing,” and even “to suspect” or “find strange.” The related character 冀, “to long for,” portrays an 異-figure whose head bears horn-like adornments."
+  "explanation": "An uncanny figure faces forward with both hands raised. The part now written 田 is its head.\n\n畏 shows a comparable figure from the side. The raised hands and strange head mark out a being whose presence inspires wonder or fear. 異 comes to describe an extraordinary appearance, then whatever differs from what one expects. It can also describe the act of finding something strange or the occurrence of an alarming change.",
+  "sources": [
+    {
+      "title": "常用字解 · 異 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4794703.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 異",
+      "url": "https://kotobank.jp/word/%E7%95%B0-429891#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 54,
+    "selection_order": 26
+  }
 }

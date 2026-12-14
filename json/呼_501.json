@@ -13,5 +13,28 @@
     "to summon",
     "to exhale"
   ],
-  "explanation": "呼 is a phono-semantic character built from 口 “mouth” and 乎 as its phonetic. The element 乎 was originally the full character for this word and depicted a rattling plate (naruko): a small board tied to another by a cord that clacks when shaken, used to call people, drive birds, and, in origin, to summon deities in ritual. From this instrument’s use, 乎 carried the senses “to call” and “to cry out.” When 乎 later came to function in Chinese as a grammatical particle, a new graph was created for the verbal meaning by adding the mouth sign 口, yielding 呼, explicitly marking a vocal act. From the notion of expelling sound from the mouth, the usage broadened to “exhale” or “breathe out.”"
+  "explanation": "The sound sign 乎 pictures a clapper made with a small piece attached to a board, so that shaking it makes a noise. It was first used to summon a god.\n\nWhen 乎 acquired grammatical uses, adding 口 gave the act of calling a separate form. 呼 extends to calling out to a person or uttering a shout, and also to breathing out.",
+  "sources": [
+    {
+      "title": "常用字解 · 呼 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10546564.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 呼",
+      "url": "https://kotobank.jp/word/%E5%91%BC-685963#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 123,
+    "selection_order": 60
+  }
 }

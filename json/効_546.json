@@ -15,5 +15,28 @@
     "to be effective",
     "to bring about"
   ],
-  "explanation": "In the oldest forms, this character is built from 矢 “arrow” and 攴, the striking hand/rod. It pictures beating an arrow to straighten and true its shaft—carefully correcting what is bent so it will fly right. Shirakawa also connects the notion seen in 寅, a graph of two hands working with care, to this image of rectifying an arrow. From the act of setting the arrow to its proper form come the senses “to bring about a proper result,” “to follow or model oneself on what is correct,” and, by extension, “effect” and “efficacy.” Later standardized shapes replaced these older elements, which has tended to obscure the original picture of hands striking and straightening an arrow to make it work as it should."
+  "explanation": "The old figure pairs an arrow with 攴, a hand striking it to straighten the shaft. The strike brings something crooked into conformity with the proper shape.\n\nThis gives the sense ‘follow a model’ or ‘imitate.’ It also gives the result gained by carrying out the correction. An action that produces its intended result has an ‘effect’ (効果), the sense that is usual in modern Japanese.",
+  "sources": [
+    {
+      "title": "常用字解 · 効 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10941382.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 効",
+      "url": "https://kotobank.jp/word/%E5%8A%B9-493751#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 326,
+    "selection_order": 190
+  }
 }

@@ -14,5 +14,28 @@
     "to examine",
     "outlook"
   ],
-  "explanation": "Originally written 觀, this is a phono-semantic character: the phonetic element 雚 depicts a sacred stork used in bird divination, and with 見 it evokes the act of watching to discern the gods’ will. In this early setting—closely associated with agricultural rites like those reflected in 勧—the character conveyed divinatory observation and careful discrimination. Over time its sense broadened to ordinary seeing, viewing, and close examination. It could also denote a tall lookout building from which one surveys the distance."
+  "explanation": "In the older 觀, 見 is the act of seeing and 雚 is a crested bird, associated with the stork. Such a sacred bird was probably used in divination. The person watching it looked for what its behaviour disclosed of the gods' intention.\n\nThe watchfulness required to discern an omen gives 観 the sense of attending closely and judging what one sees. The word can also turn from the act of looking to the view or spectacle before the eyes.",
+  "sources": [
+    {
+      "title": "常用字解 · 観 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8601852.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 観",
+      "url": "https://kotobank.jp/word/%E8%A6%B3-469019#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 35,
+    "selection_order": 17
+  }
 }

@@ -15,5 +15,28 @@
     "to hold in the arms",
     "to hug"
   ],
-  "explanation": "This is a phono-semantic character: the component 包 supplies the sound and the notion of wrapping, its ancient form depicting an embryo enclosed in the womb. Combined with the hand element, the graph shows enclosing something with the arms, hence 'to hold' or 'to embrace.' In the Laozi (chapter 19), the phrase 抱朴, 'to embrace the uncarved block,' means preserving the original simplicity of the human heart."
+  "explanation": "包 depicts a child still curled inside the womb. The hand at the left resumes that enclosing action after birth.\n\n抱 is to gather the child in the arms and hold it close. It came to cover embracing or carrying anything against the body. A thought, wish, or concern can be held just as firmly inwardly, giving the familiar sense of harbouring it in one's mind.",
+  "sources": [
+    {
+      "title": "常用字解 · 抱 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25138501.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 抱",
+      "url": "https://kotobank.jp/word/%E6%8A%B1-43282#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 337,
+    "selection_order": 200
+  }
 }

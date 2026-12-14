@@ -14,5 +14,28 @@
     "dream",
     "to dream"
   ],
-  "explanation": "This character is a compound of 莧 and 夕. 莧 depicts a seated female shaman with heavily drawn eyebrows; in related forms she appears praying within the ancestral mausoleum. With 夕 marking the night, the graph presents dreams as nocturnal visitations brought forth through the workings of a spirit under a shaman’s ritual agency. Hence 夢 means both “dream” and “to dream.” Ancient institutions even appointed specialists in dream divination (占夢), and at year’s end a rite called 堂贈 was performed to review and send off the year’s dreams, exorcising ill-omened ones. The term 菀, used for the death of nobles, was understood as death caused by a dream demon (夢魔), showing how seriously nightmares were regarded."
+  "explanation": "萈 gives the figure of a seated woman ritualist with striking marks at the eyes. 夕 places her influence at night. A dream could be understood as the work of a spirit that reaches the sleeper under her power.\n\nDreams could therefore carry omens, and a rite at the end of the year sent away bad dreams. The word itself came to cover the experience of dreaming and what the sleeper sees.",
+  "sources": [
+    {
+      "title": "常用字解 · 夢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26102216.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 夢",
+      "url": "https://kotobank.jp/word/%E5%A4%A2-145376#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 236,
+    "selection_order": 136
+  }
 }

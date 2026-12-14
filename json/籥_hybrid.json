@@ -1,0 +1,35 @@
+{
+  "id": "U+7C65",
+  "kanji": "籥",
+  "on_readings_romaji": [
+    "yaku"
+  ],
+  "kun_readings_romaji": [
+    "fue",
+    "fuda",
+    "kagi",
+    "fuigo"
+  ],
+  "meanings": [
+    "bamboo flute",
+    "key",
+    "bellows (in 橐籥)"
+  ],
+  "explanation": "龠, the sound sign, is itself the old drawing of a flute with three holes. The added bamboo gives the expanded form 籥. The word can also name a bamboo writing tablet, and through 鑰 it can refer to a lock or key.\n\nIn ‘bellows’ (橐籥), the relevant action is opening and closing. It is the repeated opening and compression of the bag that sends the air out.",
+  "sources": [
+    {
+      "title": "字通 · 籥",
+      "url": "https://kotobank.jp/word/%E7%B1%A5-647774#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 246,
+    "selection_order": 143
+  }
+}

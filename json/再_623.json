@@ -12,5 +12,28 @@
     "again",
     "twice"
   ],
-  "explanation": "In its earliest, pictographic form, 再 depicts the act of braiding. A horizontal stroke represents the cord, and the element 冉—understood as the braiding implement—is placed above and below to show the worker turning the strand back and continuing the weave. This visual of doubling back naturally gives the meaning “again,” and by extension suggests “two,” the second pass of the braid. The same idea of assembling is seen in the related graph 冓, formed by putting 冉 at both top and bottom, which means “to put together.”"
+  "explanation": "The horizontal marks in 再 indicate where a braid is turned back on the implement used to make it. The work proceeds to the end, turns, and runs over the same ground again. The repeated pass gives 再 the meaning ‘again’ or ‘a second time.’ The older sense ‘two’ counts the two passes.",
+  "sources": [
+    {
+      "title": "常用字解 · 再 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11535694.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 再",
+      "url": "https://kotobank.jp/word/%E5%86%8D-506854#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 67,
+    "selection_order": 34
+  }
 }

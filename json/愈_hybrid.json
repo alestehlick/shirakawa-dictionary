@@ -1,0 +1,33 @@
+{
+  "id": "U+6108",
+  "kanji": "愈",
+  "on_readings_romaji": [
+    "yu"
+  ],
+  "kun_readings_romaji": [
+    "ieru",
+    "masaru",
+    "iyoiyo"
+  ],
+  "meanings": [
+    "recover",
+    "surpass or increasingly"
+  ],
+  "explanation": "兪 depicts the draining of a swelling with a handled knife and the transfer of what is removed into a basin. With 心 added, 愈 expresses the relief that follows.\n\nIt can mean to recover or improve. The comparative sense is ‘surpass’ or ‘be better,’ and the adverbial use marks an increase in degree. In the Tao Te Ching, 愈多 means ‘all the more’ or ‘increasingly numerous.’",
+  "sources": [
+    {
+      "title": "字通 · 愈",
+      "url": "https://kotobank.jp/word/%E3%82%86%E3%81%84%E3%81%88%E3%82%8B%E3%81%BE%E3%81%95%E3%82%8B%E3%81%84%E3%82%88%E3%81%84%E3%82%88-2790790",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 254,
+    "selection_order": 148
+  }
+}

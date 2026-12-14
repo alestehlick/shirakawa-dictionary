@@ -14,5 +14,28 @@
     "pointed",
     "strong"
   ],
-  "explanation": "Shirakawa traces this character back to the older graph 劂, which shows a knife being held into an open hearth for forging. Through that process the blade becomes keen and robust, so the word comes to mean both sharp and strong. The later form 銳 (modern 鋭) is a semantic–phonetic compound: the metal radical signals a metal blade, while 兌 serves as the phonetic element that gives the on reading ei."
+  "explanation": "In the earlier 㓹, a blade is placed at the fire to be worked to a sharper edge. The later 銳 writes the quality with 金 for the metal and 兌 for the sound.\n\nA keen blade gives the familiar meaning ‘sharp,’ and the word can also name its point. Applied to a person or a faculty, it describes what is quick and penetrating.",
+  "sources": [
+    {
+      "title": "常用字解 · 鋭 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5088233.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 鋭",
+      "url": "https://kotobank.jp/word/%E9%8B%AD-442931#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 213,
+    "selection_order": 119
+  }
 }

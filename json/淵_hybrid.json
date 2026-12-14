@@ -1,0 +1,31 @@
+{
+  "id": "U+6DF5",
+  "kanji": "淵",
+  "on_readings_romaji": [
+    "en"
+  ],
+  "kun_readings_romaji": [
+    "fuchi"
+  ],
+  "meanings": [
+    "deep pool",
+    "depths"
+  ],
+  "explanation": "At the left is water. The sound sign was itself an early drawing of water curling and circling in a pool. 淵 names a deep pool, such as a place where a river curls back on itself.\n\nSuch water can appear still on the surface. Depth and quiet therefore belong together when the word is used of something hard to see into.",
+  "sources": [
+    {
+      "title": "字通 · 淵",
+      "url": "https://kotobank.jp/word/%E6%B7%B5-447269#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 203,
+    "selection_order": 113
+  }
+}

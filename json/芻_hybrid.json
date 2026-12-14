@@ -1,0 +1,33 @@
+{
+  "id": "U+82BB",
+  "kanji": "芻",
+  "on_readings_romaji": [
+    "sū",
+    "su"
+  ],
+  "kun_readings_romaji": [
+    "karikusa",
+    "magusa"
+  ],
+  "meanings": [
+    "cut grass",
+    "fodder"
+  ],
+  "explanation": "The old figure shows hands holding cut grass. It is the grass gathered for fodder and, as an action, the feeding of animals with it.\n\nCut grass could also be presented in worship or tied into a figure used in a rite. In ‘straw dog’ (芻狗) the word tells what the figure is made of. Fodder and the ritual figure start from the same material.",
+  "sources": [
+    {
+      "title": "字通 · 芻",
+      "url": "https://kotobank.jp/word/%E8%8A%BB-2788130",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 235,
+    "selection_order": 135
+  }
+}

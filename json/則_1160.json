@@ -18,5 +18,28 @@
     "to conform",
     "namely"
   ],
-  "explanation": "Shirakawa sees 則 as a compound that sets a knife beside the ritual tripod 鼎, picturing the act of cutting or incising text into a bronze vessel. In ancient practice, solemn covenants were engraved on tripods and preserved; thus 鼎 can denote a treaty carved on a round tripod, 劑 (剤) an inscription on a square tripod, and 質 an inscription on a tripod marked with two axes. Because a covenant fixed in bronze was to be observed without alteration, 則 came to mean a rule, regulation, model, or standard, and by extension “to act in accordance with, to conform.” In classical usage it also serves with the sense “namely.”"
+  "explanation": "The left side was originally a bronze tripod. A blade beside it is ready to cut an inscription into the vessel.\n\nAppointments, grants, or agreements could be recorded in this durable form. What was set down could be relied on and followed, giving ‘rule’ or ‘standard.’ In classical prose 則 also brings in the step that follows, much as ‘then’ introduces the consequence of a condition.",
+  "sources": [
+    {
+      "title": "常用字解 · 則 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15311738.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 則",
+      "url": "https://kotobank.jp/word/%E5%89%87-553715#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 193,
+    "selection_order": 107
+  }
 }

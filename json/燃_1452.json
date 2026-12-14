@@ -15,5 +15,28 @@
     "to set on fire",
     "combustion"
   ],
-  "explanation": "燃 is a phono-semantic character formed by adding an extra fire component 火 to 然 in order to express the act of burning. In its ancient form, 然 depicts the broiling of a sacrificial dog’s flesh, with 月 standing for meat (an abbreviation of 肉), and it originally meant “to burn.” As 然 later came to serve as a conjunction meaning “however,” the explicit sense of burning was carried by the newly made 燃. Here 然 provides the sound value (On reading nen; compare 撚, also read nen, meaning “to twist” or “to become entangled”), while the added fire emphasizes combustion. From the Han period onward, 燃 was used for “to burn” and “to set on fire.”"
+  "explanation": "然 shows the flesh of a sacrificial dog being burned over a fire. It originally wrote the action of burning.\n\nAs 然 acquired uses in connecting clauses and saying that something is so, a separate form was made for the older sense. Adding 火 at the left gave 燃. It covers both sides of the same action, a fire taking hold and someone setting something alight.",
+  "sources": [
+    {
+      "title": "常用字解 · 燃 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22657383.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 燃",
+      "url": "https://kotobank.jp/word/%E7%87%83-595803#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 61,
+    "selection_order": 32
+  }
 }

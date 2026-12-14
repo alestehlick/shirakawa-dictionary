@@ -19,5 +19,28 @@
     "old",
     "former"
   ],
-  "explanation": "A compound character that joins 古 and 攴. In Shirakawa’s view, 古 shows a sacred shield (kan/tate) set upon a covenant vessel (sai) that held written prayers, expressing the long preservation of their efficacy. With the addition of 攴, the hand that strikes, the graph comes to depict an act that strikes against and thus intentionally undermines that preserved efficacy. From this arise senses like “deliberately” (kotosara) and the notion of an adverse occurrence seen in 事故. Through association with yue “reason,” 故 also denotes the grounds or justification for something, while continuing to carry older nuances such as “old” and “former.”"
+  "explanation": "In 古 a shield guards a vessel containing a prayer so that the prayer can keep its power. 故 adds 攴, a hand with a striking implement. The blow is an intentional attempt to impair that protection.\n\nThis gives ‘deliberately’ and also ‘incident’ or ‘mishap.’ From the incident that brings about a result comes ‘cause’ or ‘reason,’ hence ‘therefore’ in a sentence. The continuing sense of 古 can still be heard in uses of 故 for what is old or former.",
+  "sources": [
+    {
+      "title": "常用字解 · 故 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10578830.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 故",
+      "url": "https://kotobank.jp/word/%E6%95%85-442796#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 29,
+    "selection_order": 13
+  }
 }

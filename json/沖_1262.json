@@ -13,5 +13,28 @@
     "offshore",
     "deep, calm water"
   ],
-  "explanation": "A phono-semantic character: the water element sets the scene, and 中 serves as the phonetic, yielding the On reading chuu. It conveys the deep, tranquil interior of water—the calm hidden within—and from this arise expressions such as 沖虚 (a relieved, openhearted mind), 沖淡 (a pure, desireless heart), and 沖天 (soaring high into the sky). In Japanese it designates the oki, the open water offshore, far from the shoreline."
+  "explanation": "氵 marks water and 中 supplies the sound. The word is found of water welling and moving, but also of water deep, open, and quiet.\n\nIn Japanese it names the expanse away from shore, ‘offshore’ (*oki*). At the opening of chapter four of the Tao Te Ching it conveys the emptiness of a vessel. A variant text uses a related spelling there that makes the sense of emptiness explicit.",
+  "sources": [
+    {
+      "title": "常用字解 · 沖 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/18349448.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 沖",
+      "url": "https://kotobank.jp/word/%E6%B2%96-451423#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 195,
+    "selection_order": 108
+  }
 }

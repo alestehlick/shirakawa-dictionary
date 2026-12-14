@@ -17,5 +17,28 @@
     "complicated",
     "busy"
   ],
-  "explanation": "This character is a compound of 敏 and 糸. In early forms, 敏 shows a finely adorned woman with a hand reaching to her hairpieces, the act of arranging hair ornaments for sacred rites—a scene that conveys devoted, diligent attentiveness. By adding 糸, the threads and cords of further ornamentation, the graph evokes luxuriant, abundant hair decorations. From this image of richly layered adornment, the sense extends to abundance and frequency: many, flourishing, growing dense and thick. In turn, the notion of things occurring often broadened to suggest matters becoming complicated or busy."
+  "explanation": "敏 shows a woman putting her hand to the ornaments in her hair as she prepares for a rite. 繁 adds 糸, the threads of still more ornament.\n\nThe ample decoration gives the idea of things being many or densely gathered together. The same fullness can describe luxuriant plants, flourishing activity, or the profusion of details that makes a task complicated.",
+  "sources": [
+    {
+      "title": "常用字解 · 繁 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23539488.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 繁",
+      "url": "https://kotobank.jp/word/%E7%B9%81-518322#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 106,
+    "selection_order": 53
+  }
 }

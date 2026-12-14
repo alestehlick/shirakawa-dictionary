@@ -14,5 +14,28 @@
     "to part",
     "separation"
   ],
-  "explanation": "This is a phono-semantic character with ri as its sound element. Early forms depict two instances of 虫—originally not just “insects” but serpentine and even dragon-like creatures—entwined and aligned, an image that evokes a bird caught on sticky bird-lime and then straining to pull free. From this vivid scene the character came to encompass both the state of being caught and, more characteristically, the act of breaking away: to separate, to part, to be set apart."
+  "explanation": "The bird 隹 has come into contact with sticky birdlime. The sound sign 离 shows creatures entwined, and the bird is caught as they are.\n\nIts effort to free itself supplies the opposite movement. 離 could express being caught in something, such as falling into trouble, as well as pulling free or parting. The second sense is the familiar one today, while 罹 commonly writes the first.",
+  "sources": [
+    {
+      "title": "常用字解 · 離 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/27986247.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 離",
+      "url": "https://kotobank.jp/word/%E9%9B%A2-657006#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 232,
+    "selection_order": 132
+  }
 }

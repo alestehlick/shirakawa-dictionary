@@ -1,0 +1,33 @@
+{
+  "id": "U+69CD",
+  "kanji": "槍",
+  "on_readings_romaji": [
+    "sō",
+    "shō"
+  ],
+  "kun_readings_romaji": [
+    "yari",
+    "tsuku"
+  ],
+  "meanings": [
+    "spear",
+    "thrust"
+  ],
+  "explanation": "木 is the material of the shaft and 倉 gives the sound. 槍 names a spear, and early usage can take the object as a verb, ‘to thrust’ or ‘strike with a spear.’ The movement of pushing and thrusting also occurs in words for jostling or throwing a situation into disorder. In Japanese the weapon itself is the usual sense, read *yari*.",
+  "sources": [
+    {
+      "title": "字通 · 槍",
+      "url": "https://kotobank.jp/word/%E6%A7%8D-144406#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 322,
+    "selection_order": 186
+  }
+}

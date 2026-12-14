@@ -17,5 +17,28 @@
     "to reside",
     "to dwell"
   ],
-  "explanation": "Shirakawa traces the character back to an earlier form written 尻, composed of 尸 and 几. The top element, 尸, is a sacred katashiro—an effigy revered as a stand‑in for an ancestor’s spirit—while 几 depicts a low stool or bench. Together they show the ritual substitute seated, evoking a crouching or squatting posture. The later graph 居 is a phono‑semantic development of that form, with 古 serving as the phonetic that yields the On reading ko. Essentially the same character as 尻, 居 became the one in regular use. In early usage it expressed “to crouch/squat” and the state of being in attendance, as in phrases for being in mourning; from this core sense of remaining in place it broadened to “to be, to stay” and, in everyday language, to the idea of living or dwelling in a place."
+  "explanation": "The older 凥 shows 尸, the person who represents the ancestor at a sacrifice, seated on a stool. 居 is the later form with 古 for the sound, and came to share the sense of sitting in place.\n\nStaying put during the rite gives ‘remain’ or ‘be present.’ The ordinary meaning ‘dwell’ applies the same settled posture to a place where someone lives. 踞 later distinguished the bodily sense ‘crouch.’",
+  "sources": [
+    {
+      "title": "常用字解 · 居 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9070568.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 居",
+      "url": "https://kotobank.jp/word/%E5%B1%85-429851#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 141,
+    "selection_order": 70
+  }
 }

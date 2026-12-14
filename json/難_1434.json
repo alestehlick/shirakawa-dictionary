@@ -14,5 +14,28 @@
     "disaster",
     "trouble"
   ],
-  "explanation": "Shirakawa explains 難 as a compound whose bronze-script form depicts a short-tailed bird (zui/‘tori’) being shot with a fire-tipped arrow. This striking image conveys the idea of startling and harrying a bird—hence the senses of afflicting, plaguing, and being troubled. He connects the scene to the exorcistic rite 儺 (oni-yarai), where bird-related divination played a role in averting misfortune. From this core of ‘to distress’ the character broadened to mean calamity and, by extension, difficulty or hardness."
+  "explanation": "The old form sets 隹, a bird, beside a sign that appears in bronze writing as a fire arrow. The arrow is aimed at the bird, startling and harrying it.\n\nThe act probably belonged to a ritual involving birds and may be related to the expulsion rite written 儺. The trouble inflicted on the bird gives the sense ‘harass’ or ‘distress.’ From meeting with such resistance comes ‘difficult’ or ‘hard to accomplish.’",
+  "sources": [
+    {
+      "title": "常用字解 · 難 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22348702.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 難",
+      "url": "https://kotobank.jp/word/%E9%9B%A3-590334#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 87,
+    "selection_order": 45
+  }
 }

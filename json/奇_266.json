@@ -14,5 +14,28 @@
     "unusual",
     "exceptional"
   ],
-  "explanation": "Shirakawa reads 奇 as a ritual compound: one element is 口, understood not as a mouth but as the sacred receptacle (sai) that holds written petitions to the gods; the other depicts a large, curved knife with a handle. In the oracle and bronze forms the character portrays urging or pressing the deities with this imposing knife so that the prayers placed in the receptacle will be brought to fruition, a structure comparable to that of 可. Because such knife‑bearing supplication lies outside ordinary practice, the graph came to mean what departs from the usual—strange, different—and by extension what stands out by surpassing the norm, hence “exceptional.”"
+  "explanation": "Beside 口, the vessel containing a prayer, the early figure has a large curved knife with a handle. The knife is used in pressing the god to grant the wish. 可 depicts a related appeal made with a branch.\n\nThe unusual rite and the bent shape of the knife give a sense of what is out of the ordinary. 奇 can mean strange or exceptional, and also odd in number, where one remains without a pair.",
+  "sources": [
+    {
+      "title": "常用字解 · 奇 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8660920.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 奇",
+      "url": "https://kotobank.jp/word/%E5%A5%87-471962#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 253,
+    "selection_order": 147
+  }
 }

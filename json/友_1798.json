@@ -16,5 +16,28 @@
     "to befriend",
     "to associate"
   ],
-  "explanation": "友 combines two instances of 又, the right hand, picturing hands joined in mutual help; from this image it came to mean a friend or companion, and by extension, to be intimate or to associate. In some bronze forms a small graph for a covenant vessel that held prayer writings to the gods (sai/etsu) is added, showing a hand laid upon it to swear an oath—an emblem of a mutual pledge of friendship. The compound 朋友 in bronze inscriptions referred to fellow members of the same clan; here 朋 originally depicts two shells threaded together as a matched pair, a pairing metaphor later transferred to human relationships."
+  "explanation": "Two right hands, each written 又, reach together. The act is one of helping or lending support.\n\nSome bronze forms put the hands over a vessel containing a pledge, probably showing the participants placing their hands on the oath. The tie expressed by 友 included colleagues and members of the same clan. Its wider use covers companions and people bound by friendship.",
+  "sources": [
+    {
+      "title": "常用字解 · 友 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26742085.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 友",
+      "url": "https://kotobank.jp/word/%E5%8F%8B-584970#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 190,
+    "selection_order": 104
+  }
 }

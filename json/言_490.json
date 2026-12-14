@@ -17,5 +17,28 @@
     "speech",
     "language"
   ],
-  "explanation": "In its old form, this compound graph sets 辛—the handled awl used for punitive tattooing—above a square vessel 口 that served as a covenant receptacle holding written petitions to the gods. The image shows the branding needle poised over the covenant vessel as one utters an oath, invoking that punishment if the oath is broken. From this ritual scene the character first meant solemn words addressed to the gods, and by extension came to mean to say, words, and speech in general."
+  "explanation": "The early graph sets 辛, the needle used for punitive tattooing, above a vessel holding an oath. The person swearing agrees to incur the penalty if the oath proves false. 言 is the utterance made before the god under those terms.\n\nFrom words that carry the force of a pledge it broadens to words spoken, reported, or taught. 音 represents the sound that comes in answer.",
+  "sources": [
+    {
+      "title": "常用字解 · 言 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10440932.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 言",
+      "url": "https://kotobank.jp/word/%E8%A8%80-491326#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 125,
+    "selection_order": 61
+  }
 }

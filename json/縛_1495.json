@@ -14,5 +14,28 @@
     "arrest",
     "restraint"
   ],
-  "explanation": "Shirakawa views 縛 as a phono-semantic character. The element 専 serves as the phonetic and, in its older form, shows a hand grasping a young plant and covering its roots; the character as a whole evokes tying those roots with cord. From this concrete agricultural act it broadened to the general sense of binding or tying up. This core idea is reflected in compounds such as 束縛 (restricting one’s freedom), 捕縛 (seizing and binding a person), 面縛 (hands bound behind at surrender with the face exposed), and 自縄自縛 (“bound by one’s own rope,” being trapped by one’s own words and actions)."
+  "explanation": "糸 gives the cord and 尃 the sound. The latter shows a hand holding a young tree with its roots wrapped.\n\nBinding the wrapped roots for handling is the concrete action behind 縛. The same word applies to fastening objects together or tying a captive. A person can also be bound by obligations or trapped by constraints of their own making.",
+  "sources": [
+    {
+      "title": "常用字解 · 縛 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23159938.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 縛",
+      "url": "https://kotobank.jp/word/%E7%B8%9B-600058#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 251,
+    "selection_order": 146
+  }
 }

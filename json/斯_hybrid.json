@@ -1,0 +1,32 @@
+{
+  "id": "U+65AF",
+  "kanji": "斯",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "saku",
+    "kore"
+  ],
+  "meanings": [
+    "split",
+    "this or then"
+  ],
+  "explanation": "斤 is an axe. What looks like 其 beside it probably represents a stand on which something is laid to be split.\n\nThe older verb means ‘split’ or ‘separate.’ Another classical use singles out the thing under discussion as ‘this,’ as in ‘this person’ (斯人). As a connective 斯 can also mark what follows from what has just been stated, with the force of ‘then’ or ‘thereupon.’",
+  "sources": [
+    {
+      "title": "字通 · 斯",
+      "url": "https://kotobank.jp/word/%E6%96%AF-515259#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 75,
+    "selection_order": 40
+  }
+}

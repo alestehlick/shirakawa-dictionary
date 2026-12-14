@@ -1,0 +1,31 @@
+{
+  "id": "U+6953",
+  "kanji": "楓",
+  "on_readings_romaji": [
+    "fū"
+  ],
+  "kun_readings_romaji": [
+    "okatsura",
+    "kaede"
+  ],
+  "meanings": [
+    "maple"
+  ],
+  "explanation": "木 marks a tree and 風 supplies the sound. The tree described in old Chinese accounts had thick leaves and supple branches that moved readily in the wind.\n\nAccounts of the southern tree mention fruits like chestnut burrs that gave off a scent when burned. In Japanese the same graph writes ‘maple’ (*kaede*), the familiar Japanese tree with lobed leaves.",
+  "sources": [
+    {
+      "title": "字通 · 楓",
+      "url": "https://kotobank.jp/word/%E6%A5%93-458933#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 55,
+    "selection_order": 27
+  }
+}

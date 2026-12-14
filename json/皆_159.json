@@ -12,5 +12,28 @@
     "all",
     "everyone"
   ],
-  "explanation": "In the ancient script, 皆 is formed by combining 比, the image of two people standing side by side, with a ritual container into which a written prayer is placed. The graph thus evokes the deities descending in orderly ranks in response to a summons conveyed by that prayer—an act expressed elsewhere by the character 召. From this image of all the gods coming down together, the character came to mean “all, everyone.” When speaking specifically of people acting together, one writes 偕 (“together”), as in the phrase 偕老同穴, “to grow old together and be buried in the same grave.”"
+  "explanation": "The early form places figures standing side by side over 曰, a vessel with a prayer inside. The prayer calls spirits down, and the paired figures show them arriving together. The company of spirits is complete, giving 皆 the sense ‘all’ or ‘everyone.’ In the related 旨, a prayer brings down a single spirit.",
+  "sources": [
+    {
+      "title": "常用字解 · 皆 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/7665060.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 皆",
+      "url": "https://kotobank.jp/word/%E7%9A%86-456655#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 68,
+    "selection_order": 35
+  }
 }

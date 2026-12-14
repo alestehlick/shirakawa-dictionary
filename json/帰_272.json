@@ -15,5 +15,28 @@
     "to go back",
     "to marry into a family"
   ],
-  "explanation": "Originally written 歸, the graph joined the sign for sacrificial meat with 帚, the ritual broom sprinkled with wine to purify an ancestral mausoleum; by metonymy, the broom came to signify the mausoleum itself. Later the footstep sign 止 was added to express the act of going back. Before a campaign, meat was offered in the ancestral mausoleum and the military shrine, and the army set out carrying that consecrated meat as a protective presence. On victorious return they reported their safe homecoming to the ancestors in the mausoleum and presented the worship meat—this rite is what 歸/帰 names. From that specific homecoming ceremony the meaning broadened to returning in general, and by the same logic it also came to denote a woman’s marrying into another family, as she announced her new status before the family’s ancestral spirits to be welcomed among them."
+  "explanation": "The older 歸 joins 𠂤, sacrificial meat, to 帚, a bundle used to sprinkle wine and purify the shrine. A departing army took the meat from its sacrifice with it. On returning, the soldiers presented it at the shrine to report that they had come home.\n\n止 was added to show the movement of the returning feet. A bride's entry into a new household could also be called 歸, since it required acceptance by its ancestors.",
+  "sources": [
+    {
+      "title": "常用字解 · 帰 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8735679.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 帰",
+      "url": "https://kotobank.jp/word/%E5%B8%B0-471990#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 317,
+    "selection_order": 182
+  }
 }

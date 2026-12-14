@@ -15,5 +15,28 @@
     "superior",
     "to excel"
   ],
-  "explanation": "Shirakawa reads 賢 as a phono-semantic compound with 臥 as the phonetic element giving the on-reading ken. In archaic forms, 臥 shows a hand (又) inserted into 臣, the eye turned upward with a large pupil, evoking the ritual blinding of a person dedicated to divine service; 臣 thus denotes attendants serving the gods. Among such servants were individuals of extraordinary gifts, and 臥 originally referred to these outstanding figures and, by extension, to wisdom itself. When the prized cowry shell 貝—brought from the distant southern seas and used as precious currency—was added, the character emphasized high value. Hence 賢, “臥” plus “貝,” came to signify a person of prized, superior ability: wise, clever, and excelling others."
+  "explanation": "臤 shows a hand at an eye, injuring it so that its sight is lost. Some people blinded in this way became servants of the god. Those with many skills and gifts were distinguished among them, and 臤 came to name such an exceptional person.\n\nThe addition of 貝 may mark something highly valued. 賢 took over the sense of a person of exceptional ability and came to mean ‘wise’ or ‘worthy.’",
+  "sources": [
+    {
+      "title": "常用字解 · 賢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10388319.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 賢",
+      "url": "https://kotobank.jp/word/%E8%B3%A2-491273#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 150,
+    "selection_order": 76
+  }
 }

@@ -13,5 +13,28 @@
     "suffer",
     "difficulty"
   ],
-  "explanation": "The ancient form depicts a piece of wood fitted into a square frame, the bar set across a gateway to halt passage—essentially a gate bolt. It is thus the original graph of the “gate-bolt” character 闔. In Yanzi Chunqiu (Miscellany, first part), the phrase 井里の困 refers to the village gate that controlled entry and exit, underscoring how strictly such gates were secured. From the image of barring a gate and prohibiting movement, the sense broadened to being hemmed in with no advance or retreat, and eventually to the general meanings “to be troubled” and “to suffer.”"
+  "explanation": "The enclosure holds a bar of wood set in a frame to block the passage through a gate. This gate barrier was later written 閫. On either side of it, a person can go neither forward nor back as intended.\n\n困 describes that predicament and the difficulty or distress that follows. It can refer to being at a loss, exhausted, or reduced to need.",
+  "sources": [
+    {
+      "title": "常用字解 · 困 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11345855.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 困",
+      "url": "https://kotobank.jp/word/%E5%9B%B0-505777#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 311,
+    "selection_order": 180
+  }
 }

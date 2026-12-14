@@ -18,5 +18,28 @@
     "space",
     "to empty"
   ],
-  "explanation": "A phono‑semantic character: the lower element serves as the sound marker, while the upper component is 穴, a depiction of a hole arched in a gentle, bow‑like curve reminiscent of a rainbow. In its earliest sense, 空 meant simply “hole.” From the idea that nothing occupies a cavity, it naturally broadened to mean “empty,” “vacant,” and “to empty,” as well as “space” and “distance.” Viewing the firmament as the upper reach of a vastly expanded, dome‑shaped hollow, the character came to denote the sky (sora) as well."
+  "explanation": "穴 gives the opening, and 工 supplies the sound and suggests a gently curved outline. The earliest sense is a hole or arched cavity.\n\nThe important space is what lies open within it. 空 can therefore describe something hollow or vacant, and the open space overhead is the sky. The same absence of contents gives uses for an empty container, an unoccupied place, or something spent to no purpose.",
+  "sources": [
+    {
+      "title": "常用字解 · 空 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9728307.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 空",
+      "url": "https://kotobank.jp/word/%E7%A9%BA-54809#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 277,
+    "selection_order": 163
+  }
 }

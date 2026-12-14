@@ -14,5 +14,28 @@
     "to dry up",
     "withered"
   ],
-  "explanation": "A phono-semantic graph: the left side 木 “tree, wood” gives the sense, while 古 supplies the on reading ko. In early writing, 古 shows a sacred shield set upon a covenant coffer that held petitions to the deities, a rite meant to preserve the efficacy of prayers over time; hence its meaning “old.” When age has fully taken its course, trees lose their vitality and wither, and waters, too, run dry—so this character came to mean “to wither, to dry up.” Many graphs built on 古 carry this nuance of life-force ebbing away; 故, for example, speaks of the deceased, a field marked in ancient forms by the death-signifier 歹. In this pattern, 枯 names the state in which the life of wood and plants has drained away."
+  "explanation": "木 makes the subject a tree and 古 supplies the sound and the sense of long age. As time passes a plant can come to the point where it loses sap and withers.\n\n枯 gives that loss of living force. It also applies to something that dries out or is exhausted. Water drying up can be distinguished by the related form 涸, which puts water where 枯 has wood.",
+  "sources": [
+    {
+      "title": "常用字解 · 枯 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10608066.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 枯",
+      "url": "https://kotobank.jp/word/%E6%9E%AF-493420#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 328,
+    "selection_order": 192
+  }
 }

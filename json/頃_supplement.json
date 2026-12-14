@@ -17,16 +17,24 @@
     "around a time",
     "a land measure"
   ],
-  "explanation": "Shirakawa reads 頃 as a compound of a descending spirit, represented by 匕, and 頁, a person prepared for ritual. The human figure bends in reverence before the arriving presence. He regards 頃 as an initial writing of 傾.\n\nRelated forms add the invocation vessel and connect this posture with 稽首, the formal bow, and with 詣, divine arrival. The older definition of an unstraight head thus refers, in his account, to reverent inclination rather than an accidental crooked posture.\n\nBecause the divine appearance lasts only briefly, 頃 comes to denote a short interval, then a time or period more generally. Shirakawa records the separate land-measure use as well. The main unfolding joins the bowing posture, the brief encounter, and the temporal word.",
+  "explanation": "The two parts show a spirit arriving and a person with head bent in reverence. 頁 gives the figure of the worshipper. The bow is the leaning posture developed in 傾.\n\nA divine appearance lasts only a little while, so 頃 also marks a short interval. From that comes the ordinary Japanese use for time about a particular point, ‘around then’ or ‘around that time.’",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 頃",
-      "url": "https://kotobank.jp/word/%E9%A0%83-488090#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "字通 · 頃",
+      "url": "https://kotobank.jp/word/%E9%A0%83-488090",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 2082,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 298,
+    "selection_order": 174
+  }
 }

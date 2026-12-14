@@ -1,9 +1,10 @@
 # Editorial revision
 
-Completed locally on 2026-11-08: **400 entries** in the user's selected Jōyō on’yomi ranking. The next batch begins at rank 401.
+The site now has **600 edited entries**. The first 400 follow the original Jōyō on’yomi ranking. The latest 200 follow the hybrid first-occurrence list.
 
 - `frequency-0001-0200`: ranks 1–200, 夜 through 水. [Source ledger](editorial/frequency-0001-0200.json).
 - `frequency-0201-0400`: ranks 201–400, 決 through 価. [Source ledger](editorial/frequency-0201-0400.json).
+- hybrid-0001-0200 covers 犬 through 抱, the first 200 eligible characters in the hybrid CSV. It revises 157 existing explanations and adds 43 entries. [Source ledger](editorial/hybrid-0001-0200.json).
 
 The English explains Shirakawa's interpretation directly, without an author-narrator or book-by-book debate. It moves from the visible components through the object or ritual to the meanings. Genuine qualifications such as “probably” are retained. Romanized Japanese words mentioned in the prose use italics.
 
@@ -16,3 +17,5 @@ Each batch ledger records the exact order, source URLs, access dates, receipt ha
 Readings, glosses, identifiers, categories, illustrations, stroke animations, and interactive behaviour are preserved. The revisions concern explanations, their source footers, and editorial metadata. The existing generator supports explicit inline italic emphasis with single asterisks and escapes the remaining text safely. Original sizes, weights, typefaces, and character styling are preserved.
 
 The second batch updates only the canonical displayed records for duplicate headwords 記 and 練. Their unused source copies remain intact. Two existing illustration mismatches (減 and 練) are documented in its ledger for separate repair; this explanation revision preserves the image assets.
+
+The hybrid batch consulted all 200 headword articles from 字通 and compared 151 attributed 常用字解 excerpts for those headwords, plus 暮 for its discussion of 莫. The source ledger records the CSV order and article receipts. 梲 also links to the classical text for the appearance of that spelling in chapter nine.

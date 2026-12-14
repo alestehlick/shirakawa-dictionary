@@ -17,5 +17,28 @@
     "to establish",
     "to found"
   ],
-  "explanation": "A phono-semantic character: the left side is 木, “tree,” and the right side is the phonetic 尌 (ju), a sign depicting a drum being struck by hand. Shirakawa links this drum-beating component to agricultural rites—akin to the auspicious ceremony behind 嘉—in which a plow is ritually purified before a sacred receptacle and drums resound to drive off autumn pests and pray for abundant grain. With 木 added, 樹 evokes the idea that ritual drumbeats bolster the vital force of upright timber. From “tree” and “standing tree,” the sense extends to planting trees (jugei) and, by further development, to establishing or setting something firmly in place (juritsu)."
+  "explanation": "尌, the sound sign, is a hand striking a drum. An early form combining drum and plough suggests a rite in which the sound drove away what might hinder growth. With 木 added, the rite concerns trees and their thriving.\n\n樹 can mean a standing tree or the act of planting one. To cause a thing to stand and take root gives the wider sense ‘establish.’",
+  "sources": [
+    {
+      "title": "常用字解 · 樹 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12956403.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 樹",
+      "url": "https://kotobank.jp/word/%E6%A8%B9-526073#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 170,
+    "selection_order": 90
+  }
 }

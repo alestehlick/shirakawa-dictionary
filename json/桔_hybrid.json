@@ -1,0 +1,32 @@
+{
+  "id": "U+6854",
+  "kanji": "桔",
+  "on_readings_romaji": [
+    "kitsu",
+    "ketsu"
+  ],
+  "kun_readings_romaji": [
+    "hanetsurube"
+  ],
+  "meanings": [
+    "well-sweep support",
+    "bellflower (in 桔梗)"
+  ],
+  "explanation": "木 indicates wood and 吉 supplies the sound. The likely starting point is the wooden upright of a counterweighted well sweep.\n\nA long pole pivots on the upright to lower and lift the bucket, and 桔 singles out the supporting timber. The character also occurs in the plant name ‘Chinese bellflower’ (桔梗), read *kikyō* in Japanese. In that name the two characters together designate the flower.",
+  "sources": [
+    {
+      "title": "字通 · 桔",
+      "url": "https://kotobank.jp/word/%E6%A1%94-2785708",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 17,
+    "selection_order": 6
+  }
+}

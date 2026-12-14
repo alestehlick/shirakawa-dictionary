@@ -15,5 +15,28 @@
     "personal",
     "i"
   ],
-  "explanation": "私 is a compound graph that joins 禾, a stalk of grain, with ム, the form of a plow. It pictures someone tilling among the grain with a plow, and originally denoted a farming person—household dependents or bond peasants within a family sphere. From this sense of what belongs to one’s own household, the character came to mean the private or personal, set in contrast to 公, the public realm. In social terms, 公 marks the sphere of authority and the ceremonial court, while 私 points to the individuals who follow that authority; hence 公私 expresses the relation between ruler and the ruled."
+  "explanation": "禾 shows the grain and 厶 is a plough. The two together point to people bound to work the fields of a private household.\n\n私 first named such dependent cultivators. Once it came to stand on the private side of the distinction between public and personal affairs, it could describe doing something privately or for one's own benefit. The first-person Japanese word *watakushi* uses that personal sense.",
+  "sources": [
+    {
+      "title": "常用字解 · 私 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12273847.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 私",
+      "url": "https://kotobank.jp/word/%E7%A7%81-425153#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 51,
+    "selection_order": 23
+  }
 }

@@ -16,5 +16,28 @@
     "to surpass",
     "to exceed"
   ],
-  "explanation": "Shirakawa explains 越 as a phono-semantic compound: the movement element 走 combines with the phonetic 戉 (etsu), the form of a ritual broadax. In ancient practice, when people faced hazardous crossings, a consecrated axe served as a curse implement; by stepping over it, one drew its numinous power before setting out—an idea he also notes in the background of 往. With that ritual transfer of strength at its core, 越 comes to mean going on under the axe’s imbued power: to go over or beyond, to cross, to pass, and by extension to surpass or exceed."
+  "explanation": "走 supplies the movement and 戉, a broad axe, supplies the sound. A traveller crossing a dangerous stretch may have carried the axe as a ritual instrument for protection.\n\n越 is the passage made under that protection, from one side of the difficult place to the other. It extends to going beyond a boundary, exceeding a measure, or passing over an obstacle.",
+  "sources": [
+    {
+      "title": "常用字解 · 越 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5139432.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 越",
+      "url": "https://kotobank.jp/word/%E8%B6%8A-36743#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 82,
+    "selection_order": 44
+  }
 }

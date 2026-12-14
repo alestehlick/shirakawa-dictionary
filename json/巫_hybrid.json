@@ -1,0 +1,31 @@
+{
+  "id": "U+5DEB",
+  "kanji": "巫",
+  "on_readings_romaji": [
+    "fu"
+  ],
+  "kun_readings_romaji": [
+    "miko",
+    "kannagi"
+  ],
+  "meanings": [
+    "spirit medium"
+  ],
+  "explanation": "The two hands hold 工, an implement used to approach the god and discover its will. The figure gives the practitioner who handles that implement. Some early forms cross two such shapes.\n\nIn 尋 the tool is used to seek the god, and in 隱 to conceal its presence. 巫 can refer generally to a spirit medium, and later usage often reserves it for a woman while 覡 names a man.",
+  "sources": [
+    {
+      "title": "字通 · 巫",
+      "url": "https://kotobank.jp/word/%E5%B7%AB-122185#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 279,
+    "selection_order": 165
+  }
+}

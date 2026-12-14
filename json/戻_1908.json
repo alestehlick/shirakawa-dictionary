@@ -15,5 +15,28 @@
     "to put back",
     "to send back"
   ],
-  "explanation": "Originally written 戾, the graph joins 戸 (door, threshold) with 犬 (dog). In ancient practice the doorway was a vital liminal place, and a dog was buried there as a sacrificial act of exorcism to keep harmful spirits from entering. From this threshold-ritual image the character developed senses such as to run counter or oppose and also to reach or come to, and in certain contexts it could denote an offense or sin (as in 罪戻). In Japanese it came to be used for the everyday idea of returning or restoring, as in 返戻, 元に戻す, and 後戻り."
+  "explanation": "The old 戾 places a dog under a doorway. The dog was buried at the threshold as a sacrifice to bar harmful spirits from crossing.\n\nTo violate a boundary so guarded was a serious offence, giving 戾 the sense ‘go against’ or ‘transgress.’ It could also describe arriving at a place or stopping there. In Japanese, ‘return’ (*modoru*) and ‘put back’ (*modosu*) use this form.",
+  "sources": [
+    {
+      "title": "常用字解 · 戻 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28540203.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 戻",
+      "url": "https://kotobank.jp/word/%E6%88%BB-660816#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 230,
+    "selection_order": 130
+  }
 }

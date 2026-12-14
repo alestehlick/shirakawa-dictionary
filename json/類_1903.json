@@ -16,5 +16,28 @@
     "to resemble",
     "class"
   ],
-  "explanation": "In its original form, 類 combines 米 “rice,” 犬 “dog,” and 頁, which here portrays a figure in formal posture, hair bound and crowned for ritual. The graph pictures a worshipper, ceremonially attired and bowing, presenting rice and a dog as a sacrificial offering in a festival directed to Heaven. In rites to the Supreme Deity, the dog was roasted so that its fragrance would rise to the sky—a sense reflected in the Book of Documents, Shun Canon: 肆類于上帝, “he offered a special類-sacrifice to the Highest.” Later standardization replaced the dog component 犬 with the human figure 大, obscuring the original act of canine sacrifice, and the character broadened in use to mean “to be alike” and “kind, sort.” When the altar sign 示 is added to this graph, it yields 禷 (read rui), preserving the older, specifically ritual meaning of worship."
+  "explanation": "In 類, rice and a sacrificial dog are presented by a person in ritual dress, represented by 頁. 類 was the name of a sacrifice to heaven.\n\nThe rite sought accord with heaven, and the word could describe conformity to what was approved or held as a standard. Things that agree in their character can be classed together, giving the familiar senses ‘kind,’ ‘class,’ and ‘resemble.’",
+  "sources": [
+    {
+      "title": "常用字解 · 類 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28485154.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 類",
+      "url": "https://kotobank.jp/word/%E9%A1%9E-660263#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 285,
+    "selection_order": 168
+  }
 }

@@ -1,0 +1,41 @@
+{
+  "id": "U+83AB",
+  "kanji": "莫",
+  "on_readings_romaji": [
+    "baku",
+    "bo"
+  ],
+  "kun_readings_romaji": [
+    "higure",
+    "nashi",
+    "nakare"
+  ],
+  "meanings": [
+    "none or do not",
+    "dusk"
+  ],
+  "explanation": "The sun, 日, is low among the grass. The old form pictures it sinking until little of its light remains, and originally gave the word for dusk. 莫 was also borrowed to say ‘none’ or to prohibit an action.\n\nAs that use took hold, another 日 was added below to make 暮 and keep the sense of evening distinct. Classical 莫 often means ‘no one’ or ‘do not.’",
+  "sources": [
+    {
+      "title": "字通 · 莫",
+      "url": "https://kotobank.jp/word/%E3%81%B0%E3%81%8F%E3%81%BC%E3%81%B2%E3%81%90%E3%82%8C%E3%81%8F%E3%82%89%E3%81%84%E3%81%8A%E3%81%9D%E3%81%84%E3%81%AA%E3%81%97-2789766",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "常用字解 · 暮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25024882.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 321,
+    "selection_order": 185
+  }
+}

@@ -15,16 +15,24 @@
     "full or ample",
     "I in later usage"
   ],
-  "explanation": "俺 is semantic–phonetic, using 奄 as the phonetic en and 人 for the human sphere. Shirakawa connects 奄 with covering over something and places it with related words of similar sound.\n\nThe older definition of 俺 is large or ample. He compares the adjacent dictionary entry for 伴 and its relation to bodily fullness, showing that the earlier meaning differs from the familiar modern pronoun.\n\nThe first-person use appears later, notably in Yuan drama. Shirakawa records that change without offering a complete intervening history. The entry should therefore distinguish the older descriptive word from the later self-reference, rather than inventing a literal component scene in which a person announces an identity. Japanese ore belongs to that received pronominal range.",
+  "explanation": "亻 marks a person and 奄 supplies the sound. 奄 carries the idea of covering or enveloping, and the early gloss for 俺 is ‘large.’ A separate use appears in songs and plays of the Yuan period, where a speaker can use the character to refer to himself. In Japanese, the familiar, commonly masculine ‘I’ (*ore*) is written with the same character.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 俺",
-      "url": "https://kotobank.jp/word/%E4%BF%BA-455493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "字通 · 俺",
+      "url": "https://kotobank.jp/word/%E4%BF%BA-455493",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 2106,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 7,
+    "selection_order": 4
+  }
 }

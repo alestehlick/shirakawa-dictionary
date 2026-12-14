@@ -16,5 +16,28 @@
     "envoy",
     "to dispatch"
   ],
-  "explanation": "Shirakawa explains 使 as a picto‑phonetic character with 史 supplying the on‑reading shi. In the oracle‑bone and bronze scripts, 史 and 使 are essentially the same figure: a covenant vessel (sai) fastened to a tall, forked wooden staff held aloft in the hand during state rites for ancestral spirits. When envoys set out to the provinces to offer sacrifices to mountains and rivers, they carried this ritual staff fitted with the covenant receptacle and streamers. Thus 使 first meant an envoy or messenger and, by extension, the act of dispatching one, later broadening to the general sense of using people or things. The same ritual scene also lies behind 事, whose early graph matches those of 史 and 使."
+  "explanation": "The sound sign 史 is connected with a rite in which a hand raises a staff fitted with a prayer vessel. When rites for mountains or rivers were performed away from the centre, the person sent out bore such an object.\n\n使 named the emissary and the act of sending someone on a charge. From dispatching someone to act comes employing them or causing them to do something.",
+  "sources": [
+    {
+      "title": "常用字解 · 使 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12275677.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 使",
+      "url": "https://kotobank.jp/word/%E4%BD%BF-71668#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 151,
+    "selection_order": 77
+  }
 }

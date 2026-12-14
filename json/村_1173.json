@@ -12,5 +12,28 @@
     "village",
     "hamlet"
   ],
-  "explanation": "A phono-semantic graph. The element 寸 serves as the phonetic, giving the on-yomi son (as in 忖 “to gauge”). In earlier times the word was written 邨, a form composed of 屯 and 邑. Shirakawa explains 邑 as a picture of a walled enclosure with a kneeling person within, expressing people gathered inside fortifications and, by extension, meanings such as capital, town, and village. From the Eastern Jin period onward—already seen in Tao Yuanming’s writings—the form 村 came into use and thereafter became the customary character for “village.”"
+  "explanation": "The earlier 邨 pairs the settlement sign 邑 with 屯. 屯 depicts threads drawn together and fastened at the edge of woven cloth.\n\nHere the gathering is of people who settle in one place. The later 村 uses 寸 for the sound and carries on the meaning of a village. It can also suggest the countryside and the life of a settled rural community.",
+  "sources": [
+    {
+      "title": "常用字解 · 村 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15440060.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 村",
+      "url": "https://kotobank.jp/word/%E6%9D%91-140799#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 288,
+    "selection_order": 171
+  }
 }

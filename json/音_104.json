@@ -16,5 +16,28 @@
     "timbre",
     "news"
   ],
-  "explanation": "Shirakawa views 音 as a compound built on 言, combining the form of a tattooing needle set above a ritual covenant vessel (sai) into which oath-texts were placed when one swore before the gods, accepting tattooing as the penalty for deceit. It first evoked solemn words addressed to the deities. In the deep quiet of night, when the gods answered, a faint resonance was believed to arise from within that vessel; the short vertical stroke inside marks this inner echo, and so the graph came to mean “sound.” 音 is thus the otonai, the visiting sound of the gods—their will revealed by a subtle auditory sign. This nocturnal, scarcely audible quality is mirrored in related graphs: 闇 conjures the gods’ sound welling up from the vessel set before the double doors (門) of the household altar, hence “darkness,” and 瘖 expresses the blurring or hindrance of speech. Beyond “sound,” the character extends to musical tones, news or report of a person, and the nuance of tone or timbre."
+  "explanation": "言 shows an oath spoken before a prayer vessel, with the needle above it signifying the penalty for breaking the oath. 音 adds a horizontal stroke inside the vessel. It marks the faint resonance by which a god answers the prayer, heard when the surroundings are still.\n\nThe sound first signals a presence. The word later encompasses sound in general, including a tone or a musical note.",
+  "sources": [
+    {
+      "title": "常用字解 · 音 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5815450.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 音",
+      "url": "https://kotobank.jp/word/%E9%9F%B3-40693#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 103,
+    "selection_order": 50
+  }
 }

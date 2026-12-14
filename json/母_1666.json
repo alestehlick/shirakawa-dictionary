@@ -15,5 +15,28 @@
     "origin",
     "source"
   ],
-  "explanation": "This character is a pictograph of a woman’s torso with prominent breasts, and so first named the mother. From that core image it naturally came to denote a grandmother or a wet nurse, and by extension anything that serves as a root or source, like a mother who brings forth a child. In related graphs, 每 (later written 毎) shows a woman with her hair tied and set with a fixed ornament; 敏 adds the hand element 又 to that hairpiece, depicting the act of attentively arranging it—hence the sense of earnest, ritual effort."
+  "explanation": "The figure begins with the kneeling woman of 女 and marks the two breasts. It is the mother, understood through her capacity to nourish.\n\nThe word could also be used of a nurse or an older woman. On bronzes it can follow a woman's name as a respectful title. The same idea of what sustains or gives rise to something survives in the wider sense ‘source’ or ‘origin.’",
+  "sources": [
+    {
+      "title": "常用字解 · 母 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25020676.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 母",
+      "url": "https://kotobank.jp/word/%E6%AF%8D-115871#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 27,
+    "selection_order": 12
+  }
 }

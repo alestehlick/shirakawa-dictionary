@@ -1,0 +1,33 @@
+{
+  "id": "U+8B02",
+  "kanji": "謂",
+  "on_readings_romaji": [
+    "i"
+  ],
+  "kun_readings_romaji": [
+    "iu",
+    "nazukeru",
+    "omou"
+  ],
+  "meanings": [
+    "say or mean",
+    "call by a name"
+  ],
+  "explanation": "言 identifies speech and 胃 supplies the sound. On an old sword inscription 胃 alone writes the verb in the act of naming the sword.\n\nThat is probably the earliest sense of 謂. Naming something is one way of saying what it is, so the word also came to mean ‘say,’ ‘call,’ or ‘mean.’ In classical writing it may introduce what a speaker takes something to be, even when those words are said only inwardly.",
+  "sources": [
+    {
+      "title": "字通 · 謂",
+      "url": "https://kotobank.jp/word/%E8%AC%82-429972#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 56,
+    "selection_order": 28
+  }
+}

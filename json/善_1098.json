@@ -16,5 +16,28 @@
     "virtuous",
     "skillful"
   ],
-  "explanation": "This character is a compound ideograph built from a sacred sheep and two instances of the speech element 言. In its archaic form, 言 did not simply mean “speech”: it pictured a tattooing needle 辛 set over a covenant vessel (sai) that held prayers to the gods, and thus signified words sworn before the divine—oaths made under penalty of tattooing if broken. Placing two 言 on either side of 羊 evokes the accuser and the accused taking oaths on the occasion of a divine ordeal, with the sacred sheep—likened to the discerning ‘divine dissection sheep’ (解廌)—set between them as judgment was sought. Originally a juridical term for this oath-taking rite, the graph came to express fulfilling the divine will, hence “good” and “right,” and by extension “excellent,” “skillful,” and even the sense of being on good terms."
+  "explanation": "In 譱, the older form, two 言 stand beneath 羊. The two utterances are the oaths of opposing parties. The animal is the sacred, sheep-like creature used to determine their case.\n\nThe parties swear before the god and submit to the judgment. 善 describes what passes that test and accords with the divine will. The sense was carried into ordinary judgments of what is right, what is good, and who does something well.",
+  "sources": [
+    {
+      "title": "常用字解 · 善 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14892701.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 善",
+      "url": "https://kotobank.jp/word/%E5%96%84-87958#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 80,
+    "selection_order": 43
+  }
 }

@@ -14,5 +14,28 @@
     "gem",
     "precious stone"
   ],
-  "explanation": "A pictograph of three pieces of jade threaded on a cord, with early forms even showing the string passing through at the top and bottom, evoking pendant jades that hung from a leather girdle. Ancient people felt that lustrous, adamantine jade held a living energy or spirit, and they fastened it to the body to draw on that power. Jade was also central to funerary rites; the tomb of Queen Consort Fu Hao, wife of the Yin king Wu Ding some 3,300 years ago, yielded a great number of exquisitely worked jades. In Japanese the reading \"tama\" connects with \"tamashii\" (spirit), and the graph serves as a laudatory epithet in compounds such as \"gyokuza\" (the imperial throne)."
+  "explanation": "Three pieces of jade on a string make up the earliest figure. Worn against the body, such jade could be used to renew the wearer's vital force. Worked jade also served as a ritual instrument or offering.\n\nSome old forms resemble 王. The dot in 玉 distinguishes the two in modern writing. As a word, 玉 can name jade or another precious stone and can also be used in praise of something of exceptional value.",
+  "sources": [
+    {
+      "title": "常用字解 · 玉 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9543185.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 玉",
+      "url": "https://kotobank.jp/word/%E7%8E%89-53197#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 43,
+    "selection_order": 21
+  }
 }

@@ -11,5 +11,28 @@
     "money",
     "treasure"
   ],
-  "explanation": "A picto-phonetic character: 化 supplies the on reading ka and, as a graph that originally shows two bodies laid out, carries the sense of change—hence exchange—while 貝 depicts the cowry shell used as early currency. In antiquity, such South Sea cowries were prized as “shell money” (貝貨) and revered for their life-producing power. As media of exchange later broadened to bronze tools and textiles, the graph appears in terms like 刀貨 (“knife money”) and 貨幣 (“coinage,” with 幣 meaning silk). Rooted in this history, 貨 came to denote money and valuables, and by extension goods, wares, and treasure."
+  "explanation": "貝 recalls shells used as money, and 化 supplies the sound. The change associated with 化 may also suggest exchange, something passing from one holding to another. The earliest sense of 貨 is currency or wealth that can be traded.\n\nIt extends to the goods for which money is exchanged and to dealing in those goods. Both the money and the merchandise can be 貨.",
+  "sources": [
+    {
+      "title": "常用字解 · 貨 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/6135200.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 貨",
+      "url": "https://kotobank.jp/word/%E8%B2%A8-456322#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 161,
+    "selection_order": 84
+  }
 }

@@ -15,5 +15,28 @@
     "to understand",
     "to govern"
   ],
-  "explanation": "The character combines 矢, an arrow revered as a sacred token of oath-taking, with 口 not as a mouth but as the ritual sai, a vessel that held written prayers offered to the gods. In ancient rites one swore upon the arrow—sometimes even breaking it as a pledge—and placed the covenant text in the vessel. From this image of a solemn vow made before the deities arose the sense of knowing with clarity: to know, to be enlightened. By extension it also came to mean to preside or govern, as in matsurigoto o shiran to su. The older counterpart 智 adds 干, a shield—another sacred implement—further highlighting the ritual context; accordingly, 智 is used for nominal notions like wisdom and knowledge, while 知 expresses the verbal idea of knowing."
+  "explanation": "矢 is the arrow used as the sign of an oath. It could be broken as part of swearing the oath. The 口 beside it holds the prayer placed before the god.\n\nThrough this act the parties establish what each has pledged and can know it with certainty. 知 thus means to know clearly, to recognize, or to understand. Its use in official titles extends to knowing and taking charge of the affairs of an office.",
+  "sources": [
+    {
+      "title": "常用字解 · 知 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/17358695.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 知",
+      "url": "https://kotobank.jp/word/%E7%9F%A5-564881#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 70,
+    "selection_order": 36
+  }
 }

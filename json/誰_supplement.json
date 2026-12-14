@@ -14,16 +14,24 @@
     "which person",
     "to question someone's identity"
   ],
-  "explanation": "誰 combines 言 with 隹 as the phonetic sui. Shirakawa connects the bird element with the ancient practice of bird divination, comparing the roles of 隹 in related characters.\n\nHe proposes that 誰 originally concerned identifying an unspecified person by such a divinatory procedure. The older definition describes challenging or asking someone's identity, preserving the question directed toward determining who the person is.\n\nMany interrogatives borrow a graph whose original meaning lies elsewhere. Shirakawa considers 誰 closer to its original function because the procedure itself asks for an identity. He also compares 推, inference or conjecture, within the related vocabulary. This is his proposed divinatory background to the ordinary question who, rather than a general claim that every modern question involves an omen.",
+  "explanation": "The bird 隹 supplies the sound and suggests the use of birds in divination. With 言, the question is put in words in order to identify an unknown person.\n\n誰 probably comes from such a way of asking for a determination. It is now the ordinary question ‘who?’ Its older use in a challenge, calling on someone to identify themselves, retains the force of finding out exactly who is there.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 誰",
-      "url": "https://kotobank.jp/word/%E8%AA%B0-539457#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "字通 · 誰",
+      "url": "https://kotobank.jp/word/%E8%AA%B0-539457",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 2069,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 226,
+    "selection_order": 129
+  }
 }

@@ -18,5 +18,28 @@
     "rule",
     "everlasting"
   ],
-  "explanation": "常 is a phono-semantic character built on 尚 as its phonetic, with the cloth element 巾 added. The Shuowen glosses 尚 as the lower train of a garment, linking the composite form to the trailing hem (裳). In bronze inscriptions, 尚 already appears with the sense of constancy, as in the line 必尚卑厥處邑, meaning let him always dwell in his village. From the notion of a garment’s train whose length is fixed by rule, the character took on the ideas of standard and norm, which then broadened into temporal senses such as habitual, usual, and always. It can also stand in for 嘗 with the meaning once, and in Japanese it includes the reading toko in words like 常夏, everlasting summer."
+  "explanation": "The lower 巾 is cloth and 尚 supplies the sound. 常 was associated with 裳, the garment hanging below the waist. Its fixed length gives the idea of something kept to a measure.\n\nFrom that come a standing rule and what remains constant. Applied to time, a thing that holds steady becomes what is always or ordinarily the case. Bronze inscriptions already use the 尚 form for staying continually in a place and for an ordinance meant to endure.",
+  "sources": [
+    {
+      "title": "常用字解 · 常 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13718055.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 常",
+      "url": "https://kotobank.jp/word/%E5%B8%B8-530514#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 8,
+    "selection_order": 5
+  }
 }

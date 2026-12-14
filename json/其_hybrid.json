@@ -1,0 +1,32 @@
+{
+  "id": "U+5176",
+  "kanji": "其",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "mi",
+    "sono"
+  ],
+  "meanings": [
+    "winnowing basket",
+    "its or their"
+  ],
+  "explanation": "The early graph is a winnowing basket used to shake grain free of chaff. Later bronzes sometimes depict the action of winnowing.\n\nAfter the form came into use as a pronoun and particle, the basket was distinguished in writing as 箕, with bamboo above the old 其. In a classical sentence 其 can point back to someone or something already named, often as ‘its’ or ‘their.’ It can also give a question or assertion an added turn of emphasis.",
+  "sources": [
+    {
+      "title": "字通 · 其",
+      "url": "https://kotobank.jp/word/%E5%85%B6-515198#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 36,
+    "selection_order": 18
+  }
+}

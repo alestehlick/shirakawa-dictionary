@@ -16,5 +16,28 @@
     "village",
     "town"
   ],
-  "explanation": "Shirakawa sees 井 as a pictograph of the igeta, the crossed wooden crib that reinforces a well’s mouth. In antiquity this same lattice-like form was used broadly for framed or restraining structures: the shackle used in punishment, a pitfall for trapping people or animals, and the outer frame of a mold. These senses were later distinguished as separate characters—刑 for the shackle, 穽 (阱) for the pit, and 型 and 形 for the mold and form—where the old 井 shape was remodeled as 开 within them. To make the “well” meaning explicit, a ladle/pot sign was sometimes added, producing 丼, which in Japan came to denote the donburi bowl. From its original picture, 井 thus means a well and its wooden frame, and by extension could also refer to a settlement such as a village or town."
+  "explanation": "Four timbers crossing at the corners make the square frame at the mouth of a well. The shape can stand for the frame itself or for the well below it.\n\nEarly writing also uses similar frames in graphs for a mould, a restraint, and a pit. In each case the grid supplies a visible outline suited to a different enclosed structure.",
+  "sources": [
+    {
+      "title": "常用字解 · 井 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14210009.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 井",
+      "url": "https://kotobank.jp/word/%E4%BA%95-429843#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 180,
+    "selection_order": 97
+  }
 }

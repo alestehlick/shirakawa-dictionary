@@ -17,5 +17,28 @@
     "to master",
     "to suffer"
   ],
-  "explanation": "Shirakawa reads 窮 as a compound of 穴, a hole or cave, and 躬, the body bent over. It pictures a person pressing their body into a cramped cavity, movement restricted and freedom pinched. From this image come senses of being straitened or driven to the limit—hence “to be at a loss” or “in extremity.” Because the body must bend to reach the innermost recess, the graph also came to express probing to the utmost, the act of pursuing something to its end—“to investigate thoroughly” and “to master.” The bent-body element is close in sound and sense to 究 “to exhaust,” and the notion of the “ultimate” preserves the idea of reaching the furthest point. By extension, it can depict the distress and suffering of a life pressed into narrow circumstances."
+  "explanation": "A body, 躬, is caught inside a cramped opening. There is no space to advance or draw back freely. 窮 describes reaching such a limit, from being hard pressed or destitute to exhausting what is available.\n\nAn inquiry can also be pursued to the point where there is nothing further to uncover. In that use 窮 is to investigate something to the end.",
+  "sources": [
+    {
+      "title": "常用字解 · 窮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9048727.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 窮",
+      "url": "https://kotobank.jp/word/%E7%AA%AE-476571#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 259,
+    "selection_order": 149
+  }
 }

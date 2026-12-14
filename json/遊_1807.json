@@ -15,5 +15,28 @@
     "to wander",
     "to travel"
   ],
-  "explanation": "Shirakawa understands 遊 as a picto-phonetic character built on 旃, which combines a flagstaff with a fixed streamer and the figure of a person, depicting someone holding up the clan banner. Because the divine spirit was believed to dwell in that flag, 旃 originally meant to raise the banner and set out. From this base came 遊 and its variant 游: the Shuowen explains 游 in terms of the hanging streamers of a flag (旒), while 遊 was formed by adding the walking element 辵 to 旃 to express movement; a related form, 游, later specialized in the sense “to swim.” In origin, then, 遊/游 evoked the untrammeled going of the indwelling spirit—the leisurely progress of the gods—and only later broadened to the human sense of play and carefree wandering."
+  "explanation": "斿 shows a person carrying a banner on which the spirit of the clan is thought to dwell. Going out with the banner is a journey undertaken with that spirit.\n\n辶 emphasizes the going, while 游, with water, can describe moving or floating on water. A spirit's freedom to range abroad underlies the later senses of wandering at leisure, travelling for pleasure, and playing.",
+  "sources": [
+    {
+      "title": "常用字解 · 遊 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26931718.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 遊",
+      "url": "https://kotobank.jp/word/%E9%81%8A-650050#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 204,
+    "selection_order": 114
+  }
 }

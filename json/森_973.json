@@ -13,5 +13,28 @@
     "forest",
     "dense woods"
   ],
-  "explanation": "This character is a compound ideograph built from three instances of the tree graph 木. Brought together, the three trees express not a modest grove like 林—often a stand of trees near human settlements—but a broad, primeval expanse where trees grow thick and wild. Such deep woods were imagined as the dwelling place of deities, and in antiquity even 社 (shrine) could be read mori, “woods.” From this sense arises the compound 森厳 (shingen), describing a solemn, awe‑filled atmosphere in which the presence of the gods can be felt."
+  "explanation": "Three trees, 木, stand together to suggest growth dense enough to form a forest. The number gives a sense of abundance.\n\nIt can also convey the deep shade or stillness of a thick stand of trees. In Japanese a grove could be the dwelling of a god. That association survives in uses of *mori* for the grove around a shrine.",
+  "sources": [
+    {
+      "title": "常用字解 · 森 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13937296.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 森",
+      "url": "https://kotobank.jp/word/%E6%A3%AE-142828#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 283,
+    "selection_order": 167
+  }
 }

@@ -1,0 +1,31 @@
+{
+  "id": "U+7634",
+  "kanji": "瘴",
+  "on_readings_romaji": [
+    "shō"
+  ],
+  "kun_readings_romaji": [
+    "yamai"
+  ],
+  "meanings": [
+    "miasma",
+    "local fever"
+  ],
+  "explanation": "疒 marks illness and 章 supplies the sound. 瘴 refers to fevers associated in early accounts with the humid lands of the south.\n\nHistories describe outbreaks among troops stationed there, and the name also came to be used of the harmful air that people thought brought on the illness. It is that older sense of noxious vapour that survives in ‘miasma’ (瘴気).",
+  "sources": [
+    {
+      "title": "字通 · 瘴",
+      "url": "https://kotobank.jp/word/%E3%81%97%E3%82%88%E3%81%86%E3%82%84%E3%81%BE%E3%81%84-2787836",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 335,
+    "selection_order": 198
+  }
+}

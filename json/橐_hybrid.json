@@ -1,0 +1,32 @@
+{
+  "id": "U+6A50",
+  "kanji": "橐",
+  "on_readings_romaji": [
+    "taku"
+  ],
+  "kun_readings_romaji": [
+    "fukuro",
+    "fuigo"
+  ],
+  "meanings": [
+    "sack",
+    "bellows (in 橐籥)"
+  ],
+  "explanation": "The simpler figure survives in 東. It shows a bag tied at the top and bottom. When 東 became the regular writing for ‘east,’ the bag acquired a separate graph with 石 added for its sound.\n\n橐 is a sack, often a small one. In ‘bellows’ (橐籥) the bag is opened and compressed to send out air. That working bag is the one evoked by the comparison in the Tao Te Ching.",
+  "sources": [
+    {
+      "title": "字通 · 橐",
+      "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%B5%E3%81%8F%E3%82%8D%E3%81%B5%E3%81%84%E3%81%94%E3%81%86-2788815",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 244,
+    "selection_order": 141
+  }
+}

@@ -16,5 +16,28 @@
     "as if",
     "to be equal to"
   ],
-  "explanation": "A compound graph formed from 女 and 口. Here 女 portrays a miko, a female shaman, and 口 represents the sai, a ritual receptacle into which covenant writings and prayers to the gods were placed. In the ancient image, the shamaness chants and seeks the deity’s will, receives the oracle, and conveys it. From this sense of aligning oneself with the revealed intention arises the meaning “as, like,” the desire to be in harmony with that will; the Japanese readings gotoshi and shiku evoke matching or becoming equal—drawing near to the divine pattern. Its structure is akin to 若."
+  "explanation": "A woman officiating at a rite kneels before a vessel holding a prayer. She seeks the god's decision and follows what is revealed. To bring an action into accord with that decision gives 如 its sense of conforming to something.\n\nFrom there comes the comparison ‘as’ or ‘like,’ when one thing is said to be in the same state as another. In a question such as 如何, the issue is what course is to be followed.",
+  "sources": [
+    {
+      "title": "常用字解 · 如 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13397913.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 如",
+      "url": "https://kotobank.jp/word/%E5%A6%82-502896#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 261,
+    "selection_order": 151
+  }
 }

@@ -15,5 +15,28 @@
     "to want",
     "to wish"
   ],
-  "explanation": "欲 is a phono-semantic character built on a specific form of 谷 used as a phonetic to signal the on-reading yoku (also seen in 俗, 容, and 浴), distinct from the 谷 read koku meaning “valley.” In the related graph 容, the writing depicts a sacred “sai” vessel into which petitions to the gods are placed within an ancestral mausoleum, with a faint manifestation of numinous breath appearing above it. 欲 expresses the yearning to behold that numinous form, and from this sense of longing it came to mean “to desire, to wish.” The same phonetic element appears in 浴 (yoku, “to bathe”). In Japanese usage, 欲 also serves in the adjective hoshii, “to want.”"
+  "explanation": "The sound sign 谷 is the one shared with 容 and 浴. In the ancestral shrine a prayer vessel is offered, and the spirit's form becomes faintly visible over it. That appearance is 容.\n\nTo long to see the spirit is 欲. From the wish to behold something sacred the word extends to wishing, wanting, and desire in general. The related form 慾 can make the sense of personal appetite explicit.",
+  "sources": [
+    {
+      "title": "常用字解 · 欲 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/27401244.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 欲",
+      "url": "https://kotobank.jp/word/%E6%AC%B2-653651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 31,
+    "selection_order": 14
+  }
 }

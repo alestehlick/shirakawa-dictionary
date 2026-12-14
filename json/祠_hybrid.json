@@ -1,0 +1,33 @@
+{
+  "id": "U+7960",
+  "kanji": "祠",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "matsuru",
+    "matsuri",
+    "hokora"
+  ],
+  "meanings": [
+    "worship",
+    "shrine"
+  ],
+  "explanation": "The altar sign 示 places the word in worship. The sound sign 司 shows the act of opening a prayer and seeking the god's intention. To present the words of the prayer in the rite is 祠.\n\nIt can name the rite, including a spring observance, or the place where it is carried out. This gives its sense of a shrine, especially a small place set apart for worship.",
+  "sources": [
+    {
+      "title": "字通 · 祠",
+      "url": "https://kotobank.jp/word/%E7%A5%A0-515252#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 202,
+    "selection_order": 112
+  }
+}

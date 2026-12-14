@@ -14,5 +14,28 @@
     "thief",
     "robber"
   ],
-  "explanation": "Shirakawa reads 盗 as a compound graph whose earliest form pairs 次 with a dish of blood. 次 itself combines water with a figure shown mouth agape and drooling—the same imagery that underlies the character for slobber—while the dish signifies blood set out for a solemn rite. Put together, 盗 depicts saliva defiling the blood in a ritual bowl at a blood-oath ceremony. From this vivid scene it came to mean the one who desecrates and breaks a sworn pact: a traitor to the community. In early usage, refugees and defectors could be branded 盗, and even Confucius, during his periods of exile, was treated as such. Closely related is 賊, which shows a sacred oath engraved on a bronze tripod being gouged with a halberd—another image of oath-breaking. Both graphs originally denoted public criminals; only later did 盗 develop its common senses of “to steal” and “thief.”"
+  "explanation": "In 盜 the top shows saliva issuing from a person's mouth. The dish below probably held the blood for an oath binding a community. Spitting into the dish fouls the blood and breaks the bond.\n\nIn early accounts 盜 can designate a fugitive who has broken with a community. The breach of what was pledged extends to taking what one has no right to take, the familiar sense ‘steal.’",
+  "sources": [
+    {
+      "title": "常用字解 · 盗 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/21710986.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 盗",
+      "url": "https://kotobank.jp/word/%E7%9B%97-579388#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 163,
+    "selection_order": 86
+  }
 }

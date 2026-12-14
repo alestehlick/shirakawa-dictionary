@@ -18,5 +18,28 @@
     "deed",
     "for the sake of"
   ],
-  "explanation": "Shirakawa explains 為 as a compound that joins 象, “elephant,” with a hand (shown as 又 or 爪). The hand is added to the tip of the elephant’s trunk, picturing the handling or employing of an elephant. From this vivid image arise the senses “to do, perform,” “to use,” and “to make,” and by extension “act, deed.” In the Shang period, elephants lived as far north as the Yangtze, and it is plausible that large building projects and palace complexes were carried out with their help; the many ivory relics that remain attest to their presence."
+  "explanation": "The early form of 爲 shows a hand at an elephant's trunk, directing the animal. Putting its strength to work gives the idea of doing a task or making something.\n\n為 can also treat or take one thing as another, and in that use can introduce a thought or judgment. Classical writing gives it further work as a verb of being and as a marker of purpose, ‘for the sake of.’",
+  "sources": [
+    {
+      "title": "常用字解 · 為 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4739126.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 為",
+      "url": "https://kotobank.jp/word/%E7%82%BA-429915#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 73,
+    "selection_order": 39
+  }
 }

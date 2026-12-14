@@ -12,5 +12,28 @@
     "the public",
     "the masses"
   ],
-  "explanation": "This is a compound graph. In early forms it combines the sign for city walls—an enclosure—set above three human figures aligned in a row, vividly showing many people gathered within a settlement and thus giving the sense of “many.” To clarify the enclosure sign, compare 邑, which adds the side-view of a kneeling person (巴) to the same walled shape to depict people within the city and so mean “capital,” “city,” or “village.” In bronze inscriptions the enclosure is sometimes written as an eye (目), hinting at people being in view or under observation. From these images the character comes to mean a large number of people—the populace, the common folk."
+  "explanation": "Three people stand beneath 囗, the outline of a walled settlement. They represent the people within it, giving 衆 the meaning ‘the multitude.’ In later forms the enclosure can resemble an eye.\n\nBronze inscriptions use 衆 for groups of dependants serving in war or agricultural work. The word treats such people collectively, which makes it apt for a crowd or the public as a whole.",
+  "sources": [
+    {
+      "title": "常用字解 · 衆 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13066965.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 衆",
+      "url": "https://kotobank.jp/word/%E8%A1%86-526039#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 62,
+    "selection_order": 33
+  }
 }

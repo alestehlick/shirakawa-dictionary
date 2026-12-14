@@ -1,0 +1,31 @@
+{
+  "id": "U+6043",
+  "kanji": "恃",
+  "on_readings_romaji": [
+    "ji"
+  ],
+  "kun_readings_romaji": [
+    "tanomu",
+    "yoru"
+  ],
+  "meanings": [
+    "rely on"
+  ],
+  "explanation": "寺 supplies the sound and carries the sense of holding on to something. With the heart at the left, 恃 is having someone or something one counts on.\n\nAn old poem asks who a child could rely on in the mother's absence, using 恃 for that reliance. In classical writing the word may describe trust or dependence, or the confidence of someone who is counting on an advantage.",
+  "sources": [
+    {
+      "title": "字通 · 恃",
+      "url": "https://kotobank.jp/word/%E6%81%83-515319#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 135,
+    "selection_order": 66
+  }
+}

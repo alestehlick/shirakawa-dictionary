@@ -16,5 +16,28 @@
     "to yield",
     "to submit"
   ],
-  "explanation": "A pictograph of an animal that bends its tail and crouches. The graph centers on 尸, depicting the upper half of the animal’s body; in older forms a long, furry tail is clearly drawn below. The element 出 represents the footprint form 止 with a curved stroke indicating the heel. Together they show a creature lowering itself with its tail tucked, hence the senses “stoop, crouch” and, by extension, “bend.” Because a tucked tail signals willing submission and obedience, the character also came to mean “yield” or “submit.” This image lives on in words such as 窟, “cave,” conceived as the dwelling of such an animal, and in 窮屈, “cramped,” evoking the confined posture of life in a rock cave."
+  "explanation": "The upper outline is an animal's body. The part that now looks like 出 depicts its tail bent under as it crouches.\n\nThe animal lowers itself and draws in its tail, giving ‘bend’ or ‘crouch.’ The gesture can also signal submission. From this use come yielding under pressure and having one's movements or wishes constrained.",
+  "sources": [
+    {
+      "title": "常用字解 · 屈 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9770656.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 屈",
+      "url": "https://kotobank.jp/word/%E5%B1%88-484250#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 250,
+    "selection_order": 145
+  }
 }

@@ -16,5 +16,28 @@
     "first of the ten heavenly stems",
     "first rank"
   ],
-  "explanation": "The character began as a picture of a tortoise’s plastron, the belly shell marked by two seam lines that intersect at the center, drawn as a simple cross in oracle-bone and early forms. Later, scribes added the upper outline of the shell, yielding the shape now recognized as 甲. By likening a warrior’s protection to the tortoise’s hard casing, the graph came to mean armor and, by extension, a helmet. It also names the first of the ten heavenly stems, from which it further conveys the sense of being the first or occupying the leading rank."
+  "explanation": "One of the earliest signs is a cross like the meeting of the lengthwise and transverse seams on the underside of a tortoise shell. Later forms set an outline of the shell around it. Its hard covering gives 甲 the sense of armour and, by extension, a helmet or other protective casing.\n\n甲 also stands first among the ten heavenly stems. Its Japanese calendar name *kinoe* reflects its place as the first of the two stems associated with wood.",
+  "sources": [
+    {
+      "title": "常用字解 · 甲 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10811265.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 甲",
+      "url": "https://kotobank.jp/word/%E7%94%B2-48403#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 32,
+    "selection_order": 15
+  }
 }

@@ -14,5 +14,28 @@
     "to venture",
     "bold"
   ],
-  "explanation": "In the bronze inscriptions, 敢 depicts a ritual scene: fragrant wine is ladled with a shaku to purify the worship site as the gods are formally invited. Because this invitation rite is conducted with care and reverence, the character first conveys acting with restraint and respect. A related sacred setting is evoked in 嚴 (厳), where two covenant vessels (sai) holding written prayers are placed at a rocky dwelling of the gods—an act carried out with awe-filled deliberation. From this atmosphere of solemn, intentional performance, 敢 came to express venturing to act—boldly, and with resolve."
+  "explanation": "The bronze forms depict a ladle pouring fragrant sacrificial wine to cleanse the place where a god will be received. The action calls for great reverence.\n\nEarly dedications can use 敢 for respectfully undertaking what follows. To take such a step despite awe or hesitation gives ‘venture’ or ‘dare.’ In a negative expression it can mark an action one would not presume to take.",
+  "sources": [
+    {
+      "title": "常用字解 · 敢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8485137.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 敢",
+      "url": "https://kotobank.jp/word/%E6%95%A2-469068#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 189,
+    "selection_order": 103
+  }
 }

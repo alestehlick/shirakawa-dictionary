@@ -15,5 +15,28 @@
     "to pickle",
     "to steep"
   ],
-  "explanation": "漬 is a phono-semantic character: the water element (氵) points to liquid and immersion, while 責 functions as the phonetic that supplies the sound. The Shuowen glosses it as hitasu—soaking in water and washing—so from the start it names thorough immersion. By extension it came to mean both soaking and salting to pickle. A classical example makes the figurative sense clear: in the phrase 漸漬於失教, 漸 conveys gradual permeation, while 漬 expresses being fully steeped—depicting how people can be slowly and completely ‘soaked through’ by a corrupting influence."
+  "explanation": "氵 puts the action in liquid and 責 supplies the sound, through its earlier relation to 朿. 漬 is to immerse something and leave it thoroughly soaked.\n\nIt could mean washing by soaking in water, and can also describe steeping food or wetting an object through. In a pairing with 漸, 漸 stresses how the wetness seeps in little by little, while 漬 stresses how fully the object is steeped.",
+  "sources": [
+    {
+      "title": "常用字解 · 漬 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12413354.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 漬",
+      "url": "https://kotobank.jp/word/%E6%BC%AC-515272#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 164,
+    "selection_order": 87
+  }
 }

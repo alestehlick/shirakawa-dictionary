@@ -1,0 +1,33 @@
+{
+  "id": "U+6B64",
+  "kanji": "此",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "kore",
+    "kono",
+    "koko"
+  ],
+  "meanings": [
+    "this",
+    "here"
+  ],
+  "explanation": "此 contains 匕, the sign used for the female in 牝, alongside sound-bearing 止. It was an early way of writing the word later distinguished as 雌, and carried an association with what was small.\n\nThe familiar use of 此 is as the near demonstrative ‘this,’ a sound borrowing made possible by its closeness in sound to 之. It can also point to a place as ‘here’ or to a way of doing something as ‘thus.’",
+  "sources": [
+    {
+      "title": "字通 · 此",
+      "url": "https://kotobank.jp/word/%E6%AD%A4-505772#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 42,
+    "selection_order": 20
+  }
+}

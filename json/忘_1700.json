@@ -12,5 +12,28 @@
     "to forget",
     "forgetfulness"
   ],
-  "explanation": "A phono-semantic character: the upper element 亡, originally depicting the bones of a dead person with the limbs drawn up, supplies the sound and the sense of “perishing,” while the lower 心 marks the realm of the heart and mind. Together they portray what has “died away” from the heart—hence, to forget. Classical usage shows a positive shade to this self-forgetfulness: in the Analects (Jutsushi VII, 18), Confucius is described as forgetting to eat in eagerness and, in joy, forgetting his cares, unmindful of old age approaching—a glimpse of his character and bearing."
+  "explanation": "亡 supplies the sound and 心 places the action in the mind. The figure preserved in 亡 is a dead person's bent bones.\n\n忘 has the sense of something ceasing to be present to the mind. A task goes unattended when one forgets it, and a thing once known is lost from memory. The word can also describe putting a concern aside and no longer giving it attention.",
+  "sources": [
+    {
+      "title": "常用字解 · 忘 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25396638.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 忘",
+      "url": "https://kotobank.jp/word/%E5%BF%98-626966#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 152,
+    "selection_order": 78
+  }
 }

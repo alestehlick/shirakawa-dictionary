@@ -14,5 +14,28 @@
     "to come into contact",
     "to feel"
   ],
-  "explanation": "Originally written 觸, this is a picto-phonetic character. The element 蜀 provides the sound value shoku, and within it 甸 sketches a male animal while the lower 虫 represents the male organ. The graph as a whole evokes male animals in the rutting season clashing, their horns meeting in combat. From this vivid image of horns coming together arose the sense of making contact—first the meeting of horns, then more broadly the act of touching and feeling."
+  "explanation": "The old 觸 combines a horn, 角, with the sound sign 蜀. 蜀 depicts a male animal, with the lower shape giving its male organ.\n\nTwo such animals fighting bring their horns into contact. The clash of horn against horn supplies the meaning ‘touch’ or ‘strike against.’ The word also applies to contact with a limit, such as coming up against the law.",
+  "sources": [
+    {
+      "title": "常用字解 · 触 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13808216.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 触",
+      "url": "https://kotobank.jp/word/%E8%A7%A6-127509#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 245,
+    "selection_order": 142
+  }
 }

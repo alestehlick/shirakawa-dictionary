@@ -19,5 +19,28 @@
     "to begin",
     "to conduct"
   ],
-  "explanation": "A phono-semantic character. The phonetic element is a halberd (戈) shown with a sacred marker (represented by 才) fixed above its blade—an emblem used in rites to dispel impurity and inaugurate undertakings—supplying the sound sai. With 車, the chariot, as the semantic base, the graph originally denoted the ritual exorcising and purification of chariots performed as an army prepared to depart. From this arose the senses “to begin” and “to conduct.” Later it broadened to the concrete act of placing something onto a vehicle—“to load, carry”—and by analogy to placing text or images onto a surface, hence “to print, publish.”"
+  "explanation": "𢦏 shows a ritual marker on a weapon and marks the cleansing that precedes an undertaking. 車 is the vehicle, probably a war chariot purified before the army set out. This gives the older senses ‘begin’ and ‘carry out.’ 載 also concerns what is carried or put on record.\n\nIn early ritual usage, a written oath was called 載書 and could be carried in a prayer vessel. The familiar uses include loading something onto a vehicle and entering words in a document.",
+  "sources": [
+    {
+      "title": "常用字解 · 載 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11646666.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 載",
+      "url": "https://kotobank.jp/word/%E8%BC%89-507131#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 333,
+    "selection_order": 196
+  }
 }

@@ -14,5 +14,28 @@
     "to fall short",
     "shortcoming"
   ],
-  "explanation": "短 is a phono-semantic character that combines 矢, an arrow, with 豆 as its phonetic element. The Shuowen remarks that when something is too long or too short, it is corrected using an arrow—evoking the arrow as a tool for gauging and adjusting length. The element 豆 originally depicts a high-footed vessel with a short neck, further reinforcing the notion of shortness. From this pairing, the character first signified a short arrow and then broadened to mean simply ‘short’ or ‘low.’ By extension it came to express falling behind or being inferior, and in reference to a person’s defects, it could also mean to point out or speak ill of their shortcomings."
+  "explanation": "矢 supplies the arrow and 豆 is the sound sign. 豆 depicts a stemmed food vessel with a short neck.\n\nAn arrow served as a reference for measuring length, and 短 names the short arrow. It then measures whatever is brief, low, or deficient. Calling attention to a person's shortcoming gives the older verbal sense of criticizing or speaking ill of them.",
+  "sources": [
+    {
+      "title": "常用字解 · 短 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16676712.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 短",
+      "url": "https://kotobank.jp/word/%E7%9F%AD-563557#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 95,
+    "selection_order": 47
+  }
 }

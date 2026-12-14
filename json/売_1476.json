@@ -13,5 +13,28 @@
     "to sell",
     "sale"
   ],
-  "explanation": "The original form is 賣, a compound of 出 and 買. 買 depicts the secret gathering of cowrie shells, the old currency, while 出 shows setting things out. The Shuowen glosses it as spending goods or money. In bronze inscriptions the graph appears as 贖, revealing an early sense of laying out valuables as expiation or compensation. From this act of putting forth goods in payment, the sense broadened to selling, and in modern usage the simplified 売 carries the meaning “to sell,” as in 売買 (buying and selling)."
+  "explanation": "In the early form of 賣, 出 is placed over 買. What had been gathered as valuables is now paid out. An early use was probably closer to making restitution, as in paying goods to discharge a wrong.\n\nThe graph shares that setting with 贖. Later the giving out of goods belonged to an ordinary exchange between buyer and seller, and 売 took on its familiar sense ‘sell.’",
+  "sources": [
+    {
+      "title": "常用字解 · 売 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22958232.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 売",
+      "url": "https://kotobank.jp/word/%E5%A3%B2-598363#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 104,
+    "selection_order": 51
+  }
 }

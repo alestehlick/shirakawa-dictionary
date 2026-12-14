@@ -16,5 +16,28 @@
     "prosperity",
     "to be rich"
   ],
-  "explanation": "Shirakawa interprets 富 as a phono-semantic character. The phonetic 冨 (fu) depicts a vessel with a swollen belly, like a wine cask, and carries the sense of being full or filling up; the Shuowen glosses it as “to be furnished,” emphasizing ample supply. Set beneath 宀—his “ben,” the roof of the ancestral mausoleum—the picture becomes fullness sheltered within the sacred house: offerings laid out in abundance before the gods. From this image of ritual plenty arise the meanings “to become rich,” “wealth,” “abundance,” and “prosperous.”"
+  "explanation": "Under the shrine roof is 畐, a jar with a full, rounded belly. The word probably referred first to plenty set before the god in offerings. The fullness of the vessel becomes the abundance of a household or country.\n\n富 hence means to be rich or amply supplied. The same jar appears in 福, where the emphasis is on the blessing sought by presenting it.",
+  "sources": [
+    {
+      "title": "常用字解 · 富 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24278569.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 富",
+      "url": "https://kotobank.jp/word/%E5%AF%8C-105807#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 323,
+    "selection_order": 187
+  }
 }

@@ -15,5 +15,28 @@
     "right",
     "this"
   ],
-  "explanation": "This character began as a pictograph of a spoon: the upper element, written as 日, sketches the bowl used for ladling, and the strokes below show the handle. That original graph, 是, first wrote the utensil, but when its sound was borrowed for the abstract senses of “right” and “good,” the component 匕 was added to create 匙, reserving that form for the spoon. In compounds such as 是非, 非 is itself the figure of a fine‑toothed comb, and its negative value also comes from a phonetic loan. In classical usage, 是 can stand in for 此 or 時 and thus mean “this” or “these.”"
+  "explanation": "The shape is a spoon, with the bowl at the top and its handle below. 匙 was made later to write the utensil after 是 was borrowed for other words.\n\nOne borrowing marks something as true, right, or acceptable, as in ‘right and wrong’ (是非). Another gives the classical demonstrative ‘this.’",
+  "sources": [
+    {
+      "title": "常用字解 · 是 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14206163.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 是",
+      "url": "https://kotobank.jp/word/%E6%98%AF-493396#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 115,
+    "selection_order": 57
+  }
 }

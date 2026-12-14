@@ -10,5 +10,28 @@
     "hall",
     "temple hall"
   ],
-  "explanation": "堂 is a phono-semantic character built on 尚 as its sound element, as seen also in 棠 and 党. In the early graphs, 尚 evoked the faint signs of the divine appearing at a window—an opening where deities are welcomed and worshiped—while the lower element depicts a clay stand or dais. Together they portray a structure raised on an earthen platform to receive the gods: a lofty pavilion, the high hall. Originally it named a shrine-like building, the grand殿堂 used for venerating deities or Buddhas, and in later usage it broadened to mean a building or reception hall, including the main audience hall (正殿)."
+  "explanation": "尚 shows a god's presence at the window where it is welcomed. 土 below it is the raised earthen platform of the place of worship. A hall built on such a platform could be open and elevated, with space for those attending the ceremony.\n\nThe architectural word passed to the main hall or formal room of a building. It also names halls dedicated to teaching or worship.",
+  "sources": [
+    {
+      "title": "常用字解 · 堂 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22026730.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 堂",
+      "url": "https://kotobank.jp/word/%E5%A0%82-579421#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 319,
+    "selection_order": 183
+  }
 }

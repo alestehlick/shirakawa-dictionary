@@ -12,5 +12,28 @@
     "head family",
     "sect"
   ],
-  "explanation": "宗 combines 宀, the roof of a mausoleum, with 示, the altar used in worship, to depict the ancestral hall where an altar is set to honor the spirits of the forebears—the mitamaya. From the reverence for those enshrined ancestors, the character came to denote the principal family line, the head house or main branch (as in 本宗 and 宗家). In later usage it broadened to the religious sphere to mean a sect and its guiding tenets (宗派, 宗旨). The original on‑reading is so, while in religious compounds it is commonly read shu."
+  "explanation": "An altar, 示, stands under the roof of an ancestral shrine. 宗 is first the place of worship, and then the ancestor worshipped there or the principal line that maintains the rite.\n\nAs the place of the principal ancestor, the shrine gives the word a sense of what is held foremost or revered. A teaching can similarly have a chief tenet, and a religious community can be identified by the doctrine it follows.",
+  "sources": [
+    {
+      "title": "常用字解 · 宗 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12994418.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 宗",
+      "url": "https://kotobank.jp/word/%E5%AE%97-526130#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 209,
+    "selection_order": 117
+  }
 }

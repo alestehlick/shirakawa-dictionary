@@ -14,5 +14,28 @@
     "subjects",
     "person"
   ],
-  "explanation": "In the bronze inscriptions, 民 depicts an eye being pierced—a vivid sign of blinding. From this image, the character first referred to a person whose sight had been taken and who served as an attendant in sacred rites. The same background informs 臣, likewise a blinded attendant to the gods; together they later formed 臣民, “subjects,” those who follow a lord. Over time, 民 shed its ritual nuance and came to mean the people at large, and by extension simply “a person.”"
+  "explanation": "An early form shows a point piercing one eye and destroying its sight. The person thus marked was bound to the service of a god. 民 later referred to people brought newly under a ruler's authority.\n\nThat history accounts for the collective sense in which 民 denotes the people as subjects of government. It is also the ordinary element for the public or the people of a country.",
+  "sources": [
+    {
+      "title": "常用字解 · 民 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26047904.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 民",
+      "url": "https://kotobank.jp/word/%E6%B0%91-562956#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 153,
+    "selection_order": 79
+  }
 }

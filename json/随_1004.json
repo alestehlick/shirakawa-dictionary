@@ -13,5 +13,28 @@
     "to follow",
     "to accompany"
   ],
-  "explanation": "A phono-semantic character whose original form is 隨, with 隋 serving as the phonetic. In 隋, the left component 阜 (阝) depicts the stepped divine ladder by which the gods descend and ascend. On the right, 左 shows a hand grasping a ritual implement, and 月 is the abbreviated form of 肉, a meat offering. Together they portray presenting meat before the gods’ ladder while holding a ritual instrument, praying and divining for the deities’ whereabouts. From the act of going to where the gods are and moving in their train arose the senses “to accompany” and “to follow,” which 随 conveys."
+  "explanation": "The old 隨 includes 隋, where meat is offered before the ladder by which a god ascends or descends. A person holding the ritual implement 工 seeks the god's whereabouts.\n\nThe offering is made where the god is found, and so the worshipper follows the god's presence. From this likely ritual background come ‘follow,’ ‘accompany,’ and ‘go along with’ what another does.",
+  "sources": [
+    {
+      "title": "常用字解 · 随 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14183471.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 随",
+      "url": "https://kotobank.jp/word/%E9%9A%8F-539468#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 113,
+    "selection_order": 56
+  }
 }

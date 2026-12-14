@@ -16,16 +16,24 @@
     "to watch for an opportunity",
     "to aim at"
   ],
-  "explanation": "狙 is semantic–phonetic, combining the animal classifier with 且 as the phonetic so. The older dictionary gives both a kind of monkey and a dog that suddenly bites people, so its early animal vocabulary is broader than a single modern species name.\n\nShirakawa cites the monkey keeper in Zhuangzi's famous morning-three, evening-four story as an example of the monkey meaning.\n\nThe later sense of watching for an opportunity or aiming at something is explained through interchange with related words for spying and searching, including 索. It should not simply be attributed to a monkey's supposed personality. Shirakawa distinguishes the older animal name from the sound-related vocabulary that supplies the familiar Japanese nerau meaning.",
+  "explanation": "犭 marks the animal and 且 gives the sound. 狙 originally names a monkey. The animal keeper in the story of giving the monkeys three nuts in the morning and four in the evening is called 狙公.\n\nThe later written uses for watching for a chance and acting on it arose through interchange with similarly sounding words. In Japanese the familiar verb is ‘aim at’ (*nerau*).",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 狙",
-      "url": "https://kotobank.jp/word/%E7%8B%99-551593#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "字通 · 狙",
+      "url": "https://kotobank.jp/word/%E7%8B%99-551593",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 2029,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 320,
+    "selection_order": 184
+  }
 }

@@ -15,16 +15,24 @@
     "to obstruct",
     "outline or main points"
   ],
-  "explanation": "梗 is semantic–phonetic, with 木 specifying a tree and 更 supplying the sound kō. Shirakawa associates the phonetic family with obstruction or something that does not pass smoothly.\n\nAn older botanical gloss identifies a kind of mountain elm. He considers the tree's obstructive or thorny character relevant to its name, rather than interpreting the modern graph as a drawing of its branches. From this range come stiffness, roughness, and blocking.\n\nThe word-family includes the image of something caught in the throat and the related choking word 哽. These help explain the force of obstruction in later compounds. 梗概, an outline or account of the main points, belongs to the rough, preliminary side of the range: it presents the broad shape before fuller preparation or elaboration.",
+  "explanation": "木 is the tree element and 更 supplies the sound. The tree called 梗 is a mountain elm, probably named for the hindrance presented by thorny growth.\n\n梗 can accordingly name a thorn or describe something rough and hard. As a verb it means to obstruct or become stopped up, as in ‘obstruction’ (梗塞). In ‘outline’ (梗概), the rough shape of the matter is given before its details have been worked out.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 梗",
-      "url": "https://kotobank.jp/word/%E6%A2%97-493863#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
+      "title": "字通 · 梗",
+      "url": "https://kotobank.jp/word/%E6%A2%97-493863",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
       "accessed": "2026-11-07"
     }
   ],
   "joyo": true,
   "frequency_rank": 1823,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 19,
+    "selection_order": 8
+  }
 }

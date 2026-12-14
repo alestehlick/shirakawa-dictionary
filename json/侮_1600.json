@@ -14,5 +14,28 @@
     "to insult",
     "to belittle"
   ],
-  "explanation": "侮 is a phono-semantic compound: the person element on the left (亻) marks a human act, while 每 on the right supplies the sound and guides the sense. 每 was originally a figure of a woman with bound hair and a fixed hair ornament, and it also serves as the phonetic in characters like 梅. Ancient glossaries gloss 侮 as to make light of, hence to despise or hold in contempt. Classical texts use it in this sense, as in the Book of Documents (Pan Geng): Do not insult the elders, and the Zuo Tradition: He did not despise the widowed."
+  "explanation": "亻 marks the person and 毎 supplies the sound. In its early shape 毎 shows a woman with her hair arranged and ornamented.\n\n侮 means to treat someone as having little standing or weight. An early admonition warns against treating elders in this way. The sense spans the inward contempt of looking down on someone and its outward expression in an insult.",
+  "sources": [
+    {
+      "title": "常用字解 · 侮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24377352.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 侮",
+      "url": "https://kotobank.jp/word/%E4%BE%AE-614942#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 118,
+    "selection_order": 58
+  }
 }

@@ -1,0 +1,31 @@
+{
+  "id": "U+72D7",
+  "kanji": "狗",
+  "on_readings_romaji": [
+    "ku",
+    "kō"
+  ],
+  "kun_readings_romaji": [
+    "inu"
+  ],
+  "meanings": [
+    "dog or pup"
+  ],
+  "explanation": "犭 marks an animal and 句 supplies the sound. The small and curved form associated with 句 gives the word a connection with smallness.\n\n狗 names a dog and can also refer to a young dog. In early usage it could be applied to the young of a bear or tiger. The use for a dog survives in ‘straw dog’ (芻狗), where the animal's shape is fashioned from cut grass.",
+  "sources": [
+    {
+      "title": "字通 · 狗",
+      "url": "https://kotobank.jp/word/%E7%8B%97-482046#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 237,
+    "selection_order": 137
+  }
+}

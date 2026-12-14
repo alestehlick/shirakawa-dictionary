@@ -15,5 +15,28 @@
     "to aid",
     "assistance"
   ],
-  "explanation": "Shirakawa interprets 助 as a compound that brings together 且 and 力. In early forms, 且 depicts a zhu/suki—a spade used for cutting grass—while 力 represents an early plough (erui/suki) for turning and cultivating the soil. One tool clears the growth, the other breaks the earth; used together, they make fieldwork possible. From this image of tools working in concert, the character took on the sense of helping or giving support, later broadening from agricultural cooperation to aiding people in general."
+  "explanation": "Two tools of cultivation meet in 助. 且 depicts a hoe used to cut grass, and 力 a plough used to break the soil.\n\nWorking together in the field gives the sense of lending a hand. An old tax arrangement under which people cultivated land jointly was likewise called 助. The word went on to cover any reinforcement or cooperation that helps someone carry out a task.",
+  "sources": [
+    {
+      "title": "常用字解 · 助 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13401217.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 助",
+      "url": "https://kotobank.jp/word/%E5%8A%A9-530252#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 53,
+    "selection_order": 25
+  }
 }

@@ -11,5 +11,28 @@
   "meanings": [
     "dog"
   ],
-  "explanation": "A pictograph of a dog, drawn as a sturdy, powerful animal—likely the hunting dogs of antiquity. In Yin and Zhou royal tombs, dogs were interred as sacrifices, sometimes alongside soldiers, to guard the king; rites called Fuku (伏) and Fuku-ei (伏瘞) buried a person with a dog to pin down baleful spirits hidden in the earth. In the Warring States period, cherished dogs were even buried with gold and silver ornaments, and the dog sacrifice was regarded as especially noble. In high ritual for worshipping the supreme deity in heaven, grain was offered and a sacrificial dog was burned so that its fragrance rose skyward; purification with a dog also consecrated new buildings and newly made vessels. This consecratory role of 犬 is preserved in several graphs: 就 marks the use of a sacrificial dog at the completion of a fortress gate (京); 器 a vessel purified by such a dog; 獻 a tripod-like offering vessel purified in this way; and 猷 a plan in which a dog is added to fragrant wine (酋) to seek the gods’ will. A puppy is 狗, just as a foal is 駒. In later standardized forms (for example, in characters like 類 and 器), the 犬 element was sometimes replaced by the human-shaped 大, and the original ritual nuance was lost."
+  "explanation": "A dog in profile supplies the whole shape of 犬. The old drawing has the build of a strong dog of the kind used for hunting. A bronze inscription refers to men handling dogs in the hunt, while some oracle-bone forms appear to show a dog killed as an offering.\n\nThe same animal could accompany the hunter or serve as a sacrifice. The dog in the early graph for ‘burn’ (然) belongs to that second setting.",
+  "sources": [
+    {
+      "title": "常用字解 · 犬 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10203898.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "字通 · 犬",
+      "url": "https://kotobank.jp/word/%E7%8A%AC-435259#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "publisher": "Heibonsha / Kotobank",
+      "accessed": "2026-11-08"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "hybrid-0001-0200",
+    "date": "2026-12-14",
+    "csv_order": 1,
+    "selection_order": 1
+  }
 }
