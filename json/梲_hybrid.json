@@ -12,7 +12,7 @@
     "short upright above a beam",
     "wooden staff"
   ],
-  "explanation": "木 gives the material and 兌 supplies the sound, through its connection with the reading *setsu* of 説. 梲 has two old uses for pieces of wood.\n\nIt can be a staff carried in the hand, or the short upright set on top of a beam to support the structure above it. The second is the short post called *udachi* in Japanese. In chapter nine of the Tao Te Ching, some versions write 梲 where others write 銳.",
+  "explanation": "木 specifies wood and 兌 supplies the sound through its relation to 説. 梲 can name a staff held in the hand. It also names the short upright that stands on top of a beam, the post called *udachi* in Japanese.\n\nChapter nine of the *Tao Te Ching* is a separate use. Some editions write 梲 in the line about sharpening where others write 銳.",
   "sources": [
     {
       "title": "字通 · 梲",
@@ -24,10 +24,10 @@
     },
     {
       "title": "Tao Te Ching · Chapter 9",
-      "url": "https://ctext.org/heshanggong/9/zh",
+      "url": "https://www.chineseclassic.com/LauTzu/LaoTzu_wongbee/ch09.htm",
       "work": "老子",
       "scope": "Textual form 梲 only",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-15"
     }
   ],
   "editorial_revision": {

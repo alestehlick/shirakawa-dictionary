@@ -19,3 +19,5 @@ Readings, glosses, identifiers, categories, illustrations, stroke animations, an
 The second batch updates only the canonical displayed records for duplicate headwords 記 and 練. Their unused source copies remain intact. Two existing illustration mismatches (減 and 練) are documented in its ledger for separate repair; this explanation revision preserves the image assets.
 
 The hybrid batch consulted all 200 headword articles from 字通 and compared 151 attributed 常用字解 excerpts for those headwords, plus 暮 for its discussion of 莫. The source ledger records the CSV order and article receipts. 梲 also links to the classical text for the appearance of that spelling in chapter nine.
+
+On 2026-12-15 all 200 hybrid entries were audited against the first 400 and the underlying source material. The audit revised 193 entries, including all 43 originally added, and retained seven. The ledger records each decision and the textual evidence for the classical examples.
