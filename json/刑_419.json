@@ -10,5 +10,30 @@
     "punishment",
     "penalty"
   ],
-  "explanation": "Shirakawa sees 刑 as growing from the image of restraint. In early forms the graph depicts a shackle or stock—fitted to the neck or hands to deprive movement—and some ancient variants even add separate hand restraints. Thus the word originally meant the act of imposing such confinement as a judicial penalty. As punishments that cut or maimed the body—severing the nose or ears, decapitation, cutting at the waist—came to prevail, a knife element 刀 (written as 刂 on the right) was added to the shackle sign, producing the later form 刑 and fixing its sense as “punishment.”"
+  "explanation": "The open frame 井 in the older forms of 刑 is a restraint fitted round the neck. Some forms also show a restraint for the hands. The act of putting these on a prisoner was itself a punishment.\n\nAs penalties that wounded the body came into wider use, 刀 was added at the right, with 井 giving the sound. 刑 came to name punishment in general, the act of imposing it and the law by which it was prescribed. In the legal sense a 刑 was also a standard by which a case could be judged.",
+  "sources": [
+    {
+      "title": "字通 · 刑",
+      "url": "https://kotobank.jp/word/%E5%88%91-477656#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 刑 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9846677.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 594,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

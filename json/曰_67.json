@@ -13,5 +13,22 @@
     "to declare",
     "to speak"
   ],
-  "explanation": "曰 is a pictograph of slightly lifting the lid of a ritual covenant vessel (sai) to inspect the prayer slips placed within. In this vessel the gods’ response was believed to manifest, and the inner sign 日 marks the divine message or revelation. Thus 曰 originally signifies words spoken with sacred authority—the pronouncement of the gods. This is why formulas like 子曰く, “The Master said,” were treated as solemn proclamations, once read notamawaku in the elevated style, akin to the honorific phrasing 詔りたまわく. Although not a general-use character today, 曰 anchors many graphs containing 日, where that element retains the nuance of a revealed message."
+  "explanation": "The figure is a vessel in which the words of a prayer or sworn agreement have been placed. One end of its cover has been lifted so that the writing inside can be read. A related bronze form even shows the hand opening it.\n\nTo read out the contents is to make known to others what has been declared. Hence 曰 introduces the words themselves, ‘he said’ or ‘it is said.’ In reporting a solemn pronouncement it may be read in Japanese as *notamawaku*. 曰 can also introduce the name by which something is called.",
+  "sources": [
+    {
+      "title": "字通 · 曰",
+      "url": "https://kotobank.jp/word/%E6%9B%B0-2784736",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 640,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

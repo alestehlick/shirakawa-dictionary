@@ -13,5 +13,30 @@
     "to move inward",
     "to be packed"
   ],
-  "explanation": "A Japanese-made character read komu, 込 evokes people pressing into a space until it is full, or a roadway so congested that one cannot pass freely. By extension it also describes things piling in all at once—work accumulating suddenly, or trouble, effort, and expense mounting together. It stands with other Japanese characters that capture conditions of the road: suberu suggests a sloping way where one slips, 辻 (tsuji) marks a crossroads, and 辿 (tadoru) conveys the arduous progress along a steep mountain path."
+  "explanation": "In 込, a character made in Japan, 辶 tells us that something moves and 入 that it goes in. The verb *komu* can describe the filling of a space as more and more is put into it. A passage fills with people until there is scarcely room to move.\n\nThe crowding can also be felt in time. Several demands on one’s attention come together and there is little room left for anything else. The same word is used of a matter so involved that it calls for a great deal of work or expense.",
+  "sources": [
+    {
+      "title": "字通 · 込",
+      "url": "https://kotobank.jp/word/%E8%BE%BC-269613#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 込 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11339685.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 575,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

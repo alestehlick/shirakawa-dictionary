@@ -14,5 +14,22 @@
     "patriarch",
     "chieftain"
   ],
-  "explanation": "This character combines the form of a broadaxe head with the hand 又. The axe here is not a woodcutter’s tool but a ceremonial broadaxe, an emblem of command. The graph shows a hand gripping the axe-head, and so depicts a person vested with authority. From this, it came to mean the father—the one who directs the household—and, by extension, a respectful title for a distinguished man, as when Duke Ai mourned Confucius as “Ni-fu” (Father Ni) in Zuo’s Commentary. Related signs share this axe symbolism: 王 portrays a large broadaxe set down as a royal insignia, and 士 a smaller axe head for a warrior’s rank. In this system, 斧 and 鉞 mark status, and 斤 is the axe borne by the figure represented in 父."
+  "explanation": "A hand, 又, holds the head of an axe. The old forms give particular prominence to the part held up as an emblem of authority. The same way of representing a person by the insignia of his office can be seen in 王 and 士.\n\nIn 父 it is the person entitled to give directions who is meant. In the family this is the father. The word could also be used in addressing a man of standing with respect, as it is in the names by which senior dignitaries are called on the bronzes.",
+  "sources": [
+    {
+      "title": "字通 · 父",
+      "url": "https://kotobank.jp/word/%E7%88%B6-96230#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 454,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

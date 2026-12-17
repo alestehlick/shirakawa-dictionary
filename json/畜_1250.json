@@ -18,5 +18,30 @@
     "to accumulate",
     "to raise (animals)"
   ],
-  "explanation": "畜 combines 玄, the image of a twisted bundle of thread, with 田, a vessel holding dye. It originally depicts immersing the skein in a dye pot; as the color slowly deepens with prolonged soaking, the character comes to convey the ideas of heaping up, lingering, and storing away. From this core sense, the on reading chiku is used for “to store up,” kiku for “to raise, support” and “to keep,” and kyu in compounds that refer to domestic animals and livestock."
+  "explanation": "The square in 畜 is a vat of dye. The 玄 above it is a twisted bundle of thread. The thread is left in the liquid so that it takes up the colour. An old account of dyeing distinguishes the shades obtained after three, five and seven immersions.\n\nEach immersion deepens the colour already there. 畜 thus expresses both keeping something for a time and building up a store little by little. In the sense of laying things by it is close to 蓄.\n\nAnother use of the word is to keep and rear animals. The animals so maintained are themselves called 畜, livestock.",
+  "sources": [
+    {
+      "title": "字通 · 畜",
+      "url": "https://kotobank.jp/word/%E7%95%9C-565505#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 畜 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/17733447.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 592,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

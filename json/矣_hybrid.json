@@ -1,0 +1,29 @@
+{
+  "id": "U+77E3",
+  "kanji": "矣",
+  "on_readings_romaji": [
+    "i"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "sentence-final particle"
+  ],
+  "explanation": "The small 厶 above 矢 represents a plough. The two signs meet in a rite of purification in which the plough was cleansed with an arrow. A cry accompanied the gesture. Where 挨 names the movement, 矣 and the related 欸 give voice to the cry.\n\nIt was probably a cry of this kind that was added to give force to the close of an utterance. At the end of a statement 矣 can make an assertion sound decisive. At the end of a declaration of intent it conveys the speaker’s resolve.",
+  "sources": [
+    {
+      "title": "字通 · 矣",
+      "url": "https://kotobank.jp/word/%E7%9F%A3-2784478",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 360,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

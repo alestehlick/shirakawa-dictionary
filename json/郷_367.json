@@ -16,5 +16,30 @@
     "village",
     "township"
   ],
-  "explanation": "Shirakawa explains 郷 as a compound pictograph. In the old forms, 卯 depicts two people seated facing one another, and beside it appears the gui (ki), a ritual food vessel used to serve offerings after ancestral worship. Together they picture the banquet held after the rites: two people confronting each other with the vessel set between them, which gave rise to senses such as “to face” and “banquet” (kyoen). From this ceremonial setting, 卿 came to denote the high-ranking guests invited to such feasts, and 郷 the territory under those ministers. To signal that territorial meaning, later scribes added the settlement element on both sides, creating the present form and distinguishing it from 卿; in antiquity the two graphs were the same. In later usage 郷 came to mean one’s native village and countryside, the home district."
+  "explanation": "In 鄕 two people sit facing one another across a vessel of food, 皀. This is the meal shared after an ancestral sacrifice. The position of the two guests gives the old verb ‘face towards.’ The occasion on which they face one another is the banquet, later distinguished in writing as 饗.\n\nA person of the standing required for an invitation to such a feast was an 卿. The tract of land assigned to an 卿 was called a 郷. It is through this territorial use that 郷 came to name a district or village and, for someone looking back to the place of their birth, a home country.",
+  "sources": [
+    {
+      "title": "字通 · 郷",
+      "url": "https://kotobank.jp/word/%E9%83%B7-61353#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 郷 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9420301.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 678,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

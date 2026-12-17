@@ -13,5 +13,30 @@
     "to restore",
     "to repeat"
   ],
-  "explanation": "復 is a phono-semantic character. On the right, 夏 serves as the phonetic, giving the on reading fuku; it originally depicts an inverted measuring vessel used for gauging capacity. On the left is 彳, the “road” sign, which is the left half of 行, the crossroads graph. With the road determinative added to the phonetic, the character comes to mean returning along a way—going back to the origin. From this core sense develop the ideas of repaying and doing something again, as reflected in compounds like 復讐 (vengeance), 報復 (retaliation), and 反復 (repetition)."
+  "explanation": "The sound element 复 pictures a vessel for measuring capacity turned over. With 彳, a road, the reversal becomes a change of direction on a journey. One goes back the way one came. Bronze inscriptions use 復 of returning something to its owner and of going back to report on a commission.\n\nA reply carries words back to the person who spoke. Recovery brings someone back to a former condition. When an action is taken up again, the word expresses repetition.\n\nOne rite bore the simple name 復. A mourner went up on the roof, faced north and held out a garment, calling the dead person by name and begging the spirit to return.",
+  "sources": [
+    {
+      "title": "字通 · 復",
+      "url": "https://kotobank.jp/word/%E5%BE%A9-617080#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 復 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24502460.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 620,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

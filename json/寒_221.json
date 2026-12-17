@@ -14,5 +14,30 @@
     "lonely",
     "poor"
   ],
-  "explanation": "In seal script, the character shows a dwelling with a roof completely thatched in grass, people living inside, and ice beneath—a picture of insulating a house to ward off the cold. From this image arises the core sense “cold, chilly,” which later extends metaphorically to human states such as loneliness and poverty. Bronze inscriptions add two short horizontal strokes at the bottom, suggesting floor matting. Although the modern form resembles the upper part of 塞, this graph stems from the image of sheltering against ice."
+  "explanation": "The roof 宀 gives shelter, but the ground beneath the person inside is icy. The little strokes at the bottom represent ice, 冫. The remaining strokes in the old figure show the grass spread thickly about the person to keep out the cold.\n\n寒 makes the cold felt through the effort to escape it. It can describe the weather or the chill that enters the body. Applied to the circumstances in which someone lives, it suggests hardship and poverty, the bleakness of a life with little comfort.",
+  "sources": [
+    {
+      "title": "字通 · 寒",
+      "url": "https://kotobank.jp/word/%E5%AF%92-468994#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 寒 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8487000.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 516,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

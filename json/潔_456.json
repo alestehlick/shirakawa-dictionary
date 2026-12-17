@@ -16,5 +16,30 @@
     "pure",
     "clean"
   ],
-  "explanation": "Shirakawa treats 潔 as a phono-semantic character built on 絜 (ketsu) as its phonetic. The underlying graph evokes a thread ornament used in worship—finely split hemp bound into bundles like white hair—prepared by thinly cutting with a knife (刀). Because such ornaments were employed in rites of purification, the base graph carried the sense of purifying. With the water element added, 潔 specifies purification by washing, hence “to cleanse, to purify,” and by extension “pure, clean,” which in Japanese usage also shades into the forthright, stainless quality expressed by isagiyoi."
+  "explanation": "The sound element 絜 is itself an older writing for purification. Its upper part, 㓞, indicates the making of fine cuts. 糸 below it gives the threads of a finely divided ornament of the kind carried in rites for removing defilement.\n\nWater at the left specifies the means of purification in 潔. The word can describe the act of washing away a stain or the purity that remains. Transferred to conduct, this is the cleanness of someone who has nothing discreditable to conceal, a quality caught in Japanese *isagiyoi*.",
+  "sources": [
+    {
+      "title": "字通 · 潔",
+      "url": "https://kotobank.jp/word/%E6%BD%94-490293#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 潔 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10193845.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 648,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

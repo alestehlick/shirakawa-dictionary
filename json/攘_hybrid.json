@@ -1,0 +1,35 @@
+{
+  "id": "U+6518",
+  "kanji": "攘",
+  "on_readings_romaji": [
+    "jō"
+  ],
+  "kun_readings_romaji": [
+    "harau",
+    "shirizokeru",
+    "toru"
+  ],
+  "meanings": [
+    "ward off",
+    "drive away",
+    "take"
+  ],
+  "explanation": "In 攘 the hand at the left carries out the action implicit in 襄, the sound element. 襄 was the earliest writing of 禳, a rite in which various sacred implements were used to drive off harmful influences. 攘 gives particular prominence to the gesture of pushing them away.\n\nOne can push aside whatever is unwelcome, repel an advance or refuse to admit something. There is also an old use for yielding precedence. In the formal exchange of bows, one stood back to let the other go first. This sense eventually came to be written 譲.",
+  "sources": [
+    {
+      "title": "字通 · 攘",
+      "url": "https://kotobank.jp/word/%E6%94%98-530525#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 352,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

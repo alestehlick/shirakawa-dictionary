@@ -14,5 +14,30 @@
     "peerage",
     "noble rank"
   ],
-  "explanation": "In its oldest forms, 爵 is a straightforward pictograph of the bronze wine cup known as a jue, its distinctive shape carried into writing just as it was. In antiquity, rewards and investitures were accompanied by the presentation of wine in this vessel; thus the vessel became a symbol of conferred honor. From that ritual setting, the word broadened to signify ranks of nobility themselves, so that 公, 侯, 伯, 子, and 男 are collectively called the “five 爵,” and terms like 爵位 (peerage) and 公爵 (duke) reflect this development from sacred cup to title."
+  "explanation": "The early forms of 爵 trace the outline of a wine cup used in ceremony. Many fine examples of the vessel itself survive among the bronzes of the Shang. A 爵 held one measure of wine, the smallest in a series of ritual vessels distinguished by capacity.\n\nA ruler could reward someone by granting him a cup of wine. The honour lay in being singled out to receive it. 爵 thus passed from the cup to the distinction conferred, and came to name a rank in the system of five degrees of nobility.",
+  "sources": [
+    {
+      "title": "字通 · 爵",
+      "url": "https://kotobank.jp/word/%E7%88%B5-75772#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 爵 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12815981.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 598,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

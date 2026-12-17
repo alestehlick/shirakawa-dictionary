@@ -14,5 +14,30 @@
     "man",
     "fellow"
   ],
-  "explanation": "漢 is a phono-semantic character in which a phonetic element signals the on-yomi kan. It originally named the Han River (Hanshui), flowing southeast from present-day Shaanxi, and by extension the river valley itself. Liu Bang, the “King of Han” in that region, chose this name for the dynasty he founded in 202 BCE after the Qin; thereafter 漢 came to stand for China. From the fourth–fifth centuries, the term 漢子 hànzi, “Han fellow,” was used for a male, which underlies the Japanese use of 漢 for otoko, ‘man.’"
+  "explanation": "The water at the left of 漢 belongs to a particular river. With 𦰩 as its sound element the character writes the name of the Han, 漢水, which flows southeast from Shaanxi to join the Yangtze. The Milky Way, following a similar course across the sky, was called 天漢, the Han of heaven.\n\nThe river gave its name to the region of 漢中 and ultimately to the Han dynasty. In 漢人 the name came to designate a people. The expression 漢子, once used of a man of that people, came in time to mean a man.",
+  "sources": [
+    {
+      "title": "字通 · 漢",
+      "url": "https://kotobank.jp/word/%E6%BC%A2-48408#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 漢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8559935.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 659,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

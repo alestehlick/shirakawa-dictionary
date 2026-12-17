@@ -20,5 +20,30 @@
     "select for promotion",
     "surpass"
   ],
-  "explanation": "A phono-semantic character, originally written 拔. The hand radical signals a manual act, while the accompanying element (given here as 灰), which bears the on reading hatsu and is associated with hair, suggests what is being grasped; together they depict pulling hair out by hand, hence the core meaning “to draw out.” Early lexica gloss it as drawing or bringing forth, and from that sense arise extensions such as selecting and advancing someone from among many (抜擢), removing or eliminating (拔除), excelling beyond the mass (抜群), excerpting selected passages (抜粋・抜萃), and removing a cause at its root (抜本)."
+  "explanation": "The full form of 抜 is 拔. Beside the hand stands 犮, the sound element also found in 髮, ‘hair.’ The particular action is that of taking hold of a hair and pulling it out.\n\nThe word extends to anything drawn free of what holds it. A plant can be pulled up by the roots, a single object drawn out from among others. A related use survives in the old verb written 拜, now 拝, for stooping to pluck a plant.",
+  "sources": [
+    {
+      "title": "字通 · 抜",
+      "url": "https://kotobank.jp/word/%E6%8A%9C-602183#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 抜 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23262598.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 569,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

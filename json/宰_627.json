@@ -16,5 +16,30 @@
     "steward",
     "minister"
   ],
-  "explanation": "宰 combines the roof sign 宀, the shrine where ancestral souls are venerated, with 辛, a heavy-handled butchering knife used to cut up sacrificial meat. In its early forms it points to the elder entrusted with carving the offering and presenting it to the ancestors within the shrine. From this role of supervising the rite, the character came to mean one who presides and manages affairs; in China it further designated high political office, as in 宰相, the minister assisting the emperor, comparable to a prime minister."
+  "explanation": "The place is an ancestral temple, marked by its roof 宀. The 辛 beneath it is a curved knife with a large handle. The person who dressed the sacrificial animal and presented its meat to the ancestors was an elder of the community.\n\nThe elder who divided the meat was also the person in charge of the observance. 宰 could thus name the work at the sacrificial table or the authority of the one presiding over it. The word passed from the direction of ancestral rites to the management of a household and the conduct of affairs of state.",
+  "sources": [
+    {
+      "title": "字通 · 宰",
+      "url": "https://kotobank.jp/word/%E5%AE%B0-507111#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 宰 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11548552.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 610,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

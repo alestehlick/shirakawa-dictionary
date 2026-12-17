@@ -18,5 +18,30 @@
     "conclusion",
     "finally"
   ],
-  "explanation": "Shirakawa sees 終 as a phono‑semantic character formed by the thread classifier 糸, giving the sense of “thread,” and the phonetic 冬. In its ancient form, 冬 depicts the tied ends of knitted yarn and originally wrote the idea of an “ending.” When 冬 later came to designate only the season “winter,” the thread element was added to restore the earlier sense, yielding 終. From the image of tying off loose ends arise meanings such as ending, finishing, and bringing things to a conclusion—reflected in compounds like 終結 (conclusion) and 終始 (from beginning to end)—and by extension it can also mean “at last, finally.”"
+  "explanation": "The sound sign 冬 was once a drawing of a knot at the end of a braided thread. The thread has been worked to its full length and tied off so that the work will hold. This was the earliest writing of ‘finish.’\n\nAs 冬 came to be used particularly for the season of winter, 糸 was added to make the thread explicit again. 終 can be the point at which something ends or the act of bringing it to a close. Of a life, it is death. Looking back over the whole course of events, one can also use 終 to say what happened at last.",
+  "sources": [
+    {
+      "title": "字通 · 終",
+      "url": "https://kotobank.jp/word/%E7%B5%82-526154#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 終 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13025011.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 577,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

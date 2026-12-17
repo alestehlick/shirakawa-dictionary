@@ -15,5 +15,30 @@
     "court",
     "government affairs"
   ],
-  "explanation": "Shirakawa reads 朝 as a vivid image of dawn: the graph combines grass (艸) and the sun (日), with blades of grass drawn above and below the sun, while the moon (月) still lingers—together evoking daybreak. In bronze inscriptions the lower element appears as water (水) instead of the moon, suggesting the rising tide of morning. In the Yin (Shang) period, a sunrise rite was held at daybreak, and important state decisions were conducted then, so the character naturally extended to mean the court and affairs of government, as seen in compounds like 朝政, 朝見, 朝廷, and 朝野."
+  "explanation": "A sun, 日, appears between the grasses, and at its side the last moon of the night is still visible. The two lights together fix the hour. It is daybreak. In 莫, the old writing of 暮, the sun is among the grasses again, this time as it sets.\n\nAt the Shang court the morning began with a rite for the rising sun. Important affairs of government were decided on that occasion. 朝 thus came to mean the morning audience, and 朝廷 the place where it was held.\n\nTo go to court and appear before the ruler was to 朝. The name of the court could also stand for the whole period during which a ruling house held it, a dynasty.",
+  "sources": [
+    {
+      "title": "字通 · 朝",
+      "url": "https://kotobank.jp/word/%E6%9C%9D-423925#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 朝 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/19374687.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 656,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

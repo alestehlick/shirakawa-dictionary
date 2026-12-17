@@ -15,5 +15,30 @@
     "to decay",
     "to fester"
   ],
-  "explanation": "A phono-semantic character: the flesh element points to meat, while the phonetic 府 supplies the reading fu and evokes the viscera (zofu), parts prone to putrefaction. In the Shuowen it is glossed with the sense of ran and defined as stinking meat. From this core image the meaning broadened to “to rot, to decompose” and “to fester.” In contrast, 朽 refers specifically to the decay of wood, as in the compound fukyu (腐朽)."
+  "explanation": "Beneath 府 lies 肉, flesh. 府 supplies the sound and probably has here the sense familiar in 腑, the organs within the body. These are especially liable to decay. The first image in 腐 is flesh going soft and breaking down.\n\nThe word extends to the rotting of other materials and to the collapse of something that has lost its soundness within. It can also be said of a person inwardly tormented by grief, the heart itself seeming to waste away.",
+  "sources": [
+    {
+      "title": "字通 · 腐",
+      "url": "https://kotobank.jp/word/%E8%85%90-614924#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 腐 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24305867.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 681,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

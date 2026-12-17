@@ -16,5 +16,30 @@
     "and",
     "to catch up"
   ],
-  "explanation": "This character fuses the person 人 with the hand 又, the latter showing a hand thrust forward. Together they depict a hand reaching out from behind someone to seize the person ahead, hence the senses of catching up and, more broadly, reaching or extending to. From this base form, 急 adds the heart 心 beneath 及 to picture a heart flustered in the hurry to overtake, while 扱 places the hand radical beside 及 to show the hands attaining to and laying hold of something."
+  "explanation": "In 及 a hand, 又, reaches forward from behind a person, 人. The distance between the two has narrowed to the point where the hand can lay hold of the person ahead. This is the moment of catching up.\n\nWith pursuit left out of account, 及 expresses how far something reaches or how far its effects extend. It can also join two terms. What has been said of the first is extended to include the second as well, giving the force of ‘and’ or ‘together with.’",
+  "sources": [
+    {
+      "title": "字通 · 及",
+      "url": "https://kotobank.jp/word/%E5%8F%8A-476538#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 及 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8976533.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 472,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

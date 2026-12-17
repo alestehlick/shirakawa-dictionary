@@ -11,5 +11,30 @@
     "solitary",
     "lonely"
   ],
-  "explanation": "A phono-semantic character, 孤 combines 子, “child,” for meaning with 瓜 as the phonetic element. Its original sense is a fatherless child—a minashigo, an orphan. From there it broadened to describe things that stand alone or feel forlorn, as in phrases like 孤雲 “a solitary cloud,” 孤舟 “a lone boat,” and 孤客 “a traveler alone,” and by extension anything with a lonely, desolate air. In classical usage, rulers used 孤 and the related 寡 (denoting one left without a spouse) as self-effacing titles, hence the humble first-person expression 寡人."
+  "explanation": "The child 子 in 孤 has lost its father at an early age. 瓜 supplies the sound. The word is close in sound to 寡, used of a woman who has lost her husband. In each case someone has been left alone by a death in the family.\n\nFrom the fatherless child the meaning widens to anyone who stands alone, without the support or company of others. Even a single object standing apart can be described as 孤. A ruler could use the same word of himself in humility, a usage shared with 寡.",
+  "sources": [
+    {
+      "title": "字通 · 孤",
+      "url": "https://kotobank.jp/word/%E5%AD%A4-493398#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 孤 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10552053.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 422,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

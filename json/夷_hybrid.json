@@ -1,0 +1,34 @@
+{
+  "id": "U+5937",
+  "kanji": "夷",
+  "on_readings_romaji": [
+    "i"
+  ],
+  "kun_readings_romaji": [
+    "ebisu",
+    "tairaka",
+    "kizutsuku"
+  ],
+  "meanings": [
+    "eastern peoples",
+    "level"
+  ],
+  "explanation": "The oldest form is close to 尸, a person seated with the body bent forward. This was understood as a characteristic way of sitting among the peoples to the east whom the early Chinese called the 夷. The bronze forms still show the posture clearly.\n\nThe later writing is different in origin. It represents an arrow with a cord attached. In reading older passages one must also allow for the closeness in sound of 尸, 夷 and other members of this group. The use for a wound, for instance, is shared with 痍.\n\nIn 夷居 the word describes sitting at ease. Elsewhere it can mean level, undisturbed or easy.",
+  "sources": [
+    {
+      "title": "字通 · 夷",
+      "url": "https://kotobank.jp/word/%E5%A4%B7-37176#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 652,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

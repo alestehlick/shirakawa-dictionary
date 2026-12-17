@@ -13,5 +13,30 @@
     "various",
     "vulgar"
   ],
-  "explanation": "雑 is a phono-semantic character whose ancient form combined the clothing element 衣 with 集 as its phonetic. The element 集 not only supplies the sound but also evokes the idea of “gathering.” In the world of dyeing, saps from many plants were combined to color cloth, producing garments mottled with numerous hues; from this scene the character first expressed a gathering and mingling of colors. The sense then broadened to denote things mixed together in general—hence “miscellaneous”—and, by further extension, could describe what was regarded as low or vulgar when jumbled together."
+  "explanation": "In 雜, the older form of 雑, the parts are 衣, clothing, and 集, which supplies the sound and also means ‘gather.’ A great many plants and trees yielded dyes. Cloth coloured with their different juices brought a whole range of hues together.\n\nIt is the mingling of the colours that 雜 expresses. The word can describe an assortment whose members retain their differences or a mixture in which they are hard to distinguish. In the latter case diversity shades into confusion.",
+  "sources": [
+    {
+      "title": "字通 · 雑",
+      "url": "https://kotobank.jp/word/%E9%9B%91-510902#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 雑 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11816166.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 535,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

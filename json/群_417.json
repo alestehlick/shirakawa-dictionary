@@ -17,5 +17,30 @@
     "crowd",
     "to crowd together"
   ],
-  "explanation": "A phono-semantic character: the semantic element is 羊, evoking sheep, animals known for moving and acting as a flock; the phonetic is 君, which supplies the on reading gun and carries an associative sense of gathering, as seen in related writings like 摽/捃 meaning “to collect, to gather.” From the image of a flock of sheep, the meaning broadened to any assembled group—of people, as in gunshu (multitude), and then more generally to things—hence its use for the intransitive senses “to flock, to crowd together” (mureru, muragaru) and the noun “a group” (mure)."
+  "explanation": "The sheep 羊 in 群 have a habit of moving together. 君, the sound sign, belongs here with 捃, to gather. An old song celebrating the opening of the pastures anticipates the increase of the flocks by imagining three hundred sheep gathered in a single 群.\n\nThe word describes the animals drawing together and the flock they form. It can likewise name a company of people, the companions among whom a person lives, or a class of things that belong together.",
+  "sources": [
+    {
+      "title": "字通 · 群",
+      "url": "https://kotobank.jp/word/%E7%BE%A4-58284#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 群 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9817029.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 607,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

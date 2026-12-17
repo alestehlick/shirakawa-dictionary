@@ -15,16 +15,25 @@
     "tribute-bearing domain",
     "colour or appearance"
   ],
-  "explanation": "Shirakawa reads 采 as a compound showing a hand, 爪, picking produce from a tree, 木. Taking or gathering fruit is the concrete action from which he unfolds the word's history.\n\nThe gathering of produce also includes receiving the yield of land as tribute. Bronze inscriptions recording grants preserve this connection, and 采邑 names an allotted domain whose revenues support its holder. The political sense therefore follows the right to take the harvest.\n\nAnother branch concerns colour and visible adornment, where 采 overlaps with 彩. Shirakawa connects that range with gathering plants for their colouring material. Picking, revenue, and colourful appearance are not three unrelated component stories: his account traces them through the products taken from plants and the uses to which those products are put.",
+  "explanation": "The hand 爪 reaches down to a tree, 木, to pluck its fruit. At first 采 is simply taking what the tree yields. The word can then be used of gathering the produce of an entire tract of land.\n\nA grant of land entitled its holder to receive the yield as tribute. Bronze inscriptions use 采 in recording such grants. A 采邑 is the domain from which its holder draws that revenue.\n\nPlants also yielded the colours used in dyeing. To take colour from them was another kind of gathering. In this use 采 overlaps with 彩 and extends to the play of colour and the beauty of outward adornment.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 采",
-      "url": "https://kotobank.jp/word/%E9%87%87-507083#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 采",
+      "url": "https://kotobank.jp/word/%E9%87%87-507083",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 1818,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 668,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

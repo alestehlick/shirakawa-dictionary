@@ -19,5 +19,30 @@
     "to start",
     "to raise"
   ],
-  "explanation": "In its earliest form, 起 combines 走, which conveys running or going, with 巳, the figure of a serpent used as the phonetic. The image evokes a snake moving forward with its head lifted, and this poised, upward motion naturally came to suggest the moment a person rises to begin an action. From that vivid scene the character develops meanings such as to stand or get up, to wake, to set something in motion, to make or establish, and to raise."
+  "explanation": "The sound sign in the older writing of 起 was 巳, the figure of a snake. Beside 走, movement, it shows the snake lifting its head as it begins to go forward. The lift and the beginning of movement belong to the same instant.\n\nA person rising to begin a task makes a comparable movement. Thus 起 is to get up and also to make a beginning. Where the subject is an event, it arises or occurs. Where a person sets the event in motion, 起 means to bring it about.",
+  "sources": [
+    {
+      "title": "字通 · 起",
+      "url": "https://kotobank.jp/word/%E8%B5%B7-40152#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 起 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8727248.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 591,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

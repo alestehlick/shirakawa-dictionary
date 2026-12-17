@@ -15,5 +15,30 @@
     "be afraid",
     "awe"
   ],
-  "explanation": "This character is a phono-semantic compound: its phonetic element signals the on reading kyo, while its form depicts a ritual scene. In the ancient graph, a shaman lifts a curse implement with both hands in a rite to invite the gods, an act performed in awe and trembling before the divine. From this image of sacred dread and self-abasement arose the sense of fearing the gods; in later usage it extended to ordinary fear and respectful reserve toward people and things, giving meanings such as osoreru (to fear) and the respectful stance akin to kashikomaru."
+  "explanation": "The sound element 巩 shows two hands, 丮, holding up 工, a ritual implement carried by a medium. Ordinarily it was held in the left hand. In the gesture of welcome to a god the medium raised it high in both hands and prayed.\n\n心 beneath this figure turns our attention to what the worshipper felt as the god drew near. 恐 is the awe that makes a person draw back or behave with profound deference. It can express fear more generally, and also the hesitation with which one ventures an opinion, ‘I fear’ or ‘perhaps.’",
+  "sources": [
+    {
+      "title": "字通 · 恐",
+      "url": "https://kotobank.jp/word/%E6%81%90-462014#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 恐 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9368727.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 410,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

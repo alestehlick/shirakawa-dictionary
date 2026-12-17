@@ -15,5 +15,30 @@
     "to cut grass",
     "humbled gratitude"
   ],
-  "explanation": "辱 is a compound of 辰 and 寸. In early forms, 辰 depicts a mobile shell—like a clam—whose emptied shell was fixed to the end of a stick to make an implement; with the hand mark 寸, the character shows that shell-tool held in the hand. From this image arose the original sense of cutting and eradicating weeds with a Venus-shell implement (shinki). This older meaning is preserved in 耨, which combines the plough radical 耒 with 辱 to mean “to weed.” Later, the character came to express “to humiliate” and the feeling of shame, likely through association with a graph meaning “to feel ashamed.” From the notion of feeling abashed before someone worthy of reverence developed the polite sense katajikenai, an expression of humbled, grateful deference toward a superior."
+  "explanation": "In 辰 a large clam puts out its foot to move. A shell of this kind, chipped to an edge and fixed to a wooden handle, served as an implement for cutting weeds. In 辱 a hand, 寸, holds the implement. The old verb meant to clear the grass away.\n\nThe familiar meanings ‘feel ashamed’ and ‘humiliate’ appear to have entered through interchange with words of similar sound, among them 衄 in the sense of shame. The hand holding the shell belongs to the earlier agricultural word.",
+  "sources": [
+    {
+      "title": "字通 · 辱",
+      "url": "https://kotobank.jp/word/%E8%BE%B1-534063#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 辱 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13813225.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 482,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

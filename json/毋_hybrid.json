@@ -1,0 +1,33 @@
+{
+  "id": "U+6BCB",
+  "kanji": "毋",
+  "on_readings_romaji": [
+    "bu",
+    "mu"
+  ],
+  "kun_readings_romaji": [
+    "nakare",
+    "nashi"
+  ],
+  "meanings": [
+    "do not"
+  ],
+  "explanation": "In the bronze inscriptions the word of prohibition could be written 母, with the two marks at the breast that identify a mother. The sign was borrowed for its sound. In time the two marks were drawn together into a continuous stroke, giving 毋 a shape distinct from 母.\n\nPlaced before an action, 毋 forbids it, ‘do not.’ Several early negatives have histories of this kind. 無 was once a picture of a dance and 莫 of the sun going down. The ordinary need to write a negative gave each an employment far removed from its first meaning.",
+  "sources": [
+    {
+      "title": "字通 · 毋",
+      "url": "https://kotobank.jp/word/%E6%AF%8B-2790161",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 642,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

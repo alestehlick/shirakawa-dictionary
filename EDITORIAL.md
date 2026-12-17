@@ -1,6 +1,18 @@
 # Editorial revision
 
-The site now has **600 edited entries**. The first 400 follow the original Jōyō on’yomi ranking. The latest 200 follow the hybrid first-occurrence list.
+## Mawangdui and Inuyasha, positions 330–700
+
+The list supplied on 16 December 2026 runs from 刀 at 330 through 搏 at 700 for this review. Its positions overlap earlier batches. The [entry ledger](editorial/mawangdui-inuyasha-0330-0700.json) follows that list exactly.
+
+All 371 positions were reviewed individually. Of 324 existing explanations, 205 were revised and 119 retained. The 47 new records use the existing hybrid filename convention. Earlier source batches and the readings, glosses and assets of existing records are preserved.
+
+The sources include 367 headword articles in 普及版 字通, and two further articles for the variants 趮 under 躁 and 臈 under 臘. The 278 attributed opening quotations include 暮 for 莫 and one for 太 labelled 常用漢字 on the host page. The other quotations are from 常用字解. The entries for 口 and 祭 also use passages from 字統. Those for 愛 and 遊 use passages from 字訓 and 新訂 字訓 respectively. Only Shirakawa’s words in the cited passages were used.
+
+Two entries remain limited. No article by Shirakawa treating 硌 (434) or 炅 (520) directly could be verified. The notes compare the visible forms using his accounts of related characters. Their search labels identify components and the readings remain blank pending direct evidence.
+
+## Earlier work
+
+The first three batches comprised **600 edited entries**. The first 400 followed the original Jōyō on’yomi ranking. The next 200 followed the hybrid first-occurrence list.
 
 - `frequency-0001-0200`: ranks 1–200, 夜 through 水. [Source ledger](editorial/frequency-0001-0200.json).
 - `frequency-0201-0400`: ranks 201–400, 決 through 価. [Source ledger](editorial/frequency-0201-0400.json).

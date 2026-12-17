@@ -16,19 +16,20 @@
   "explanation": "戸 shows one leaf of a door, while 門 frames a pair. The small door of a sacred cabinet is the kind found in old forms of 啓. Its threshold divided the place where the god was kept from the room outside. A household with its own door and sacred place could itself be counted as one 戸. The same counter is still used for households.",
   "sources": [
     {
-      "title": "常用字解 · 戸 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/10542059.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 戸",
       "url": "https://kotobank.jp/word/%E6%88%B8-61194#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 戸 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10542059.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -36,5 +37,12 @@
     "date": "2026-12-14",
     "csv_order": 182,
     "selection_order": 99
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 423,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

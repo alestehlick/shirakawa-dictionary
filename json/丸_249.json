@@ -15,5 +15,30 @@
     "pellet",
     "projectile"
   ],
-  "explanation": "Shirakawa sees 丸 as a pictograph of a rounded missile set against a bowstring, ready to be loosed. From this image—the compact, drawn projectile once associated with the spring bow—the character naturally came to signify the very quality of roundness and, by extension, small round things. Hence its use for items shaped into pellets, as in pills (丸薬), and for motions that evoke rolling over and over (丸転). In older usage,弾丸 named the bow’s projectile and later came to mean a bullet, but the core idea remains the same: the succinct, complete, rounded form captured in everyday Japanese uses like maru and marui."
+  "explanation": "The early figure shows a round pellet against a curved bowstring. The word names the little ball itself. Its shape is what survives in the ordinary meaning of 丸, ‘round.’\n\nAn egg, a cake of ink, a dumpling or a pill can be named or counted with 丸. The word can also suggest completeness. Where the whole rounded form is taken together, with nothing cut away, 丸 has the force of ‘entire’ or ‘whole.’",
+  "sources": [
+    {
+      "title": "字通 · 丸",
+      "url": "https://kotobank.jp/word/%E4%B8%B8-137471#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 丸 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8613538.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 661,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

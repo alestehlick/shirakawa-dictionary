@@ -13,5 +13,30 @@
     "granary",
     "storeroom"
   ],
-  "explanation": "Ancient forms of this character are pictographic, showing a roofed structure raised above the ground: an open space below that does not touch the earth, with a chamber above where goods are tightly packed. It depicts a high-floor granary designed to keep cereals dry, and by extension a storehouse or storeroom. From this idea developed related graphs, such as 鄙 (hi), which originally evoked farmland with grain stores and came to mean the rustic or rural district, and 廩 (rin), denoting a granary specifically for storing rice."
+  "explanation": "The early drawing shows grain gathered into a bundle, set on a support and covered over. In the granary the same arrangement is visible on the scale of a building. The stores are enclosed beneath a roof and the floor is raised above the ground.\n\n倉 names the granary and then a storehouse more generally. It is close in sound to 蔵 and can share its use for the act of putting something away. The haste expressed by 倉卒 belongs to a separate use of the writing.",
+  "sources": [
+    {
+      "title": "字通 · 倉",
+      "url": "https://kotobank.jp/word/%E5%80%89-56132#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 倉 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15113576.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 662,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -18,5 +18,30 @@
     "familiar",
     "oneself"
   ],
-  "explanation": "Shirakawa reads 親 as a compound of 辛, 木, and 見. 辛 is a large handled needle used in a casting rite to choose a tree (木) from which a mortuary tablet would be made; together these form the left element, evoking the freshly cut wood of a new tablet. 見 shows the act of looking, and the whole depicts bowing in reverence while gazing at that newly made tablet. In bronze inscriptions a variant appears with 宀, the roof of an ancestral mausoleum, making the setting explicit. Because the “new tablets” in such halls commonly commemorated one’s father and mother, the character came to mean parent, and by extension one’s own kin and those close or familiar to oneself, even carrying the sense of oneself."
+  "explanation": "辛 is a large needle with a handle. It was cast to determine which tree, 木, should be felled to make a spirit tablet. The wood freshly cut for this purpose appears in 新. Where 新 shows the cutting, 親 adds 見 and shows a person looking upon the completed tablet in worship.\n\nThe newest tablet in the ancestral temple would often be that of a father or mother. This probably accounts for 親 in the particular sense of ‘parent.’ Those who came before the tablet were the persons most closely related to the deceased.\n\nThe closeness of kinship gives 親 its wider sense of intimacy and affection. When it qualifies an action, 親 can mean that one attends to the matter personally, in one’s own presence.",
+  "sources": [
+    {
+      "title": "字通 · 親",
+      "url": "https://kotobank.jp/word/%E8%A6%AA-2109#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 親 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13990420.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 476,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

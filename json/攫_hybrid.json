@@ -1,0 +1,35 @@
+{
+  "id": "U+652B",
+  "kanji": "攫",
+  "on_readings_romaji": [
+    "kaku",
+    "kyaku",
+    "keki"
+  ],
+  "kun_readings_romaji": [
+    "tsukamu",
+    "toru"
+  ],
+  "meanings": [
+    "seize",
+    "snatch"
+  ],
+  "explanation": "A hand, 扌, is set beside 矍, which gives the sound. An old gloss makes a fine distinction about the manner of taking hold. The fingers dig in like claws, so that what has been seized is held fast.\n\nThis is the force of 攫 in the sense of snatching or grasping. The word can also describe a blow. Beside the more general 取, ‘take,’ 攫 makes one feel the action of the fingers.",
+  "sources": [
+    {
+      "title": "字通 · 攫",
+      "url": "https://kotobank.jp/word/%E6%94%AB-2785229",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 694,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

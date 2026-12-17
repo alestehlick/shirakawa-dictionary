@@ -13,5 +13,30 @@
   "meanings": [
     "fish"
   ],
-  "explanation": "This character is a direct pictograph of a fish seen from above. The four dot-like strokes at the bottom, which later came to resemble the “fire” component, originally depict the spread of the fish’s tail. Because fish inhabit the depths, they were regarded as spiritual beings. The poem Fish among the Pondweed in the Book of Odes celebrates presenting fish in reverent offerings at ancestral mausoleums, and in the tenth century BCE the Zhou king is described rowing on the lake at Piyong to catch fish for such rites. In early thought, fish could even be likened to women, as they were believed to embody yin, the feminine principle."
+  "explanation": "The old drawing shows a fish seen from above. The outline broadens through the body and narrows again towards the tail. 魚 names the creature, and in early usage could also be a verb, to take fish.\n\nThe fish appears as an emblem on a number of bronzes. It may have marked groups whose duty was to supply fish for the sacrifices of the royal house. In the old songs it appears in another ceremonial setting, repeatedly chosen as an image in verses of congratulation at a marriage.",
+  "sources": [
+    {
+      "title": "字通 · 魚",
+      "url": "https://kotobank.jp/word/%E9%AD%9A-430759#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 魚 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9173121.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 537,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

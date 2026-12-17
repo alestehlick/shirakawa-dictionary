@@ -15,5 +15,30 @@
     "to roast",
     "to cook"
   ],
-  "explanation": "Originally written 燒, this is a phono-semantic character: the fire element 火 gives the meaning, while 堯 serves as the sound element, as in characters like 繞. Shirakawa interprets 堯 as depicting clay vessels (土) stacked within a cooking stove or kiln (焼竈). With the addition of fire, the graph shows those vessels being fired. From that concrete scene of firing pottery, the sense broadened to applying flame in general—“to burn”—and by extension to culinary heating such as baking and cooking."
+  "explanation": "In 燒, the full form of 焼, 堯 gives the sound and shows earthen vessels stacked one above another in a kiln. The repeated 土 marks the clay of which they are made. At the left 火 supplies what is still needed to complete them.\n\nFrom firing pottery the word came to cover the application of heat to other materials. It can be the tending of a fire, the cooking of food over it or the burning of something in the flames. The word is used both of what one does with the fire and of what happens to the material exposed to it.",
+  "sources": [
+    {
+      "title": "字通 · 焼",
+      "url": "https://kotobank.jp/word/%E7%84%BC-530413#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 焼 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13563042.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 545,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

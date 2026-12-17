@@ -13,5 +13,30 @@
     "detailed",
     "in detail"
   ],
-  "explanation": "詳 is a phono-semantic character formed with 言, “speech,” and 羊 as the phonetic element that gives the on reading sho; the same phonetic appears in 庠 and 祥. The Shuowen glosses it as “to consult in detail,” hence the senses “detailed” and “thorough.” Shirakawa links 羊 to an ancient sheep trial by ordeal in which each party offered a sheep and their statements were carefully heard; within that ritual context, 羊 came to suggest exhaustive inquiry and attentive hearing. Combined with 言, the character thus conveys speech examined and weighed with care—setting matters out, or inquiring into them, in full detail."
+  "explanation": "The 羊 in 詳 gives the sound. It was also the sacred animal before which two parties submitted their dispute to divine judgment. Their sworn statements are shown side by side in the older form of 善. In 詳 the emphasis falls on 言, what each party has to say.\n\nBefore a judgment could be given, the claims of both parties had to be heard and examined in full. This is probably the starting point of 詳. One goes into a matter thoroughly and can then give an account of it in which no relevant detail is missing.",
+  "sources": [
+    {
+      "title": "字通 · 詳",
+      "url": "https://kotobank.jp/word/%E8%A9%B3-530426#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 詳 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13606274.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 645,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

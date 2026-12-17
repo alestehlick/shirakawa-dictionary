@@ -16,16 +16,25 @@
     "garment opening or fold",
     "collar or sleeve in older usage"
   ],
-  "explanation": "裾 is semantic–phonetic, with 衣 identifying clothing and 居 supplying the sound kyo. The older dictionary places the word in the opening or inner fold of a garment.\n\nShirakawa records a broader clothing range than the modern Japanese hem alone: collar, sleeve, lower edge, and overlapping front can all occur in the lexical tradition. A further description concerns fabric projecting or spreading outward, including the ample appearance of a large garment.\n\nThe character can also interchange with 倨 for arrogance and with 拠 for relying on something. These are related-word uses, not anatomical features of clothing. Shirakawa's entry distinguishes the cloth-classified word and its garment parts from meanings introduced through other writings of similar sound.",
+  "explanation": "The sign for clothing, 衣, appears at the left of 裾 in the form 衤. 居 gives the sound. An early use is for the fold of a garment at the breast. The word could also name the overlapping front of a robe, its collar or sleeve.\n\nJapanese *suso* singles out the lower edge, the hem. The fabric that spreads out there or turns outwards as it hangs is also 裾. Of a large robe the word can convey the sweep and fullness of the cloth.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 裾",
-      "url": "https://kotobank.jp/word/%E8%A3%BE-52349#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 裾",
+      "url": "https://kotobank.jp/word/%E8%A3%BE-52349",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 2096,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 631,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

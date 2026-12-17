@@ -14,5 +14,30 @@
     "to put to bed",
     "mausoleum"
   ],
-  "explanation": "Shirakawa reads this as a compound graph whose archaic form shows a roof, 宀, sheltering a broom, 帚. In oracle-bone and bronze inscriptions, the roof marks the ancestral shrine or mausoleum, while the broom evokes the ritual sweeping and sprinkling of fragrant liquor used to exorcise and purify that sacred space; from this rite the graph first bore the sense mitamaya, “mausoleum.” Later, by adding the bedstead element 爿 to 箒, the form 寢 arose to write the act of sleeping, and that later form was also used in place of 寝 for the earlier “mausoleum” sense. Thus the character gathers the image of the shrine under its roof and, in its later development, the notion of lying down to sleep; 寢 itself is a later creation, not recorded in the Shuowen."
+  "explanation": "Two earlier writings help explain 寝. In 㝲 a shortened form of 夢 introduces the spirit that troubled a sleeper in dreams. To lie ill, tormented in sleep by such a presence, was one early sense of the word.\n\nThe other writing begins with 𡨦, a chamber where the spirit of an ancestor was worshipped. A broom used to sprinkle sacrificial wine marks the place as sacred. With 爿, a bed, added to the figure, 寢 could name the sleeping chamber and express lying down to sleep.\n\nBoth the room and the act of sleeping are familiar in Japanese 寝, as in 寝室, a bedroom, and 寝る, *neru*, to go to bed.",
+  "sources": [
+    {
+      "title": "字通 · 寝",
+      "url": "https://kotobank.jp/word/%E5%AF%9D-429862#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 寝 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13941955.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 571,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

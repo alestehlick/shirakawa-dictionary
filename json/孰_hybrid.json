@@ -1,0 +1,35 @@
+{
+  "id": "U+5B70",
+  "kanji": "孰",
+  "on_readings_romaji": [
+    "juku"
+  ],
+  "kun_readings_romaji": [
+    "niru",
+    "tare",
+    "nanzo"
+  ],
+  "meanings": [
+    "which",
+    "who",
+    "cook thoroughly"
+  ],
+  "explanation": "In the fuller early writing of 孰 a sheep is shown with a cooking vessel and the gesture of presenting an offering. The mutton is cooked right through. The word marks the point at which the process has gone far enough and the food is ready.\n\nA crop reaches that point when it ripens. Acquaintance with a person or a matter can likewise mature into thorough familiarity. These senses came to be written 熟, with fire added beneath the older graph.\n\nIn a question 孰 asks ‘who?’ or, when alternatives are being weighed, ‘which of them?’ The sign was borrowed for its sound to write this word.",
+  "sources": [
+    {
+      "title": "字通 · 孰",
+      "url": "https://kotobank.jp/word/%E5%AD%B0-2787581",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 474,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

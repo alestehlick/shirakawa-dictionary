@@ -14,5 +14,62 @@
     "opening",
     "entrance"
   ],
-  "explanation": "Shirakawa understands 口 as a pictograph of a ritual receptacle—a sai—into which written prayers were placed and offered in covenant rites. In the oracle-bone and bronze inscriptions there is no unambiguous example of this graph as a human mouth; the forms consistently point to this sacred container. Read in this way, the structure and intent of many characters that include 口 become clear—such as 古, 右, 可, 歌, 召, 名, 各, 客, 吾, 吉, 舎, 告, 害, 史, 兄, 祝, 啓, 品, 区(區), 臨, 厳(嚴)—whose earliest senses relate to ritual utterance, proclamation, or offerings. A separate graph for the human mouth also existed from very early times, already visible in texts like the Book of Odes and the Book of Documents, though distinguishing the two forms with certainty is no longer possible."
+  "explanation": "The word 口 names the mouth, the opening through which we eat and speak. An entrance can be the mouth of a place. A household, in turn, can be reckoned by the number of mouths it contains, a use preserved in 人口.\n\nThe little enclosure 口 presents a special difficulty in the earliest writing. On the oracle bones and bronzes there are very few instances in which it can be securely identified as a human mouth. Much more often the same outline represents a vessel called *sai*, in which a written prayer or oath was placed.\n\nIn 古 the vessel is protected by a shield. In 言 a needle above it binds the speaker to the oath. In 曰 its lid is raised to read out the words. The gesture made towards the enclosure is often the best clue to what it represents.",
+  "sources": [
+    {
+      "title": "字通 · 口",
+      "url": "https://kotobank.jp/word/%E5%8F%A3-55470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 口 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10755744.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    },
+    {
+      "title": "字通 · 古 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%8F%A4-435229#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 言 (comparison)",
+      "url": "https://kotobank.jp/word/%E8%A8%80-491326#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 曰 (comparison)",
+      "url": "https://kotobank.jp/word/%E6%9B%B0-2784736",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字統 · 口 (1984, p. 284) (excerpt)",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+      "work": "字統",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Opening quotation from the first edition."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 671,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

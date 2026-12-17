@@ -20,19 +20,20 @@
   "explanation": "The earliest drawing shows a person in profile rising onto their toes, with the ear conspicuously enlarged. The whole posture is one of trying to catch a faint sound. That attention was needed to hear a god make itself known. Early forms of 聖 and 聴 build on the same emphasis on the ear.\n\n門 enters later as the sound sign. 聞 now means to hear or find something out by hearing it. It can also refer to news that reaches someone or to a reputation that becomes widely heard.",
   "sources": [
     {
-      "title": "常用字解 · 聞 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/24684106.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 聞",
       "url": "https://kotobank.jp/word/%E8%81%9E-622932#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 聞 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24684106.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -40,5 +41,12 @@
     "date": "2026-12-14",
     "csv_order": 128,
     "selection_order": 62
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 387,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

@@ -16,5 +16,30 @@
     "to stink",
     "bad smell"
   ],
-  "explanation": "In its earliest form, 臭 is a compound of 自, the front view of a nose, and 犬, the dog. Because the dog epitomizes keen scent, the graph pictures a dog’s nose and naturally came to mean smell—both the act of smelling and an odor itself, especially a foul one. Later standard shapes often write the lower part like 大, but the ancient writing with 犬 makes the original idea—smell perceived through a dog’s nose—clear."
+  "explanation": "The old form 臭 sets 自, the drawing of a nose, above 犬, a dog. Of all the animal’s faculties the one singled out is its extraordinary power of telling scents apart. The word can express the act of scenting something and the odour by which it is recognized.\n\nAn odour might be fragrant or foul. The disagreeable sense has become particularly familiar, especially the smell of something going bad. A bad name too can cling to someone, and 臭 can be used of scandal or ill repute.",
+  "sources": [
+    {
+      "title": "字通 · 臭",
+      "url": "https://kotobank.jp/word/%E8%87%AD-526131#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 臭 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13023729.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 679,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

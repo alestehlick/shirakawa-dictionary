@@ -13,5 +13,30 @@
     "to cast aside",
     "to abandon"
   ],
-  "explanation": "Shirakawa treats 捨 as a phonetic compound built on 舍, which supplies the reading sha. In his account, 舍 depicts a ritual act: a long-handled needle pierces the sai, a covenant vessel that held written petitions to the deity, thereby breaking the virtue of the prayer and nullifying its effect. With the hand element added on the left, 捨 shows the deliberate act of performing this piercing, and by extension the act of casting something off. From this ritual image the character broadened to its common sense “to throw away,” and further to notions of giving up, leaving out, and even allowing or forgiving—letting something go."
+  "explanation": "A long needle with a handle is thrust down into 口, a vessel containing a prayer. The act in 舍, now 舎, is directed against the efficacy of the words inside. A prayer damaged in this way loses its force and is abandoned.\n\n舍 gives the sound in 捨. The addition of the hand, 扌, brings the action into prominence. To put something aside, give it up or throw it away are different degrees of relinquishing one’s hold on it. Of an undertaking, 捨 can mean to let the matter drop.",
+  "sources": [
+    {
+      "title": "字通 · 捨",
+      "url": "https://kotobank.jp/word/%E6%8D%A8-75451#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 捨 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12709716.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 673,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -15,5 +15,30 @@
     "weapons",
     "war"
   ],
-  "explanation": "兵 is a compound graph formed from 斤, the shape of an axe, and 廾, the two hands aligned. It pictures a person gripping an axe with both hands, and originally signified a weapon; from there it naturally came to mean the one who bears it—the soldier, the warrior—and, by extension, matters of war and fighting. A related form, 戒, shows both hands raising a 戈 halberd and conveys preparing for war and, further, admonition. Classical sentiment toward arms is reflected in Laozi, Chapter 31: “兵者不祥之器”—weapons are inauspicious tools."
+  "explanation": "The two hands of 廾 are raised together, holding 斤, an axe. The picture takes in both the object held and the person who bears it. The earliest sense of 兵 is the weapon itself.\n\nWhat the soldier carries supplies a name for the soldier in turn. Collectively 兵 means the troops, and where the emphasis falls on their activity it can mean warfare or a battle.",
+  "sources": [
+    {
+      "title": "字通 · 兵",
+      "url": "https://kotobank.jp/word/%E5%85%B5-573070#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 兵 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24708380.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 582,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

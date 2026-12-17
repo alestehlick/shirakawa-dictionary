@@ -15,5 +15,46 @@
     "sacrifice",
     "to worship"
   ],
-  "explanation": "祭 is a compound graph that brings together the form of meat (月), a hand (又), and the altar of worship (示). In early script it shows a hand presenting meat upon the altar, the concrete act of making a sacrificial offering, and from this it comes to mean the rite or festival (matsuri). In the pairing 祭祀 (saishi), 祭 denotes rites for the ancestral spirits at the mausoleum, whereas 祀, built on 巳, the serpent emblem of a natural numen, points to the deification of natural deities; in actual usage the two often stand close in sense."
+  "explanation": "At the top of 祭 a hand, 又, holds a piece of flesh, 肉. Beneath them 示 is the table on which it is to be laid. The whole act of worship is given in the one gesture of setting the sacrificial meat before the ancestors.\n\n祭 can be the act of making the offering or the observance at which it is made. In 祭祀 two aspects of worship are brought together. Where 祭 shows what is offered, 祀 recalls the worship of a divine presence in the natural world.",
+  "sources": [
+    {
+      "title": "字通 · 祭",
+      "url": "https://kotobank.jp/word/%E7%A5%AD-507120#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 祭 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11585720.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    },
+    {
+      "title": "字通 · 祀 (comparison)",
+      "url": "https://kotobank.jp/word/%E7%A5%80-515238#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字統 · 祭 (excerpt)",
+      "url": "https://repository.exst.jaxa.jp/dspace/bitstream/a-is/549217/1/AA1540137000.pdf#page=64",
+      "work": "字統",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Printed p. 60, the quotation at note 18."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 600,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

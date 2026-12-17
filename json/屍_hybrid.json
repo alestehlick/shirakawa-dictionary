@@ -1,0 +1,32 @@
+{
+  "id": "U+5C4D",
+  "kanji": "屍",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "shikabane",
+    "mukuro"
+  ],
+  "meanings": [
+    "corpse"
+  ],
+  "explanation": "An old ritual distinction turns on the interval between death and burial. While the dead person still lay on the bed, the body itself was present. There was as yet no need for a 尸, the living person who would later take the ancestor’s place at the sacrifice.\n\n尸 could be written for either figure. Adding 死 made it clear that the person meant was the one who had died, the body awaiting burial. The distinction was never absolute. Even 屍 can stand in a ritual text for the representative who enters and leaves to the sound of music.",
+  "sources": [
+    {
+      "title": "字通 · 屍",
+      "url": "https://kotobank.jp/word/%E5%B1%8D-465604#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 689,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

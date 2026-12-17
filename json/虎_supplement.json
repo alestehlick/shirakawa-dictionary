@@ -13,16 +13,25 @@
     "fierce",
     "valiant"
   ],
-  "explanation": "Shirakawa treats 虎 as a pictograph of the tiger. He reads the early character as an animal figure, with the lower part belonging to its legs and tail. This matters because the Shuowen explains the tiger's feet by comparison with human feet; Shirakawa keeps those strokes within the pictured animal instead.\n\nHe then places the graph in the wider vocabulary and imagery surrounding the tiger. The Chu name for the animal and the taotie designs on bronze vessels enter his discussion. He suggests that a bronze mask pattern may be an unfolded or symmetrically expanded version of the tiger figure, while marking the proposed relationship cautiously.\n\nThe literal animal provides the basis for figurative descriptions of ferocity and martial courage. Shirakawa also suggests a relation between the animal's name and its vocal sound. These comparisons supplement the pictorial origin; they do not replace the direct identification of the early graph as a tiger.",
+  "explanation": "The old form of 虎 draws the tiger down to the legs and curling tail. Even the strokes at the foot of the modern character belong to the outline of the animal. Its name may have echoed its cry.\n\nThe tiger may also be present in the great mask designs on ancient bronzes. The balanced pattern called 饕餮 seems in some cases to be the animal’s figure opened out to either side. In language it was the tiger’s fierceness that made its name a term of praise for formidable courage.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 虎",
-      "url": "https://kotobank.jp/word/%E8%99%8E-493416#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 虎",
+      "url": "https://kotobank.jp/word/%E8%99%8E-493416",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 1141,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 576,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

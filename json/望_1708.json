@@ -16,5 +16,30 @@
     "expectation",
     "to gaze into the distance"
   ],
-  "explanation": "In the oracle-bone script, the graph shows an eye with an enlarged pupil (the form later written as 臣) set above a person in profile standing on tiptoe (shaped like 壬): a figure craning upward to see far into the distance. Later, with 亡 added as the phonetic element supplying the on-reading, the character took the form 望. From the act of searching and sighting afar, its sense broadened to hope, wish, expect, and look forward to. The poised stance and powerful gaze recall ancient practices of cloud- and weather-watching and divination, as well as the believed malefic force of the eye that could subdue enemies. Oracle-bone texts even record the clan name 望乗 (Wangcheng/Bōjō), likely a group that accompanied armies, charged with discerning the enemy’s condition through the potency of that vigilant gaze."
+  "explanation": "The oracle bones show a person in profile rising on tiptoe, with an enormous eye above the body. Compare the ear in the old form of 聞. In each case the organ made prominent tells us what the person is straining to do. Here it is to see far into the distance.\n\nTo look out for someone who is still far away is already to wait for their coming. From this expectation 望 develops the sense of hoping or wishing for something.\n\nBronze forms also introduce the moon, and the word is used of the full moon. In the later writing 亡 serves as the sound element. The original eye is no longer easily recognized.",
+  "sources": [
+    {
+      "title": "字通 · 望",
+      "url": "https://kotobank.jp/word/%E6%9C%9B-131739#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 望 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25479142.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 563,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

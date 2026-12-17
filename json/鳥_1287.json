@@ -12,5 +12,22 @@
     "bird",
     "fowl"
   ],
-  "explanation": "A pictograph of a bird, drawn with contour lines that show the whole creature in profile. It simply means “bird.” By contrast, 隹 depicts a bird in abbreviated strokes and denotes a short‑tailed bird, serving widely as the bird graph in compounds. In oracle‑bone and bronze inscriptions, 鳥 appears for sacred birds and even for an astral object called the Bird Star, showing its role in rites and worship. The character 鶏 (also written 鷄) evokes the cock through the onomatopoetic kei of its cry, suggesting that the chicken, too, was regarded as a sacred bird."
+  "explanation": "The old drawing gives the bird entire. Its more abbreviated outline is 隹. The difference between the two is sometimes taken to be the length of the tail, but 雉, the pheasant, has 隹 despite its long tail.\n\nIn the oracle bones the fuller outline 鳥 was often chosen for a sacred bird. The figure could thus stand for a creature of particular significance in worship as well as for a bird of any kind. The strokes at the bottom belong to the animal in the drawing, as the corresponding strokes do in 馬.",
+  "sources": [
+    {
+      "title": "字通 · 鳥",
+      "url": "https://kotobank.jp/word/%E9%B3%A5-106314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 693,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

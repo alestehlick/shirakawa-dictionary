@@ -1,0 +1,32 @@
+{
+  "id": "U+9022",
+  "kanji": "逢",
+  "on_readings_romaji": [
+    "hō"
+  ],
+  "kun_readings_romaji": [
+    "au",
+    "meguriau"
+  ],
+  "meanings": [
+    "encounter"
+  ],
+  "explanation": "In 夆, the sound sign of 逢, a divine presence descends upon the topmost shoot of a tree, like the pointed crown of a sacred cedar. 辶 places a traveller on the way. The meeting of the two is an encounter with a power of the place.\n\nAn old account tells of people entering rivers, marshes and mountain forests and being spared an encounter with hostile spirits. The same fear survives in the Japanese name for twilight, 逢魔時, *ōmagatoki*, the hour when one might meet a spirit abroad.\n\n逢 comes to mean meeting another person, particularly when the circumstances of the meeting seem as significant as the meeting itself.",
+  "sources": [
+    {
+      "title": "字通 · 逢",
+      "url": "https://kotobank.jp/word/%E3%81%BB%E3%81%86%E3%81%82%E3%81%86%E3%82%81%E3%81%90%E3%82%8A%E3%81%82%E3%81%86-2790478",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 686,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -13,5 +13,30 @@
     "to request",
     "petition"
   ],
-  "explanation": "願 is a phono-semantic character. The phonetic 原 supplies the on-yomi and carries an old nuance of circumspection, with early glosses explaining it in terms of a “large head” and “to think,” pointing to deep, deliberate thought. The semantic component 頁 is the head, drawn as a worshipper, a figure in reverent address to the gods. Combined, they express a respectful entreaty born of considered thought, which is why the character comes to mean to make a wish or petition with deference."
+  "explanation": "In 願, 原 gives the sound beside 頁, the sign of the head. An old gloss gives ‘a large head,’ though no example of the word used in this sense is known. The old songs offer a better way into the living word.\n\nIn one song 願 is the act of holding someone in one’s thoughts. In another, a meeting answers a person’s 願. The movement from thinking to wishing probably lies in the depth of that preoccupation. What one thinks of so intently is what one longs to see come about.",
+  "sources": [
+    {
+      "title": "字通 · 願",
+      "url": "https://kotobank.jp/word/%E9%A1%98-48425#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 願 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8627441.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 675,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

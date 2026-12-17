@@ -14,5 +14,22 @@
     "to bow",
     "to pluck"
   ],
-  "explanation": "拝 is a compound graph formed by two hands set around the figure of a solitary flower, like the blossom depicted in 藜 on a single stem. It originally pictured bending down and pulling up a flower or tuft of grass, hence the sense “to pluck, to pull out.” Because that stooped, lowered-head posture matches the stance of formal obeisance, the character came to mean “to worship, to make a reverent bow.” Bronze inscriptions show it in court investiture rites, where the appointee performed haishu keishu—placing hands and head to the ground in veneration."
+  "explanation": "In the bronze forms of 拜 a hand reaches down to pull up a flowering plant. The plant is the one pictured in 華. An old song asks that a cherished tree be left alone, neither cut nor uprooted. The word for uprooting it is 拜, close in sound and meaning to 拔, now 抜.\n\nThe person pulling the plant bends low from the waist. It was this attitude of the body that gave 拜 its sense of bowing in reverence. A person receiving an appointment at court made such a bow. The gesture survives in 拝命, humbly accepting a commission, and 拝受, receiving something with respect.",
+  "sources": [
+    {
+      "title": "字通 · 拝",
+      "url": "https://kotobank.jp/word/%E6%8B%9D-598327#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 629,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

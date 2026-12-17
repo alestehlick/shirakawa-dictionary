@@ -13,5 +13,30 @@
     "sin",
     "guilt"
   ],
-  "explanation": "The earliest form was 辠, combining 自, the outline of the nose/face, with 辛, a large tattooing needle, to depict the act of tattooing the face—a penal mark—thus giving the sense of crime. The later graph 罪 uses the net radical and originally pictured a bamboo fishing net, yet already in the Book of Odes and the Analects it appears with the meaning crime. When the Qin unified the script under the First Emperor, 罪 was adopted as the standard form, replacing 辠."
+  "explanation": "The oldest writing for an offence was 辠. Above is 自, the nose, and below it 辛, the needle used in penal tattooing. The mark put on the offender’s nose stood for the offence for which the person was punished.\n\n罪 had a quite different history. It named a bamboo net for catching fish, and the net can still be seen at the top. As the two words sounded alike, 罪 came to replace 辠. It is through this substitution that an old word for a net now writes guilt, an offence or the act of finding someone guilty.",
+  "sources": [
+    {
+      "title": "字通 · 罪",
+      "url": "https://kotobank.jp/word/%E7%BD%AA-99474#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 罪 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11661595.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 534,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

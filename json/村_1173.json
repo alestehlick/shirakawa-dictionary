@@ -15,19 +15,20 @@
   "explanation": "The earlier 邨 sets 屯 beside 邑, a settlement. 屯 shows the threads caught and gathered where the woven cloth is tied off at its edge. The thread gathering gives a figure for people living together in one place. 村 is the later spelling with 寸 giving the sound. It names the village, and can describe the character of the countryside around it.",
   "sources": [
     {
-      "title": "常用字解 · 村 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/15440060.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 村",
       "url": "https://kotobank.jp/word/%E6%9D%91-140799#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 村 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15440060.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -35,5 +36,12 @@
     "date": "2026-12-14",
     "csv_order": 288,
     "selection_order": 171
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 493,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

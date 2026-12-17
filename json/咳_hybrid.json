@@ -1,0 +1,32 @@
+{
+  "id": "U+54B3",
+  "kanji": "咳",
+  "on_readings_romaji": [
+    "gai",
+    "kai"
+  ],
+  "kun_readings_romaji": [
+    "seki"
+  ],
+  "meanings": [
+    "cough"
+  ],
+  "explanation": "An early meaning of 咳 is the sound a small child makes in laughing. The word imitates the sound itself. 口 shows where it comes from and 亥 gives its pronunciation. An old variant, 孩, came to be used of the child.\n\nA second sound written 咳 is the short, abrupt sound of a cough. This is the sense familiar in the Japanese word *seki*. The link between the uses is best heard in the sounds of the voice.",
+  "sources": [
+    {
+      "title": "字通 · 咳",
+      "url": "https://kotobank.jp/word/%E3%81%8C%E3%81%84%E3%81%8B%E3%81%84%E3%81%9B%E3%81%8D-2785133",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 564,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "U+640F",
+  "kanji": "搏",
+  "on_readings_romaji": [
+    "haku",
+    "fu"
+  ],
+  "kun_readings_romaji": [
+    "utsu",
+    "tataku",
+    "toraeru"
+  ],
+  "meanings": [
+    "strike",
+    "grapple",
+    "seize"
+  ],
+  "explanation": "In 尃 a hand binds the roots of a young tree tightly together. This was an early writing behind both 縛 and 搏. With 糸 the cord is prominent and the word is ‘bind.’ With 扌 it is the force exerted by the hand that we feel. 尃 gives the sound in both.\n\n搏 can express the force of a grip, as in seizing someone, or the impact of a blow. In an old account of a dream two rulers 搏, struggling hand to hand. The word is also close in sound and meaning to 捕, ‘catch.’\n\nWhere the movement itself is in view, the word can even describe the beat of a bird’s wings.",
+  "sources": [
+    {
+      "title": "字通 · 搏",
+      "url": "https://kotobank.jp/word/%E6%90%8F-600046#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 700,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

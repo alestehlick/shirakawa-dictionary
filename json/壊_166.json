@@ -14,5 +14,30 @@
     "to destroy",
     "to demolish"
   ],
-  "explanation": "Shirakawa reads 壊 as a picto‑phonetic character whose traditional form is 壞. The right-hand element is 裹 (kai) acting as the phonetic, but in older variants it is a mourning graph made by adding 眾—the image of tears streaming from the eyes—to 衣 “clothing,” conjuring the scene of weeping at the collar of a dead person’s garment (the sentiment preserved in 懐/懷). Some ancient forms show those tears falling onto 土 “earth,” the base graph of 社 “shrine,” indicating that such rites were held at the communal shrine. A Zhou-script form further adds 攴 “to strike,” pointing to the ritual dismantling of the clan or regional shrine when people were forced to leave their land. From these rites the sense of tearing down and breaking arose. In the modern Japanese form, 眾 is simplified to 目, omitting the strokes that depict the falling tears."
+  "explanation": "In 褱 tears fall from an eye into the folds of 衣, a garment. At parting from the dead, mourners let their tears fall on the collar of the clothing the dead person had worn. This is the gesture of remembrance behind 懷, now 懐.\n\nThe same figure gives the sound of 壞, now 壊. The 土 beside it is the early sign for 社, the shrine of the guardian of a community. The act of farewell is directed here towards the shrine. Another old form adds 攴, a striking hand.\n\nWhen a community had to leave its land, the people probably took leave of their guardian in tears and dismantled the shrine. It is this last act that gives 壊 its familiar sense of pulling down, breaking or falling to pieces.",
+  "sources": [
+    {
+      "title": "字通 · 壊",
+      "url": "https://kotobank.jp/word/%E5%A3%8A-456669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 壊 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/7875147.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 605,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -10,5 +10,30 @@
     "yesterday",
     "previous"
   ],
-  "explanation": "昨 is a phono-semantic character. The element 乍 serves as the phonetic, pointing to the on-reading saku; 乍 itself originally depicted branches bent to make a fence. In older usage a near-homophonous graph, 徂 (“to go”), with the sense of “immediately,” sometimes appeared in its place, and the sound also resonated with 昔 (seki, “former times”), which in antiquity could even be used for 夕, “evening.” With 日, “day,” added as the semantic indicator, the character came to signify “the day before,” that is, yesterday."
+  "explanation": "日 is a day and 乍 supplies the sound. In origin 乍 shows a branch bent into shape, as in making a fence. Its contribution to 昨 is best understood through the words for time with which it was close in sound.\n\nOne of these is 昔. Before it came to suggest the remote past, 昔 could mean the evening just gone by. With 日 to specify the day, 昨 marks the nearest part of the past, yesterday. Set before another measure of time it picks out the one just past, as in 昨年, last year.",
+  "sources": [
+    {
+      "title": "字通 · 昨",
+      "url": "https://kotobank.jp/word/%E6%98%A8-509495#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 昨 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11689505.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 609,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

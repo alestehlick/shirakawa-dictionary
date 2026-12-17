@@ -13,5 +13,30 @@
     "evening",
     "dusk"
   ],
-  "explanation": "A pictograph of the moon as it appears in the evening—a slim three-day crescent—this character names the time of dusk and evening. To set it apart from the round form of the sun (日), early scribes drew the moon as a crescent; in oracle-bone and tortoise-shell inscriptions, 夕 is marked by a small dot within the crescent, while 月 lacks that dot. In later script the contrast was fixed as 夕 with a single dot-like stroke and 月 with two. In the Yin period, morning and evening rites greeted the sun and moon respectively, and meals were taken at those times; since state affairs were conducted at the morning rite, the term 朝政, “morning governance,” came to mean political business. Against this cultural backdrop, 夕 naturally came to signify the evening."
+  "explanation": "夕 pictures the moon as it appears in the evening. The word names the time at which it comes into view and can extend into the night that follows.\n\nThe oracle bones preserve a question asked on the king’s behalf evening after evening, whether the coming night would pass without mishap. In the courts of the Shang and Zhou, morning and evening each had their observances. 夕 could name the evening audience itself, just as 朝 came to name the gathering held in the morning.",
+  "sources": [
+    {
+      "title": "字通 · 夕",
+      "url": "https://kotobank.jp/word/%E5%A4%95-546992#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 夕 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14442300.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 448,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

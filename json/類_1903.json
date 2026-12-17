@@ -19,19 +19,20 @@
   "explanation": "In the older 類, 頁 shows the worshipper in ritual dress. 米 and 犬 are the rice and the dog presented to heaven. The dog was burnt so that its scent would rise. 類 named this sacrifice.\n\nAn act approved by heaven can become a standard to be followed, an early use of 類. To follow a standard is to take it as the form to which another thing should conform. Similar things can then be recognized as belonging together, giving ‘kind’ or ‘class.’",
   "sources": [
     {
-      "title": "常用字解 · 類 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/28485154.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 類",
       "url": "https://kotobank.jp/word/%E9%A1%9E-660263#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 類 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28485154.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -39,5 +40,12 @@
     "date": "2026-12-14",
     "csv_order": 285,
     "selection_order": 168
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 489,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

@@ -16,5 +16,30 @@
     "to clear away",
     "to exorcise"
   ],
-  "explanation": "除 is a phono-semantic character. Its phonetic element 余 gives the on-readings jo/ji and, in early forms, depicts a large handled needle used in ritual cursing; thrust into the earth, it drove out malevolent forces hidden below. Characters like 徐 and 叙 share this marker, and 途 portrays a road cleansed by such exorcism. The left element 阜, in ancient writing, pictured the gods’ ladder for descending from and ascending to heaven, evoking a sacred approach. Together they show the act of planting the great needle before a sacred place to purify it, expelling baleful energy—hence the sense harau, to exorcise, as in the phrase 壇を除す, clearing and sanctifying a site to erect an altar for meeting the gods. From this ritual clearing the meaning broadened to taking away what is old or unwanted, to remove and rid of."
+  "explanation": "The left side of 除 is 阜, the ladder by which a god descends to earth. 余 supplies the sound and pictures a large needle with a handle. Before the ladder was a patch of ground into which the needle was driven to expel the spirits believed to lurk below.\n\n除 named the clearing of the ground and also the cleared space itself, a court or the steps before a building. The action extends to removing anything that stands in the way.\n\nIn some uses, clearing away the old is the occasion for receiving the new. 除夕 is the evening on which the old year is seen out.",
+  "sources": [
+    {
+      "title": "字通 · 除",
+      "url": "https://kotobank.jp/word/%E9%99%A4-515322#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 除 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13408947.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 658,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

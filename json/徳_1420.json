@@ -11,5 +11,30 @@
     "moral character",
     "grace"
   ],
-  "explanation": "Shirakawa reads 徳 as a compound of 彳, 省, and later 心. In the oracle‑bone and early bronze forms, 彳 joins 省: 彳, the “step” beside 行, evokes moving along a path, while 省 originally depicts a ritual ornament fixed at the brows to intensify the eyes’ numinous curse‑power, with which one made an inspecting circuit and warded off impurity. With 心 added, the graph came to mean extending the eyes’ purifying authority outward into one’s conduct. At first, then, 徳 named the potent, cleansing force of the gaze; as that force was recognized as arising from an inner human faculty, it took on the sense of virtue—an inherent moral power that makes what is correct and good and bestows grace—hence compounds like 道徳 (morality) and 徳性 (moral character)."
+  "explanation": "The earliest bronze forms of 德 show an eye with a mark above it, beside 彳, a road. The eye is that of a person making a circuit of inspection. The brow was adorned to heighten the power of the gaze. Wherever the inspector went, the places he visited came under the influence of that eye. The same adorned eye appears in the early form of 省, ‘inspect.’\n\nThe addition of 心, the heart, changes the way we understand that power. What made itself felt abroad in the inspector’s gaze was now conceived as a quality residing within him. Hence 徳 can name both the character of a person and the influence that character exerts on others.\n\nIn moral language this inward quality is virtue. When the emphasis falls on the good that reaches another person, 徳 is a kindness or favour, something for which the recipient feels gratitude.",
+  "sources": [
+    {
+      "title": "字通 · 徳",
+      "url": "https://kotobank.jp/word/%E5%BE%B3-104641#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 徳 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22138595.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 338,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -14,5 +14,30 @@
     "basis",
     "base"
   ],
-  "explanation": "基 is a phono-semantic character. The upper 其, originally depicting a square dustpan set on a stand, provides the sound ki and also suggests something squarely set up to bear weight. The lower 土 is earth. Together they evoke an earthen platform laid down as the fundament of a building, hence the sense of a base or foundation (moto, motoi). In ancient rites, the act called tenki (奠基) consecrated such a platform by burying a sacrificial offering, often a dog or the like, to purify and secure the ground."
+  "explanation": "The sound element 其 has two associations that bear on the shape of a foundation. It pictures the square winnowing basket later written 箕 and is also associated with 丌, a stand on which something rests. 土 gives the material. A square platform of earth is built up to carry the structure above it.\n\nThe foundation is both what the building rests on and where the work begins. Thus 基 can mean ‘begin’ as well as ‘be the foundation of.’ An early poem speaks in just this way of what sustains a state, the 國家之基.",
+  "sources": [
+    {
+      "title": "字通 · 基",
+      "url": "https://kotobank.jp/word/%E5%9F%BA-49801#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 基 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8747103.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 420,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

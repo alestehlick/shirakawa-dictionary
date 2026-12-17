@@ -1,0 +1,33 @@
+{
+  "id": "U+5807",
+  "kanji": "堇",
+  "on_readings_romaji": [
+    "kin"
+  ],
+  "kun_readings_romaji": [
+    "nebatsuchi",
+    "neru"
+  ],
+  "meanings": [
+    "clay",
+    "knead"
+  ],
+  "explanation": "The earth at the foot of 堇 belongs to an old word for sticky clay, the kind one kneads and spreads over a surface. The sound element above it recalls a grim rite performed in time of famine, the burning of a medium. Several words written with 堇, among them 饉, ‘famine,’ retain this association with a failed harvest.\n\nThere was a particular use for clay in such times. People who had fallen dead by the roadside were buried and the earth plastered over them to seal in the restless spirits of those who had died untimely deaths.\n\nIn older texts 堇 can also stand for 僅, ‘barely’ or ‘only a little.’",
+  "sources": [
+    {
+      "title": "字通 · 堇",
+      "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%93%E3%81%AD%E3%81%B0%E3%81%A4%E3%81%A1%E3%81%AD%E3%82%8B-2785988",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 632,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

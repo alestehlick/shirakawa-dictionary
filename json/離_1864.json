@@ -17,19 +17,20 @@
   "explanation": "离, the sound sign, shows two creatures linked together. With 隹 the thing caught is a bird, held by sticky birdlime. 離 can mean being caught in something, as a person may meet with trouble. It can also mean pulling away from what one has become caught in.\n\nThe sense of coming free is the source of everyday ‘part’ or ‘leave.’ When the sense is undergoing misfortune, the related form 罹 commonly makes it explicit.",
   "sources": [
     {
-      "title": "常用字解 · 離 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/27986247.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 離",
       "url": "https://kotobank.jp/word/%E9%9B%A2-657006#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 離 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/27986247.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -37,5 +38,12 @@
     "date": "2026-12-14",
     "csv_order": 232,
     "selection_order": 132
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 457,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

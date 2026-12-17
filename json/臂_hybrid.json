@@ -1,0 +1,34 @@
+{
+  "id": "U+81C2",
+  "kanji": "臂",
+  "on_readings_romaji": [
+    "hi"
+  ],
+  "kun_readings_romaji": [
+    "tadamuki",
+    "hiji",
+    "maeashi"
+  ],
+  "meanings": [
+    "arm",
+    "elbow"
+  ],
+  "explanation": "The 月 at the foot of 臂 is 肉, flesh. 辟 above it supplies the sound and has the sense of being off to one side, also found in 僻. The part of the body in question is the upper arm, hanging at one’s side.\n\nThe word can be used more particularly of the bend of the arm, the elbow. In speaking of a four-footed animal it can also designate a foreleg.",
+  "sources": [
+    {
+      "title": "字通 · 臂",
+      "url": "https://kotobank.jp/word/%E8%87%82-607588#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 354,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -14,5 +14,30 @@
     "to build a nest",
     "lair"
   ],
-  "explanation": "A pictograph showing a bird’s nest in a tree with the heads of three chicks lined up inside. From this image the character took the meaning “nest,” and by extension the verb “to build a nest” (sukuu). The sense of dwelling in a nest lies behind older expressions such as sokyo, “nest-dwelling,” for people living in trees, and sokutsu, “nest-cave,” originally for cave habitation and later for a hidden haunt of wrongdoers."
+  "explanation": "At the foot of 巢, now 巣, is 木, the tree. A nest rests among its branches. The three small forms showing above the rim are the heads of the young birds, all visible at once.\n\nThe word names the nest and can also describe the birds building it or making their home there. From a place in which the young are gathered together, 巣 extends to the dwelling of other creatures and to a place where many of them congregate.",
+  "sources": [
+    {
+      "title": "字通 · 巣",
+      "url": "https://kotobank.jp/word/%E5%B7%A3-82791#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 巣 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15143306.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 685,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -19,5 +19,30 @@
     "to line up",
     "to entrust"
   ],
-  "explanation": "The original form 屬 combines 尾, the image of an animal with its tail stretched out (marking the female), with 蜀, a male animal whose inner 虫 graph depicts the male organ. The picture is of male and female joining, and from this concrete union the character broadened to mean things ranging in a row, continuing in sequence, and being linked or connected. By extension it came to express sticking or adhering, drawing near, and attachment in the social sense—belonging to a group or being left in someone’s charge. The derivative 嘱 (traditional 囑), with the mouth element added, channels this idea into the act of requesting or entrusting by speech."
+  "explanation": "The older 屬 joins 尾 to 蜀. 尾 here represents a female animal with the tail extended. 蜀 represents the male, the lower part marking its sex. The two animals are joined in mating. The force of 屬 is the connection itself.\n\nThings joined end to end form a continuous line. Words can be linked to compose a passage. Where the connection lasts, one thing is attached to another and belongs with it. 属 thus expresses membership of a group as well as dependence on a person or a body to which one is attached.",
+  "sources": [
+    {
+      "title": "字通 · 属",
+      "url": "https://kotobank.jp/word/%E5%B1%9E-89834#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 属 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15370745.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 562,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

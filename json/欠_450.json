@@ -15,5 +15,30 @@
     "insufficiency",
     "to yawn"
   ],
-  "explanation": "The “lack” sense of this character goes back to an older form written 缺, a phono‑semantic compound with 夬 as its sound and 缶, the hotogi—an earthenware vessel used for liquids—as its meaning element. In Shirakawa’s view, 夬 originally depicts a hand taking up a ring‑shaped jade with a piece missing, a vivid image of something not whole. Because pottery chips so easily, the graph came to signify a vessel with a piece gone, and by extension the general ideas of lacking, being short of, or insufficient. By contrast, 欠 in its own right draws a person seen in profile with mouth thrust forward, the act of yawning; hence words like 欠伸, the combined yawn and back‑stretch. Although modern usage often writes the “lack” meanings with 欠, the yawning figure and the “chipped vessel” graph arose from different images."
+  "explanation": "Two older writings meet in the modern 欠. One is a drawing of a person with the mouth open in a yawn. This is the sign in 欠伸, *akubi*, and the one that occurs in characters for acts of the mouth.\n\nThe word for lacking something was written 缺. On the left is 缶, an earthenware vessel. The sound sign 夬 shows a hand holding a ring of jade with a gap in it. In the vessel the corresponding gap is a chip broken out of the rim.\n\nFrom a piece missing in an otherwise complete object, 缺 extends to a shortfall, a defect or a post left vacant. It is in these senses that Japanese now commonly writes 欠 for 缺.",
+  "sources": [
+    {
+      "title": "字通 · 欠",
+      "url": "https://kotobank.jp/word/%E6%AC%A0-468976#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 欠 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10156572.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 490,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

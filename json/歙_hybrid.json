@@ -1,0 +1,36 @@
+{
+  "id": "U+6B59",
+  "kanji": "歙",
+  "on_readings_romaji": [
+    "kyū",
+    "shō",
+    "kyō"
+  ],
+  "kun_readings_romaji": [
+    "suu",
+    "osameru",
+    "au"
+  ],
+  "meanings": [
+    "draw in",
+    "bring together"
+  ],
+  "explanation": "In 翕 a flock of birds closes together in flight. The word conveys a drawing together and settling in one place. It supplies both the sound and the characteristic movement of 歙.\n\nThe open mouth of 欠 tells us what is drawn in. 歙 is to take in a breath and hold it within. The same inward movement can be expressed of things gathered together or brought into agreement. Doubled in 歙歙, the word can describe an attention wholly gathered upon one thing.",
+  "sources": [
+    {
+      "title": "字通 · 歙",
+      "url": "https://kotobank.jp/word/%E6%AD%99-1174453#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 552,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

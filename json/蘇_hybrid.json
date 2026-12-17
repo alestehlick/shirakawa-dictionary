@@ -1,0 +1,34 @@
+{
+  "id": "U+8607",
+  "kanji": "蘇",
+  "on_readings_romaji": [
+    "so"
+  ],
+  "kun_readings_romaji": [
+    "shiso",
+    "kusakari",
+    "yomigaeru"
+  ],
+  "meanings": [
+    "revive",
+    "perilla"
+  ],
+  "explanation": "The plant sign 艸 stands above 穌, the sound element. 蘇 was the name of an aromatic herb of the kind familiar in 紫蘇, *shiso*. An old bronze form used for the name of a people shows a small tree above a fish.\n\nThe stimulus of such an aromatic plant may have been thought to sustain the fish’s vitality. This would help explain the other striking use of 蘇. It is said of someone who begins to breathe again, recovers consciousness or comes back to life, as in 蘇生.",
+  "sources": [
+    {
+      "title": "字通 · 蘇",
+      "url": "https://kotobank.jp/word/%E3%81%9D%E3%81%97%E3%81%9D%E3%81%8F%E3%81%95%E3%81%8B%E3%82%8A%E3%82%88%E3%81%BF%E3%81%8C%E3%81%88%E3%82%8B-2788504",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 581,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

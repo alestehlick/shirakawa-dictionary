@@ -14,15 +14,15 @@
     "pinch",
     "fork or branch"
   ],
-  "explanation": "A mark within the outline of a hand shows a fingernail between the fingers. In the related 㕚, two nails are shown. The action in 叉 is to pinch something between the fingertips and lift it.\n\nThe same graph came to describe things that cross or divide into branches. A forked pole, the *sasumata* (刺股), is one such shape. The name Inuyasha (犬夜叉) contains the word for a kind of spirit (夜叉), read *yasha*.",
+  "explanation": "The little stroke in the hand drawn in 叉 marks a nail showing between the fingers. In 㕚 there are two such marks. The action is quite precise. The fingertips close on something and pick it up.\n\nThe fingers that hold an object between them also give the outline of a fork. 叉 can accordingly name an implement whose end divides in two, or the place where a single line branches. Where two lines pass across one another, the same word describes their crossing, as in 交叉.",
   "sources": [
     {
       "title": "字通 · 叉",
       "url": "https://kotobank.jp/word/%E5%8F%89-506852#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "editorial_revision": {
@@ -30,5 +30,12 @@
     "date": "2026-12-14",
     "csv_order": 5,
     "selection_order": 2
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 333,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

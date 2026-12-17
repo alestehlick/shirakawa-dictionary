@@ -14,22 +14,23 @@
     "radiance",
     "to shine"
   ],
-  "explanation": "The lower 儿 shows a person kneeling in profile, with a flame drawn prominently above the head. The early figure is the attendant who tends the sacred fire. Light is shown in the position that makes clear what the figure is able or charged to do.\n\nThe name came to apply to the light of the fire itself. A bronze dedication speaks of making a deceased father shine through a gift offered to him. The word thus includes both visible light and the distinction that an act of honour confers.",
+  "explanation": "In 光 a person kneels in profile, 儿, with a great flame above the head. Fire was sacred and had its appointed attendant. The graph identifies that person by displaying the fire so prominently, much as the old form of 聞 singles out the ear of the listener.\n\nThe name passed from the keeper of the fire to the radiance of the fire itself. A bronze dedication speaks of making the writer’s deceased father shine. Here the light is the honour conferred on the father, the glory in which his name is remembered.",
   "sources": [
-    {
-      "title": "常用字解 · 光 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/10817676.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
     {
       "title": "字通 · 光",
       "url": "https://kotobank.jp/word/%E5%85%89-119206#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 光 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10817676.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -37,5 +38,12 @@
     "date": "2026-12-14",
     "csv_order": 219,
     "selection_order": 124
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 521,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

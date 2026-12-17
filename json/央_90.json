@@ -11,5 +11,30 @@
     "middle",
     "central"
   ],
-  "explanation": "央 depicts a person seen from the front with a wooden yoke fastened at the neck, an implement of punishment. This graph also underlies 殃, where the addition of 歹—the form of bone remains—evokes a calamity associated with such punitive death. Because the restraint is fixed at the neck, close to the body’s core, the character came to mean the center or middle."
+  "explanation": "A person is seen from the front with a wooden restraint fitted round the neck. It was a form of punishment, and 央 was probably the earliest writing of 殃, the calamity of incurring such a penalty.\n\nThe position of the restraint is significant. It is fitted to the neck on the central axis of the body, well in from the hands and feet. 央 thus comes to mark the middle. In space it is the centre, as in 中央. In the course of an event it can be the point halfway through.",
+  "sources": [
+    {
+      "title": "字通 · 央",
+      "url": "https://kotobank.jp/word/%E5%A4%AE-448694#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 央 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5653900.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 644,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

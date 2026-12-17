@@ -19,5 +19,30 @@
     "to receive a command",
     "command"
   ],
-  "explanation": "A phono-semantic character formed with the person element and the phonetic 卬. In the ancient script, 卬 depicts two figures confronting one another vertically: a person below, face turned upward, and another above pressing down. Seen from below, the image gives aogu—looking up to and revering; seen from above, it suggests suppressing or pressing down. Read as a sequence of before and after, the relation also shades into mukaeru, going out to meet someone ahead. From the core sense of looking up toward one of higher rank, the character came to mean receiving a noble’s words—hence oose, a command. Expressions like ten o aogu, to look up to heaven, and gyouten, to be astounded, preserve these nuances. The phonetic 卬 also provides the on reading kō."
+  "explanation": "The sound sign 卬 puts two people face to face. When one lies face upwards and the other leans over to hold that person down, the relation has two descriptions. From above it is 抑, pressing down. From below it is 仰, looking up.\n\nA person one looks up to can be someone whose authority one acknowledges or on whom one relies. The word can then express looking to that person for direction. Japanese *ōse* is the command received from such a superior.",
+  "sources": [
+    {
+      "title": "字通 · 仰",
+      "url": "https://kotobank.jp/word/%E4%BB%B0-477654#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 仰 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9453701.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 649,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

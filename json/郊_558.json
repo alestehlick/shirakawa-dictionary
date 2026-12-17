@@ -11,5 +11,30 @@
     "outskirts",
     "frontier"
   ],
-  "explanation": "A phono-semantic compound: the left-hand 阝 is the abbreviated form of 邑, a walled settlement—what antiquity called a “city,” though by later standards closer to a village. The right-hand 交, originally depicting a person seen from the front with crossed legs, supplies the sound kou and the sense of two things coming into contact. Together they denote the zone where one settlement meets another—the city’s outer edge and, by extension, a country’s frontier where clans touch. Because such outer margins were seen as points where malevolent forces could enter, rites were performed there, notably suburban exorcisms led by a marquis to ward off evil."
+  "explanation": "The right side of 郊 is 邑, a settlement. The sound element 交 shows a standing figure with the legs crossed and conveys the meeting of two things. Travel out from the city and one comes to the land where its territory meets that of the next settlement. This is the 郊.\n\nSuch ground was a place of contact with strangers. Rites were held there to ward off harmful influences from outside, among them the ceremony described in 侯. Heaven too was worshipped beyond the city. 郊 could name that sacrifice as well as the place where it was held.",
+  "sources": [
+    {
+      "title": "字通 · 郊",
+      "url": "https://kotobank.jp/word/%E9%83%8A-493758#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 郊 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11040001.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 532,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

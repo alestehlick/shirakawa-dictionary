@@ -1,0 +1,32 @@
+{
+  "id": "U+6E3E",
+  "kanji": "渾",
+  "on_readings_romaji": [
+    "kon"
+  ],
+  "kun_readings_romaji": [
+    "subete"
+  ],
+  "meanings": [
+    "undivided",
+    "whole"
+  ],
+  "explanation": "In 渾, 軍 supplies the sound beside the water sign. The word evokes water gathering into a full current and the sound of that abundant flow. Once the streams have joined, their separate courses can no longer be distinguished.\n\nThis quality of forming a single whole is probably central to 渾. In 渾然 the parts belong together so completely that one can scarcely tell where one ends and another begins.\n\nIn the fifteenth chapter of the *Laozi* the image is of turbid water. Some texts have 混 there. That variation matters, since the absence of distinctions expressed by 渾 need imply no muddiness at all.",
+  "sources": [
+    {
+      "title": "字通 · 渾",
+      "url": "https://kotobank.jp/word/%E6%B8%BE-505790#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 556,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

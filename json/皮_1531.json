@@ -13,5 +13,30 @@
     "hide",
     "surface"
   ],
-  "explanation": "This character is a pictograph showing a hand (又) peeling off an animal’s skin. The Shuowen explains it as “a person tearing off an animal’s leather,” which captures its original sense. It stands in contrast to 革, the figure of a whole hide opened out and tanned. Together they form 皮革, leather, a crucial material in antiquity for clothing, armor, and equipment. From the concrete idea of animal hide, 皮 also came to denote the outward layer or face of things—the surface appearance—seen in compounds such as 皮相 and 皮肉."
+  "explanation": "The hand 又 in 皮 has taken hold of an animal’s hide and is pulling it away. Compare 革, where the whole hide lies spread out. In 皮 it is still only half detached. Even the sound of the word may have imitated the noise of the hide coming away.\n\nThe same word can therefore name the skin and describe the act of stripping it off. As the thin outer layer of a thing, 皮 also gives the sense of surface. To see only the 皮相 of a matter is to know it by its outward appearance.",
+  "sources": [
+    {
+      "title": "字通 · 皮",
+      "url": "https://kotobank.jp/word/%E7%9A%AE-48152#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 皮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23621203.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 382,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

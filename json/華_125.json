@@ -16,5 +16,30 @@
     "magnificence",
     "china"
   ],
-  "explanation": "Shirakawa views 華 as a pictograph of a blossom at the moment of full efflorescence, petals flaring in all directions. From this radiant image come the senses of “flower” and, by extension, “splendor” and “gorgeousness.” He links this flower-form to 拝 (拜) as well: the character originally showed a person bending at the waist to pluck such a flower, a posture akin to a respectful bow, which led 拝 to mean to pay reverence or implore. Later, the floral idea was recast in the phono-semantic character 花, built with the grass radical and 化 as phonetic; this accounts for the on reading ka (matching the Chinese hua) while preserving the sense of “flower.”"
+  "explanation": "The bronze forms of 華 show a plant in full flower, its petals opening out on every side. The word can name the blossom or describe the plant coming into bloom. What the eye takes in at that moment, the splendour of the open flower, gives 華 its sense of brilliance and beauty.\n\nA person or a household too can flourish and enjoy a time of distinction. Yet the flower admits of quite another comparison. Set beside 実, the fruit that a plant bears, 華 is the part that makes a fine show. There may be much to admire on the surface and little of substance behind it.",
+  "sources": [
+    {
+      "title": "字通 · 華",
+      "url": "https://kotobank.jp/word/%E8%8F%AF-456266#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 華 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/6097628.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 366,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

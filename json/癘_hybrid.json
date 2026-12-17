@@ -1,0 +1,32 @@
+{
+  "id": "U+7658",
+  "kanji": "癘",
+  "on_readings_romaji": [
+    "rei",
+    "rai"
+  ],
+  "kun_readings_romaji": [
+    "eyami"
+  ],
+  "meanings": [
+    "pestilence"
+  ],
+  "explanation": "The sickness sign 疒 is joined to 萬. The sound and sense are best understood through 厲, a word that could designate a malignant spirit. 癘 named a dreadful affliction thought to be visited upon people by a power beyond their control.\n\nThe word could refer to a disfiguring illness marked by sores or to a pestilence that struck a whole community. In the old accounts epidemic sickness appears beside flood and drought among the calamities attributed to the powers of the land.",
+  "sources": [
+    {
+      "title": "字通 · 癘",
+      "url": "https://kotobank.jp/word/%E3%82%8C%E3%81%84%E3%82%89%E3%81%84%E3%81%8B%E3%81%A4%E3%81%9F%E3%81%84%E3%81%88%E3%82%84%E3%81%BF-2791282",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 688,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

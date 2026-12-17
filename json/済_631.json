@@ -21,5 +21,30 @@
     "to cross water",
     "to pay off"
   ],
-  "explanation": "Originally written 濟, this is a phono-semantic character: the water element combines with the phonetic 齊, whose form depicts a woman in sacred service arranging her hair with three vertical hairpins—a picture of things neatly regulated and brought to a close. With water added, the image becomes that of completing a crossing, and by extension bringing matters to completion. From this, 済 comes to mean to accomplish and to have something be settled or concluded. In Japanese it appears in uses such as ki ga sumu, “to feel satisfied,” and shakkin o sumasu, “to pay one’s debts,” reflecting this core sense of finishing and setting things right."
+  "explanation": "In 濟 the water sign stands beside 齊, now 斉. The latter supplies the sound and shows the hair of a woman serving at a rite set in order with three hairpins. The arrangement has been completed. That sense of a task brought to completion is important in 濟.\n\nThe task here is crossing water. Once the far bank has been reached, the crossing is accomplished. From this come the uses of 済 for seeing a matter through and for being finished with it. Japanese *sumu* and *sumaseru* preserve the difference between being done and getting something done.\n\nTo bring another person safely across is to help them out of difficulty. This is the force of 済 in 救済, relief or rescue.",
+  "sources": [
+    {
+      "title": "字通 · 済",
+      "url": "https://kotobank.jp/word/%E6%B8%88-85467#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 済 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11581428.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 638,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

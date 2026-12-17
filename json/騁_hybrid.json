@@ -1,0 +1,32 @@
+{
+  "id": "U+9A01",
+  "kanji": "騁",
+  "on_readings_romaji": [
+    "tei"
+  ],
+  "kun_readings_romaji": [
+    "haseru"
+  ],
+  "meanings": [
+    "gallop",
+    "give free rein"
+  ],
+  "explanation": "The horse, 馬, in 騁 is given a straight course to run. 甹 supplies the sound. The word describes the horse galloping straight ahead and also the rider giving it free rein.\n\nThe phrase 馳騁 preserves this freedom of movement. With the horse no longer in view, 騁 can still mean to give something free scope, to let it extend as far as it will go. The emphasis may fall on the freedom to proceed or on reaching the very limit.",
+  "sources": [
+    {
+      "title": "字通 · 騁",
+      "url": "https://kotobank.jp/word/%E9%A8%81-2789226",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 460,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -16,5 +16,30 @@
     "to die",
     "to set"
   ],
-  "explanation": "没 (traditional 沒) is a phono-semantic character: the water element sets the scene, while 殳 serves as the phonetic and at the same time sketches a figure face-down with a hand, evoking someone going under. In this shape the word means to sink beneath the surface and vanish from sight, as the Shuowen glosses it, and it naturally extends to drowning and to dying. The related character 歿 (botsu) is used specifically for the death of a human being."
+  "explanation": "In the older 沒 the sound element 𠬛 shows a person lying face down, 㔾, with a hand, 又. This little figure seems once to have expressed sinking by itself. The addition of water makes the setting explicit. A person goes under the surface and disappears from view.\n\n沒 can be used of drowning, and more generally of dying. The same word expresses the disappearance of a thing, the exhaustion of a supply or the extinction of a house. Where the result alone is in view, 没 has the force of ‘gone’ or ‘no longer there.’",
+  "sources": [
+    {
+      "title": "字通 · 没",
+      "url": "https://kotobank.jp/word/%E6%B2%A1-630455#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 没 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25677185.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 624,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

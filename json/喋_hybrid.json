@@ -1,0 +1,31 @@
+{
+  "id": "U+558B",
+  "kanji": "喋",
+  "on_readings_romaji": [
+    "chō"
+  ],
+  "kun_readings_romaji": [
+    "shaberu"
+  ],
+  "meanings": [
+    "chatter"
+  ],
+  "explanation": "In 喋 the mouth, 口, is joined to 枼, the element heard also in 蝶 and 牒. The word describes someone whose speech flows on without a check. Doubled in 喋喋, it lets one hear the continuance of the talk, often more of it than the listener wants.\n\nA different use appears in 喋盟. Here the act of the mouth is to sip blood in confirmation of an oath. The expression belongs to the vocabulary of blood covenants.",
+  "sources": [
+    {
+      "title": "字通 · 喋",
+      "url": "https://kotobank.jp/word/%E5%96%8B-2043380#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 539,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

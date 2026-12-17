@@ -15,5 +15,22 @@
     "bath",
     "ablution"
   ],
-  "explanation": "浴 is a phono-semantic character: the water element provides the sense of washing, while the phonetic is the special 谷 used as an On-reading marker in this series—not the “valley” koku, but the 谷 seen in 俗, 容, 欲. Shirakawa describes 容 as the act of presenting a ritual covenant vessel (sai) that holds written petitions in an ancestral mausoleum, with the divine pneuma faintly manifesting above; 欲 expresses the desire to behold that epiphany. In this ritual setting, 浴 denotes the ablutions performed in preparation for mausoleum prayer, and by extension it came to mean bathing and pouring water over oneself. In ancient practice, water was also poured over prisoners of war and the dead for purification and exorcism, even as a rite of revival. Relatedly, 沐 refers to washing the hair, and 沐浴 to the full lustration of hair and body."
+  "explanation": "The 谷 in 浴 supplies the sound and belongs with 容 and 欲. It is quite distinct in origin from the familiar 谷 meaning ‘valley.’ Below is 口, a vessel containing a prayer. The two pairs of strokes above it suggest the presence of a spirit. In 容 the form of an ancestor comes faintly into view in answer to prayer.\n\nBefore approaching the ancestors in worship a person washed away defilement. The water at the left of 浴 gives this act of purification its own sign. An account of the return of Guan Zhong from captivity tells of his bathing three times to remove the defilement of having been a prisoner. From such ablutions the word extends to bathing generally.",
+  "sources": [
+    {
+      "title": "字通 · 浴",
+      "url": "https://kotobank.jp/word/%E6%B5%B4-653669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 394,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

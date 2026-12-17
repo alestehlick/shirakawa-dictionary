@@ -18,5 +18,30 @@
     "bare",
     "plain"
   ],
-  "explanation": "A compound graph combining 大, the front-facing figure of a person with arms and legs outstretched, and 火, fire. It originally depicted a fire rite that drove away defilement and restored purity. From this purificatory sense, 赦 “pardon” adds 攴, the disciplining strike, to express cleansing from guilt and the granting of forgiveness; and related graphs evoke water purification as well, such as 攸 and 滌 “to wash,” since both fire and water could be used to exorcise pollution. In compounds like 赤子 (newborn; by extension, the people), 赤心 (an unfeigned, truthful heart), 赤地 (ground laid utterly bare), and 赤貧 (utter poverty), 赤 conveys the sense of being stripped bare—naked, plain, unvarnished. It also names the color red itself, with 丹 (cinnabar) and 朱 (vermilion) as particular shades of 赤."
+  "explanation": "In 赤 the outstretched figure 大 stands over 火. The fire is part of a rite for cleansing a person of defilement and averting harm. The red of what has been subjected to fire gives the familiar colour word. In 赦 a striking hand is added and the purification takes the form of absolution.\n\nThe old force of clearing something away completely survives in expressions that seem at first to have little to do with colour. An 赤心 is a heart cleared of all duplicity. 赤貧 is poverty so complete that a person has been left with nothing.",
+  "sources": [
+    {
+      "title": "字通 · 赤",
+      "url": "https://kotobank.jp/word/%E8%B5%A4-188474#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 赤 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14456598.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 684,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

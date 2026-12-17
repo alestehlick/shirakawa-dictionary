@@ -1,0 +1,34 @@
+{
+  "id": "U+7CDE",
+  "kanji": "糞",
+  "on_readings_romaji": [
+    "fun"
+  ],
+  "kun_readings_romaji": [
+    "kegare",
+    "kuso",
+    "harau"
+  ],
+  "meanings": [
+    "dung",
+    "sweep away"
+  ],
+  "explanation": "What looks like 米 at the top of 糞 represents droppings. Below them is a long-handled scoop and, at the foot of the figure, 廾, the two hands pushing it forward to clear the ground.\n\nThe same word names what is swept up and the act of sweeping it away. Thus a passage in the *Book of Rites* on the proper way to 糞 in the presence of an elder is concerned with the courtesy to be observed in removing dust. The wider use for cleaning is still close to the action of the hands.",
+  "sources": [
+    {
+      "title": "字通 · 糞",
+      "url": "https://kotobank.jp/word/%E7%B3%9E-483728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 528,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -14,5 +14,30 @@
     "dance",
     "encourage"
   ],
-  "explanation": "舞 is a compound graph of 無 and 舛. In its earliest form, 無 does not mean “nothing,” but depicts a person dancing, sleeves spread and adorned with decorative streamers. 舛 adds the image of feet turned outward, the stance of a dancer. Together they form the full figure of dance, giving the meanings mau and mai, “to dance.” Oracle-bone inscriptions frequently record the rain-invoking rite called 舞雩, reflecting the character’s origin in ceremonial dancing. From the idea of stirring the spirit through dance, it also appears in compounds such as 鼓舞, meaning to rouse or encourage."
+  "explanation": "The oldest drawing of a dancer is the sign now written 無. The dancer’s arms are outstretched and the ornaments attached to the sleeves fly out as the sleeves turn. One early occasion for such a dance was a prayer for rain.\n\nWhen 無 came into common use for the negative ‘there is no,’ the dancer acquired a more explicit figure. Beneath the moving sleeves the two feet, 舛, are now shown turned out in the step of the dance. 舞 names both the movement and the dance performed.",
+  "sources": [
+    {
+      "title": "字通 · 舞",
+      "url": "https://kotobank.jp/word/%E8%88%9E-135334#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 舞 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24403263.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 691,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

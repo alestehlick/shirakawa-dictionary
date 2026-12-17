@@ -15,5 +15,30 @@
     "chastity",
     "moral integrity"
   ],
-  "explanation": "操 is a phono-semantic compound: the hand on the left marks an action of grasping or handling, while the phonetic element 喿 on the right supplies the sound sō and the core image. In ancient forms, 喿 shows a tree hung with many mouth-shaped votive receptacles into which petitions to the gods were placed; people gathered there to pray aloud. This phonetic appears in 噪 and 譟 for noisy praying, and in 燥 for the anxious fervor of prayer. With the hand added, 操 depicts holding fast to that prayer-laden tree, controlling and steadying it while praying wholeheartedly for a wish to be fulfilled. From this comes the sense of taking in hand, handling, and skillfully manipulating, and by extension the moral sense of misao—steadfast principle and unchanging fidelity of will."
+  "explanation": "The three small enclosures in 喿 are vessels holding written prayers. They are attached to the branches of a tree and raised in worship. This figure supplies the sound of 操. The hand at the left takes a firm grip on the tree and moves it as the worshipper concentrates on the fulfilment of the prayers.\n\nOne can hold a thing fast and by that hold direct its movements. 操 therefore means both to grasp and to manage or control. Where the object of that steadfast hold is a purpose or principle, 操 names the constancy with which one keeps it, one’s integrity.",
+  "sources": [
+    {
+      "title": "字通 · 操",
+      "url": "https://kotobank.jp/word/%E6%93%8D-27614#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 操 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15203311.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 687,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

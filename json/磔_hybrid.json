@@ -1,0 +1,33 @@
+{
+  "id": "U+78D4",
+  "kanji": "磔",
+  "on_readings_romaji": [
+    "taku"
+  ],
+  "kun_readings_romaji": [
+    "haritsuke",
+    "saku"
+  ],
+  "meanings": [
+    "spread apart",
+    "crucifixion"
+  ],
+  "explanation": "The unusual feature of 磔 is that 石, on the left, supplies the sound. The scene is in 桀 on the right. A person is fastened to a wooden frame with the limbs spread apart. 磔 names this punishment and also the act of tearing apart.\n\nThere was a rite called 磔 in which a victim was offered to the wind and its divided remains scattered. The rite was intended to turn away the harmful influences believed to travel on the wind.\n\nThe movement of spreading open survives in a very different setting. Among the eight strokes exemplified by 永, 磔 is the one that opens out as the brush travels down to the right.",
+  "sources": [
+    {
+      "title": "字通 · 磔",
+      "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%AF%E3%82%8A%E3%81%A4%E3%81%91%E3%81%95%E3%81%8F-2788812",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 559,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

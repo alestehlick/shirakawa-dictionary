@@ -15,16 +15,25 @@
     "to scratch or trim nails",
     "hook-shaped fastening"
   ],
-  "explanation": "Shirakawa reads 爪 as a pictograph of long animal claws, with the older dictionary describing an inverted hand. He tentatively distinguishes bird talons from a related form showing claws concealed in an animal's paw.\n\nThe word names a claw or nail and also supplies related actions such as scratching and trimming. Objects shaped like claws, including hooks and small fastenings, receive the same name by resemblance.\n\nHe cautions against interpreting every 爪-like component as a claw. In his account, 孚 and 為 originally use a hand shape: one concerns taking captives and the other handling an elephant. Their later classification under 爪 does not make claws part of their original meaning. Graphic resemblance and historical component identity must therefore be kept distinct.",
+  "explanation": "The long claws of a bird or beast are drawn in 爪. Where the early forms allow a distinction, 爪 may show the open talons of a bird and a related figure the claws hidden in an animal’s paw. The word extends to human nails and to small hooks or clasps shaped like a claw.\n\nThe same outline can have another origin within a character. In 孚 a hand reaches down to take someone captive, and in 爲, now 為, a hand directs an elephant. The fingers in those two figures have come to resemble 爪 in the course of writing.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 爪",
-      "url": "https://kotobank.jp/word/%E7%88%AA-99490#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 爪",
+      "url": "https://kotobank.jp/word/%E7%88%AA-99490",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 2043,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 579,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

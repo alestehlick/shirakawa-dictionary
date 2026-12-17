@@ -19,5 +19,22 @@
     "bedclothes",
     "passive marker"
   ],
-  "explanation": "Being a phono-semantic character, 被 combines the clothing element with 皮 as its phonetic, which supplies the On reading hi and evokes the idea of something that covers a surface. Early lexicography defines it as a sleeping coverlet—long enough to measure one and a half times the body—later called small sleeping quilt (shogahi), and in Japan remembered in the long collared, sleeved nightwear termed 被衾. Thus it first named what one spreads over oneself in sleep—bedclothes, a quilt or nightgown—and by extension the act of putting it on and covering from above. From the notion of being covered came the verbal sense “to receive, to incur, to suffer,” and in compounds such as 被害 and 被告 it expresses the passive idea of being subjected to another’s action. (By contrast, 衾 specifically names the coverlet itself.)"
+  "explanation": "衣, in the form 衤, is joined to 皮, which gives the sound. Skin is what covers the surface of the body. In 被 a piece of cloth is laid over it. The word names the coverlet drawn over a sleeper and can extend to anything worn or spread over something else.\n\nThere are two ways of describing the scene. Someone lays the covering on, and the person beneath it receives what is laid on them. This second relation gives 被 its wider sense of undergoing an action. In classical prose it can mark the person to whom something is done.",
+  "sources": [
+    {
+      "title": "字通 · 被",
+      "url": "https://kotobank.jp/word/%E8%A2%AB-462585#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 580,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -16,5 +16,30 @@
     "to diminish",
     "to lose"
   ],
-  "explanation": "損 combines the hand radical (手) with 員, which here represents a round ding, the three-legged bronze vessel used in ritual feasts. The graph evokes a hand interfering with the ding—either reducing the offerings placed within it or even damaging the vessel itself, perhaps breaking a leg. From this image arise the senses of harming, injuring, diminishing, and losing. This imagery is echoed in the name of Confucius’s disciple Min Sun (閔損), whose courtesy name Zi Qian evokes lameness of the legs, reinforcing the notion of a tripod with a damaged leg."
+  "explanation": "The hand in 損 is beside 員, an early drawing of a round, three-legged bronze vessel. Such a vessel was used for cooking and for presenting food to the gods. The hand may be damaging the vessel itself, perhaps breaking one of its legs. Another possibility is that it diminishes the offering inside.\n\nBoth the damaged vessel and the diminished offering help us hear the two principal senses of 損. What suffers harm loses something of its completeness. The word can mean to injure or impair, and also to lessen or lose. In 損益 it is loss set against gain.",
+  "sources": [
+    {
+      "title": "字通 · 損",
+      "url": "https://kotobank.jp/word/%E6%90%8D-555748#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 損 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15458431.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 446,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

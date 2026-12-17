@@ -15,5 +15,30 @@
     "to threaten",
     "to intimidate"
   ],
-  "explanation": "This compound graph joins 戊, here representing the great ceremonial axe (yue, a masakari) endowed with purifying and exorcising power, to 女, “woman.” It pictures a woman serving in ancestral rites within the mausoleum, ritually purified by the sacred axe and adopting a solemn, dignified bearing. From this setting it originally conveyed the rectification of posture and conduct in ritual—majestic comportment and dignity (igi)—hence the sense of “solemn.” In later usage it came to mean the power to overawe, to frighten, and to menace. As an aside, 縅 (odoshi), the term for the colored lacing that binds the plates of Japanese armor, is a character coined in Japan."
+  "explanation": "A woman, 女, charged with the worship of the ancestors is being purified with 戉, a ceremonial axe credited with the power to remove defilement. Properly prepared to appear in the temple, she has the solemn bearing expressed by 威.\n\nIn 威儀 this quality shows in the way a person stands and moves. The word can also express the effect such a presence has on those who face it. The dignity that inspires awe becomes authority, and where fear predominates 威 can mean to intimidate or threaten.",
+  "sources": [
+    {
+      "title": "字通 · 威",
+      "url": "https://kotobank.jp/word/%E5%A8%81-429852#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 威 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4713244.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 611,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

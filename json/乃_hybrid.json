@@ -1,0 +1,36 @@
+{
+  "id": "U+4E43",
+  "kanji": "乃",
+  "on_readings_romaji": [
+    "dai",
+    "nai"
+  ],
+  "kun_readings_romaji": [
+    "sunawachi",
+    "nanji",
+    "moshi"
+  ],
+  "meanings": [
+    "then",
+    "you",
+    "if"
+  ],
+  "explanation": "The curved line of 乃 probably pictures a bow with its string released. Left to itself, the bow stays in that relaxed shape. The early sense is of letting a state of affairs continue as it stands.\n\nIn speech 乃 takes up the situation just described. Where the next event follows naturally, ‘and so’ or ‘then’ will convey its force. Where events take an unexpected turn, ‘and yet’ may be nearer. The relation between the two clauses tells us how to hear it.\n\nAlready on the bronzes 乃 also writes ‘your.’ This is a use of the sign for its sound, one of several early spellings of the word for the person addressed.",
+  "sources": [
+    {
+      "title": "字通 · 乃",
+      "url": "https://kotobank.jp/word/%E4%B9%83-556269#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 356,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

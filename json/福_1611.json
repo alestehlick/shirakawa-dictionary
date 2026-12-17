@@ -11,22 +11,23 @@
     "blessing",
     "luck"
   ],
-  "explanation": "畐 is a wine jar that swells at the middle. 示 beside it is the altar where the jar is set out to ask for the god's help. 福 is the blessing sought in this act. In an early use the same word names the meat left from the sacrifice. It was apportioned among the members of the clan who had a share in the rite.\n\nThe offering thus brings some benefit back to those who make it. 福 can mean divine help or a share in good fortune. 富 uses the same jar and emphasizes the abundance of what is presented.",
+  "explanation": "畐, the sound element in 福, pictures a wine jar with a full, rounded belly. Beside it 示 is the altar. The wine is set before the god in the hope of receiving help. 福 is the blessing sought in making the offering.\n\nAn early use of 福 gives that blessing a very tangible form. The meat remaining after the sacrifice was divided among the members of the clan who had taken part in the rite. Each received a share of the 福. The word could name the portion carried home as well as the divine favour in which one shared.",
   "sources": [
-    {
-      "title": "常用字解 · 福 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/24526404.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
     {
       "title": "字通 · 福",
       "url": "https://kotobank.jp/word/%E7%A6%8F-617063#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 福 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24526404.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -34,5 +35,12 @@
     "date": "2026-12-14",
     "csv_order": 158,
     "selection_order": 83
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 405,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "id": "U+70B3",
+  "kanji": "炳",
+  "on_readings_romaji": [
+    "hei"
+  ],
+  "kun_readings_romaji": [
+    "akiraka"
+  ],
+  "meanings": [
+    "bright",
+    "manifest"
+  ],
+  "explanation": "Fire stands at the left of 炳 and 丙 gives the sound. The brightness expressed here is especially the distinctness with which colours stand out. An old commentary on the *Book of Changes* takes the tiger as its example. What it calls 炳 is the vivid pattern of the coat, each marking clearly visible.\n\nThe word can describe the brilliance of a colour or the clarity of a design. It is then used more widely of anything so conspicuous that its character is manifest.",
+  "sources": [
+    {
+      "title": "字通 · 炳",
+      "url": "https://kotobank.jp/word/%E7%82%B3-623756#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 510,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

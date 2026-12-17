@@ -1,0 +1,33 @@
+{
+  "id": "U+8CE4",
+  "kanji": "賤",
+  "on_readings_romaji": [
+    "sen"
+  ],
+  "kun_readings_romaji": [
+    "yasui",
+    "iyashii"
+  ],
+  "meanings": [
+    "of low rank",
+    "cheap"
+  ],
+  "explanation": "The 貝 of 賤 places the word among goods and valuables. 戔 gives the sound and suggests something slight or scanty. The contrast is with 貴, where a precious shell is held up in both hands. 賤 describes goods of little worth, poor in quality and low in price.\n\nWhen the same judgment is passed on people it becomes a judgment of rank or esteem. 賤 can describe someone of humble station. Used as a verb it expresses the attitude of the person making the judgment, to hold someone cheap or treat them with contempt.",
+  "sources": [
+    {
+      "title": "字通 · 賤",
+      "url": "https://kotobank.jp/word/%E8%B3%A4-87956#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 418,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

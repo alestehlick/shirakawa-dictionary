@@ -16,5 +16,30 @@
     "to go around",
     "all around"
   ],
-  "explanation": "In the earliest forms, 周 is a compound: a rectangular shield whose face is quartered by a cross, each section bearing carved patterns that served as the Zhou clan’s crest, joined with sai, the covenant casket into which written prayers to the gods were placed. The image evokes a Zhou ritual—reciting petitions and praying for victory with emblazoned shields—and from this ritual setting the graph became the name of the Zhou house that succeeded the Yin in the 11th century BCE. By early graphic and phonetic interchange with the similarly read 舟 “boat” and related travel graphs, the character also came to express the ideas of circling and breadth. Hence its later senses of periphery and circuit, and by extension ‘all around,’ reflected in the readings mawari, meguru, and amaneshi."
+  "explanation": "The old emblem of the Zhou people was probably a square shield. In the oracle bones its surface is divided into four fields, with dots marking the decoration. The bronzes add 口 beneath it, a vessel containing a prayer. The shield seems to have been a sacred object before which the people prayed. Its image served as the name of the people and their dynasty.\n\nThe ornament covered the face of the shield so closely that no part was left out. This fullness of coverage helps explain 周 in the sense of reaching everywhere or attending to every detail. Early interchange with the like-sounding 𠣘 also brought the senses of going round and of the whole circuit.",
+  "sources": [
+    {
+      "title": "字通 · 周",
+      "url": "https://kotobank.jp/word/%E5%91%A8-76698#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 周 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12987474.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 613,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

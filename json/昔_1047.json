@@ -15,5 +15,30 @@
     "long ago",
     "formerly"
   ],
-  "explanation": "The character originally depicts thin slices of meat laid out to dry in the sun. On that shape it became the graphic base for 腊, “preserved meat,” formed by adding the meat classifier 月 to create a phono-semantic compound. By loan, 昔 then came to express temporal relations that are hard to picture—“long ago,” “for a long time,” and even “yesterday,” as seen in 疇昔 (“once; formerly”). This same reliance on phonetic borrowing underlies conventional pairings like 今 (kon/kin, “now”) and 昔, familiar in expressions such as 今昔."
+  "explanation": "Thin slices of meat are laid out in the sun, 日, to dry. The product was once written 昔. When the same sign came into common use for words of time, 肉, flesh, was added to distinguish the dried meat, 腊.\n\nThe use of 昔 for the past began as a borrowing for sound. Its range was once considerably nearer the speaker than ‘long ago’ suggests. It could refer to the evening just past, to yesterday, or to an earlier occasion. With a longer interval in view it means former times, the past one looks back on.",
+  "sources": [
+    {
+      "title": "字通 · 昔",
+      "url": "https://kotobank.jp/word/%E6%98%94-546998#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 昔 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14461744.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 388,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

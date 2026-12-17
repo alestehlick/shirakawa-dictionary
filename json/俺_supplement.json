@@ -15,15 +15,15 @@
     "full or ample",
     "I in later usage"
   ],
-  "explanation": "In 俺, 亻 indicates a person and 奄 gives the sound. 奄 has the sense of covering or enveloping, and the old gloss of 俺 is ‘large’ or ‘ample.’\n\nIn the songs and plays of the Yuan period the same character can have a different job. It writes ‘I,’ the word a speaker uses for himself. Japanese uses it for the familiar first-person *ore*, commonly heard in masculine speech. The old sense of size belongs to a separate use of the graph.",
+  "explanation": "In 俺 the person at the left is qualified by 奄, which supplies the sound. 奄 belongs to a group of words for covering or enveloping. The earliest gloss for 俺 describes a person of ample proportions.\n\nMuch later, in the songs and plays of the Yuan period, 俺 writes the speaker’s word for himself, ‘I.’ It is in this use that Japanese readers know it as *ore*. The personal pronoun has a history of its own, independent of the old description of a person’s build.",
   "sources": [
     {
       "title": "字通 · 俺",
       "url": "https://kotobank.jp/word/%E4%BF%BA-455493",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-07"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
@@ -34,5 +34,12 @@
     "date": "2026-12-14",
     "csv_order": 7,
     "selection_order": 4
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 335,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

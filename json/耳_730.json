@@ -15,19 +15,20 @@
   "explanation": "The old outlines follow the shape of an ear. In the early forms behind 聞 and 聖 the ear is enlarged to show the ability to hear, especially to catch the faint sound of a divine presence. 耳 can also appear after a classical statement with the force of ‘only’ or ‘that is all.’ This use writes the two words 而已 as a single sound.",
   "sources": [
     {
-      "title": "常用字解 · 耳 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/12453875.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 耳",
       "url": "https://kotobank.jp/word/%E8%80%B3-139441#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 耳 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12453875.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -35,5 +36,12 @@
     "date": "2026-12-14",
     "csv_order": 243,
     "selection_order": 140
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 463,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

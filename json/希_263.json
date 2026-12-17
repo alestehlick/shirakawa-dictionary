@@ -14,5 +14,30 @@
     "hope",
     "wish"
   ],
-  "explanation": "This character began as a pictograph of a loosely woven cloth. The upper element, 爻, sketches the crisscross of the weave, while the lower 巾 shows the cloth itself, likely hemp. From the image of an open, sparse fabric it came to mean “rare, few.” In later usage that sense was often written with 稀, and 希, by phonetic association with other ki-sounding graphs that express wanting, was adopted to write the idea of hoping or desiring."
+  "explanation": "The lower 巾 is a piece of hemp cloth. The crossed strokes above it, 爻, show the way the threads are interlaced. They are set so far apart that one can see through the fabric. From the spaces between the threads comes the sense of things occurring at wide intervals, sparsely or rarely.\n\nThe more familiar use of 希 for a wish has a different history. The word was close in sound to 覬, 幾 and 冀, all used of hoping for something. 希 probably came to share their use through this resemblance. The older sense ‘rare’ was given a fuller spelling, 稀.",
+  "sources": [
+    {
+      "title": "字通 · 希",
+      "url": "https://kotobank.jp/word/%E5%B8%8C-471980#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 希 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8652593.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 470,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

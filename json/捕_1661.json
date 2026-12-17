@@ -18,5 +18,30 @@
     "to arrest",
     "to apprehend"
   ],
-  "explanation": "A phono-semantic character, 捕 takes 甫 as its phonetic. 甫 (ho) originally depicted a young plant with its roots and came to suggest enclosing or wrapping something within. On that image, 捕 expresses the act of catching and binding—arrest and apprehension. The related graph 逋 (ho, “to flee”) shows escape from such capture, underscoring the same semantic field. Hence 捕 is used for catching and arresting."
+  "explanation": "In 甫 the roots of a young tree have been gathered up and wrapped. The sign supplies the sound of 捕 and the idea of enclosing something so that it is held within.\n\nWith the hand 扌 the enclosure becomes an act of capture. One catches hold of something and prevents it from getting away. The two actions in 捕縛 are closely related. 捕 is to take someone into one’s grasp, 縛 to make the hold secure by binding.",
+  "sources": [
+    {
+      "title": "字通 · 捕",
+      "url": "https://kotobank.jp/word/%E6%8D%95-626715#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 捕 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24995138.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 651,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

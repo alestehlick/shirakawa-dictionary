@@ -18,19 +18,20 @@
   "explanation": "怖 has the heart beside 布. The older 悑 uses 甫, a sign also associated with the reading *fu*. The sound may express the state a person is in when seized by fear. The word can denote trembling, apprehension, or the act of causing that feeling. The ordinary Japanese ‘frightening’ (*kowai*) describes whatever brings the experience on.",
   "sources": [
     {
-      "title": "常用字解 · 怖 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/24203824.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 怖",
       "url": "https://kotobank.jp/word/%E6%80%96-505695#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 怖 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24203824.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -38,5 +39,12 @@
     "date": "2026-12-14",
     "csv_order": 214,
     "selection_order": 120
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 443,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "id": "U+4EA6",
+  "kanji": "亦",
+  "on_readings_romaji": [
+    "eki"
+  ],
+  "kun_readings_romaji": [
+    "waki",
+    "mata"
+  ],
+  "meanings": [
+    "also",
+    "armpit"
+  ],
+  "explanation": "The figure is 大, a person seen from the front with arms and legs apart. A short mark on either side draws attention to the space beneath each arm. 亦 was the first writing of the word for the armpit, later distinguished as 腋.\n\nThe much commoner use of 亦, ‘also’ or ‘likewise,’ belongs to a group of words close in sound, including 又 and 也. It was this resemblance of sound that allowed a sign for a part of the body to serve as a particle.",
+  "sources": [
+    {
+      "title": "字通 · 亦",
+      "url": "https://kotobank.jp/word/%E4%BA%A6-2784716",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 550,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

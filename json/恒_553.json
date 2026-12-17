@@ -15,5 +15,30 @@
     "permanent",
     "long-continued"
   ],
-  "explanation": "Shirakawa sees 恒 as a phono‑semantic character: 亘 serves as the phonetic, signaling the On reading kō, while the original graph pictured a crescent moon set between two horizontal lines. The bow‑like crescent steadily advancing toward fullness echoes a line in the Book of Odes (Minor Odes, Tian Bao): “as the moon is constant,” likening the arc to a drawn bow. A moon goddess called Heng E was associated with this recurring cycle of waxing and waning that never vanishes, reinforcing the sense of what endures without interruption. From this imagery the character came to express tsune, what is abiding and reliable, and by extension hisashii, long‑continued."
+  "explanation": "Between the two horizontal lines in the old form of 亘 is a moon shaped like a drawn bow. That moon can still be recognized in 恆, where the older figure supplies the sound beside 心. An ancient song uses the word of the moon itself as it waxes.\n\nThe constancy of the moon is a peculiar one. Its visible form is always changing, yet through all its waxing and waning it endures. This was probably the thought behind the name of the lunar goddess 恒娥. 恒 expresses what persists through time, what one can count on finding again and again.",
+  "sources": [
+    {
+      "title": "字通 · 恒",
+      "url": "https://kotobank.jp/word/%E6%81%92-493833#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 恒 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11003605.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 544,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

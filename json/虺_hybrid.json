@@ -1,0 +1,32 @@
+{
+  "id": "U+867A",
+  "kanji": "虺",
+  "on_readings_romaji": [
+    "ki",
+    "kai"
+  ],
+  "kun_readings_romaji": [
+    "mamushi"
+  ],
+  "meanings": [
+    "viper"
+  ],
+  "explanation": "Both sides of 虺 belong to the old vocabulary of crawling creatures. The part now written 兀 also appears as 尢, a curved figure akin to 九. Like 虫 beside it, it pictures a creature of this kind. The two are understood as a male and female pair, a construction found also in 禹.\n\nThe word can name a snake, particularly a viper. In the combination 虺蜴 it refers to a kind of lizard. Doubled in the old songs, 虺虺 has quite another office. It renders the rolling sound of thunder.",
+  "sources": [
+    {
+      "title": "字通 · 虺",
+      "url": "https://kotobank.jp/word/%E3%81%8D%E3%81%8B%E3%81%84%E3%81%BE%E3%82%80%E3%81%97-2785529",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 690,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

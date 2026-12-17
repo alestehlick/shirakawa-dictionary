@@ -17,5 +17,22 @@
     "to append",
     "to entrust"
   ],
-  "explanation": "Formed by combining the graphs for person (人) and hand (寸), 付 pictures a hand reaching toward a person to place something in their care. From that concrete act of handing over arose meanings such as deliver, give, attach, and append, which live on in words like fuzoku “attached” and futaku “entrust.” A cognate graph, 拊 (fu), shows the hand striking: clapping the hands expresses joy, while striking the breast marks sorrow—images that further highlight the hand-centered action at the heart of 付."
+  "explanation": "In 付 a hand, 寸, holds something out to another person, 亻. The recipient stands beside the hand. The picture brings the two together at the moment when the object passes from one to the other.\n\nA gift becomes the other person’s to keep. A thing given into someone’s care remains in that person’s charge. Thus 付 can describe bestowing something or entrusting it to another. More generally it can express the attachment by which one thing is put with another and stays there.",
+  "sources": [
+    {
+      "title": "字通 · 付",
+      "url": "https://kotobank.jp/word/%E4%BB%98-614897#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 543,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

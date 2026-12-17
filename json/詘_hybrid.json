@@ -1,0 +1,36 @@
+{
+  "id": "U+8A58",
+  "kanji": "詘",
+  "on_readings_romaji": [
+    "kutsu",
+    "chutsu",
+    "totsu"
+  ],
+  "kun_readings_romaji": [
+    "tsumaru",
+    "kagamu",
+    "magaru"
+  ],
+  "meanings": [
+    "falter",
+    "bend"
+  ],
+  "explanation": "In 詘 the difficulty lies in speech, 言. The words come to a halt, as they do when someone is pressed for an answer and can get no further. 出 gives the sound. A fuller writing has 屈 in its place and may have preceded this one.\n\nThe affinity with 屈 is particularly clear when 詘 is paired with 伸, ‘stretch out.’ 詘 then describes the contrary movement of bending or drawing in. It can be a body that bends or a person who gives way and submits.",
+  "sources": [
+    {
+      "title": "字通 · 詘",
+      "url": "https://kotobank.jp/word/%E3%81%8F%E3%81%A4%E3%81%A1%E3%82%86%E3%81%A4%E3%81%A8%E3%81%A4%E3%81%A4%E3%81%BE%E3%82%8B%E3%81%8B%E3%81%8C%E3%82%80%E3%81%BE%E3%81%8C%E3%82%8B-2786088",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 502,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

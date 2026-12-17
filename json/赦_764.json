@@ -13,5 +13,30 @@
     "forgive",
     "remit"
   ],
-  "explanation": "赦 is a compound of 赤 and 攴. In Shirakawa’s reading, 赤 depicts a rite of purification: a human figure (大) with fire set beneath, a corrective ceremony performed to cleanse those tainted by wrongdoing. The addition of 攴 shows a hand gripping a branch used to strike in exorcistic discipline, the act of driving out and purifying offenses. Together the graph portrays the ritual remission of guilt—the basis of terms like 赦免—and hence comes to mean to remit or pardon a crime."
+  "explanation": "The person in 赤 stands with arms and legs spread, with fire beneath. In the rite pictured here fire was used to purge someone of defilement. It was a purification that had the character of a punishment. The added 攴 shows a hand with a branch, striking to drive the pollution away.\n\nWhat makes this a word for pardon is the condition of the offender once the rite is over. The offence has been purged. The person can be released from its consequences. Thus 赦 is to absolve someone or remit a penalty.",
+  "sources": [
+    {
+      "title": "字通 · 赦",
+      "url": "https://kotobank.jp/word/%E8%B5%A6-75452#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 赦 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12710837.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 639,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

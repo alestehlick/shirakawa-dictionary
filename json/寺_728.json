@@ -13,5 +13,30 @@
     "government office (historical)",
     "eunuch (archaic)"
   ],
-  "explanation": "寺 is a phono‑semantic character. In early forms the upper element 之—originally a footprint—serves as the phonetic that signals the on reading, while the lower 寸 depicts a hand at the fingertips, the act of putting the hand to something. Together they convey the idea of holding, and 寺 first functioned as the original graph for 持 “to hold.” In the court sphere it then came to designate an attendant at the palace, especially a eunuch, and by extension a government office, a sense reflected in later usage. The bureau called Honglusi, which received foreign envoys, was eventually turned into lodgings for monks; from that institutional shift, 寺 naturally settled into its familiar meaning of a Buddhist temple."
+  "explanation": "The upper part of 寺 was 之, a footprint, here used for its sound. Beneath it 寸 is a hand holding something. 寺 is the earliest writing of 持, ‘hold’ or ‘keep.’ To maintain a position for a time can also be to wait, the sense later distinguished by 待.\n\nThe history of 寺 as the name of a building passes through the offices of the court. The word was used of a palace attendant and also of a government office. One such establishment, the 鴻臚寺, had charge of relations with foreign visitors.\n\nBuddhist monks were given quarters there. A name familiar from the accommodation of foreign guests thus came to designate a residence of monks, the Buddhist temple.",
+  "sources": [
+    {
+      "title": "字通 · 寺",
+      "url": "https://kotobank.jp/word/%E5%AF%BA-515287#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 寺 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12449757.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 608,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

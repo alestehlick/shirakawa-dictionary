@@ -12,5 +12,30 @@
     "hard",
     "firm"
   ],
-  "explanation": "A phono-semantic character built on the graph 臤, which supplies the on reading ken. 臤 is formed by inserting the hand 又 into 臣, the eye turned upward with a large pupil that, in Shirakawa’s view, depicts one who serves the gods after the light of the eyes has been taken. The hand intruding into the eye conveys the act of injuring the pupil, evoking a mind under strain and a body drawn tight. Placed over the earth sign 土, this image is transferred to the ground itself—soil compacted and resistant—giving 堅 the sense of hardness and firmness."
+  "explanation": "The upper part of 堅 is 臤, which gives the sound. In 臤, 臣 is a large eye and 又 a hand directed at it. A person destined for the service of a god was deprived of sight. What matters for the meaning of 堅 is the involuntary response of the person undergoing this ordeal. The whole body stiffens under the strain.\n\nWith 土 beneath 臤 that same tightness is felt in earth that is packed hard. 堅 describes what resists pressure and holds firm. A mind that has settled on a course and will hold to it can likewise be called 堅.",
+  "sources": [
+    {
+      "title": "字通 · 堅",
+      "url": "https://kotobank.jp/word/%E5%A0%85-491262#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 堅 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10317052.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 464,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -11,5 +11,30 @@
     "ruler",
     "monarch"
   ],
-  "explanation": "Shirakawa reads 王 as a pictograph of a large broadax head. The fully equipped broadax with its handle is written 戊 (etsu, “broadax”). In ritual, the ax-head—its blade turned downward—was set before the ruler’s jade seat, not as a weapon but as a ceremonial emblem proclaiming royal authority. From this emblem the character came to mean lord and ruler. By contrast, 士 shows a smaller ax-head placed in the same downward posture, marking the rank of the warrior class; the difference between 王 and 士 lies in the size of the broadax depicted."
+  "explanation": "The lowest stroke of 王 curves out broadly in the oracle bones and bronzes. It is the edge of a great ceremonial axe, turned downwards. Compare 戉, which shows the axe complete with its handle. 王 singles out the imposing head of the implement.\n\nThe axe was an emblem of royal authority. Its image came to denote the bearer of that authority, the king, and the same word could serve as a verb, to reign as king.",
+  "sources": [
+    {
+      "title": "字通 · 王",
+      "url": "https://kotobank.jp/word/%E7%8E%8B-448674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 王 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5645549.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 416,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

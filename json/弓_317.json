@@ -11,5 +11,30 @@
   "meanings": [
     "bow"
   ],
-  "explanation": "A straightforward pictograph of a bow; early forms even show the bow strung. Many bow-shaped graphs share this contour and seem to echo, almost onomatopoetically, the sense of force and flexion. Because the human trunk is slightly arched, 弓 is included in 躬 “body.” In 射 “to shoot,” the element written like 身 originally depicts nocking an arrow on the bow, and with 手 (written 寸) it expresses shooting by hand. From this core image came terms for the bow’s parts: 弦 the string, 弭 the tip or nock, 幹 the bow’s body, 驸 the grip, 鍥 a bow-sickle, and 畏 the midpoint between the two bent limbs."
+  "explanation": "The drawing follows the curve of a bow. The word belongs with 九 and 丩 in a group of sounds that seem to have expressed the bending of something under force. The same curve is suggested in 躬, where the body bends.\n\nThe outline and the length of the object each gave the word a further use. Anything bowed into an arc can be described by comparison with 弓, even the rib of an umbrella. The length of a bow also served as a unit of measure, though its value varied.",
+  "sources": [
+    {
+      "title": "字通 · 弓",
+      "url": "https://kotobank.jp/word/%E5%BC%93-145366#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 弓 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8977012.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 697,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

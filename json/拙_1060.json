@@ -13,5 +13,30 @@
     "awkward",
     "unskillful"
   ],
-  "explanation": "A phono-semantic character: the hand element 扌 anchors the sense in manual action, while 出 serves as the phonetic, pointing to the on reading setsu (via the sound of shutsu). The Shuowen glosses it as 'not skillful' and sets it in deliberate contrast to 巧 'skillful,' so 拙 came to mean clumsy, unskillful, inept, or inopportune. Classical thought, however, found dignity in such plainness: Laozi 45 says that great craft looks like clumsiness, praising those who do not flaunt cleverness. From this emerges the cultivated ideal 守拙, 'to keep one's clumsiness,' a refined way of life that values unadorned simplicity over showy craft."
+  "explanation": "With 扌, the hand, beside 出, the sound sign, 拙 describes work in which the hand lacks skill. Beside the deftness of 巧, the movement seems awkward and the result poorly made.\n\nThe forty-fifth chapter of the *Laozi* turns the judgment round. The greatest skill, it says, looks clumsy. There is a kind of work in which the art of making it scarcely shows. Hence the remarkable esteem in which 守拙, keeping one’s apparent awkwardness, and 養拙, cultivating it, came to be held, both as ways of living and as ideals in art.",
+  "sources": [
+    {
+      "title": "字通 · 拙",
+      "url": "https://kotobank.jp/word/%E6%8B%99-547820#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 拙 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14550921.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 506,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -12,5 +12,30 @@
     "idleness",
     "waste"
   ],
-  "explanation": "In its earliest form, written as 宂, the character shows a human figure (儿) within the roofed chamber of an ancestral mausoleum (冖). It portrays the person assigned to the night watch there—someone with little to do during the long vigil—so it first meant “hima,” spare or idle time. From this image the sense broadened to surplus and superfluity, seen in words like 冗食 (provisions for a night watchman), 冗官 (an official without duties), 冗員 (redundant personnel), 冗散 (idleness; uselessness), and 冗費 (wasteful expense). In 冗談 (“jōdan,” joke), 冗 serves as a phonetic stand-in for 常 in the sense of everyday talk. The standardized form is 冗."
+  "explanation": "The older 宂 shows a person, 儿, beneath 宀, the roof of the ancestral temple. Someone had to remain there overnight on duty. The duty consisted largely in being present, and the hours on watch could pass with little to do.\n\nThe word first suggests time left unoccupied. What is left over can also be more than is required. 冗 thus comes to describe what serves no purpose, what gets in the way by its very abundance. In speech or writing the result is needless length, as in 冗長.",
+  "sources": [
+    {
+      "title": "字通 · 冗",
+      "url": "https://kotobank.jp/word/%E5%86%97-530500#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 冗 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13640385.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 583,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

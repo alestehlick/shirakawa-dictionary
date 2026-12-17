@@ -20,5 +20,30 @@
     "to remain",
     "to cease"
   ],
-  "explanation": "This graph began as the picture of a footprint—one form for the right step, another for the left. It is the upper element of 歩, which depicts left and right steps alternating to show walking. From the sense of pressing strength into the legs and impressing a firm step, 止 came to mean to stop, stay, or remain. By adding the foot/leg classifier 足 to 止, scribes created 趾, the character for a footprint, with 止 as the original graph and 趾 as its semantic elaboration. In oracle-bone and turtle-plastron inscriptions, the forms for 止 and 之 are alike, both tracing a single step to indicate leg movement; 之 developed the meaning to go or advance, and its later use as the pronoun this is a loan application."
+  "explanation": "The outline is that of a footprint. It is one of the two prints in 歩, and at first it was drawn much like 之. The old use for the foot itself survives in a question recorded in a book of ritual. A person preparing to lie down asks which way the feet should point.\n\nWhen someone plants a foot firmly enough to leave a deep impression, that is where the person takes a stand. Thus 止 comes to mean to halt or remain in place. An activity too can be stopped or come to an end.\n\nThe adverb ‘only’ and the particle sometimes found at the close of a sentence are borrowings for sound.",
+  "sources": [
+    {
+      "title": "字通 · 止",
+      "url": "https://kotobank.jp/word/%E6%AD%A2-71663#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 止 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12135746.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 484,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

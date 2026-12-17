@@ -15,5 +15,30 @@
     "follow",
     "be intimate"
   ],
-  "explanation": "This character is formed from two human figures, one turning to the right and one to the left, an image of people drawing close and standing together. The Shuowen glosses it as shitashimu, “to be intimate,” capturing the sense of friendly closeness; in the Analects phrase junzi zhou er bu bi, it points to intimacy narrowed into cliquishness. From the picture of two people aligned, the meaning readily extends to “line up,” “arrange,” and by extension “follow,” while in compounds such as hikaku it develops the abstract sense “to compare.” A related graph, 从, depicts figures aligned one behind the other and is the original form of 従, “to follow,” underscoring this lineage of meanings."
+  "explanation": "The two old figures in 比 face to the right. One has come up beside the other and both look the same way. The word describes standing side by side and the intimacy of people who keep one another company. To range oneself beside a person is also to take that person’s part.\n\nSet two things side by side and each becomes a measure of the other. 比 can now mean to compare them, to liken one to the other or to choose between them. When their relative amounts are in question, 比 is the proportion or ratio.",
+  "sources": [
+    {
+      "title": "字通 · 比",
+      "url": "https://kotobank.jp/word/%E6%AF%94-118748#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 比 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23621037.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 682,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

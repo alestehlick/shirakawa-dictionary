@@ -1,0 +1,33 @@
+{
+  "id": "U+620E",
+  "kanji": "戎",
+  "on_readings_romaji": [
+    "jū"
+  ],
+  "kun_readings_romaji": [
+    "ikusa",
+    "ebisu"
+  ],
+  "meanings": [
+    "warfare",
+    "western peoples"
+  ],
+  "explanation": "The bronze forms of 戎 bring together 戈 and 干, the halberd and the shield. The two stand for the equipment of war as a whole. From the equipment the word passes readily to the business of war, to the army engaged in it and to the soldiers who make up that army.\n\nIn 西戎 the character has another use, as a collective name given to peoples to the west. In early texts 戎 can even address another person as ‘you.’ In that use it belongs with the similar-sounding pronouns 汝, 而 and 爾.",
+  "sources": [
+    {
+      "title": "字通 · 戎",
+      "url": "https://kotobank.jp/word/%E6%88%8E-526190#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 530,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -13,5 +13,30 @@
     "currency",
     "money"
   ],
-  "explanation": "幣 is a phono-semantic graph built on the phonetic 敝 (hei). 敝 itself combines the image of a ceremonial apron with the action sign 攴 “to strike,” suggesting a garment worn and frayed through ritual use. Classical glosses already define 幣 as 帛, “silk,” and by extension refer to 幣帛—the silk offerings presented to the gods. In ancient rites, valuable goods such as silk, jade, horses, and leather were given as nusa, offerings offered in prayer. From this ritual sense of a formal gift, the character’s meaning later broadened to encompass “currency” and “money.”"
+  "explanation": "The 巾 at the foot of 幣 is cloth. Above it 敝 gives the sound. The older figure in 敝 is itself a piece of ceremonial clothing, an apron being struck and torn. The cloth meant by 幣 was silk laid before a god, an offering called *nusa* in Japanese.\n\nWhat counted as 幣 came to depend on the act of presentation. Jade, horses and hides could be presented in place of silk. The word extended to gifts exchanged on official occasions and to tribute. Valuables of many kinds could serve in this way, money among them. The sense of currency survives in 貨幣.",
+  "sources": [
+    {
+      "title": "字通 · 幣",
+      "url": "https://kotobank.jp/word/%E5%B9%A3-594163#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 幣 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24789609.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 492,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

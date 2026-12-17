@@ -1,0 +1,35 @@
+{
+  "id": "U+52FF",
+  "kanji": "勿",
+  "on_readings_romaji": [
+    "butsu",
+    "futsu",
+    "mochi"
+  ],
+  "kun_readings_romaji": [
+    "hata",
+    "nakare"
+  ],
+  "meanings": [
+    "do not",
+    "flag"
+  ],
+  "explanation": "The old forms of 勿 show a bow with ritual ornaments attached. In some the line of the string is broken into short strokes, perhaps to suggest its vibration. The twang of the string was believed to drive away evil.\n\nThe force of the act was to forbid what threatened to approach. In speech 勿 has the force of just such a prohibition. Set before a verb it tells the hearer to refrain from the action, ‘do not.’",
+  "sources": [
+    {
+      "title": "字通 · 勿",
+      "url": "https://kotobank.jp/word/%E5%8B%BF-635344#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 442,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

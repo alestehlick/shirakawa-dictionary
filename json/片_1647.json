@@ -14,5 +14,30 @@
     "fragment",
     "thin sheet"
   ],
-  "explanation": "This character is a pictograph of a single support plank used in the tamped‑earth construction method called hanchiku, where boards stood upright on the left and right and earth was rammed between them to form walls. 片 depicts one of those paired boards, so it naturally came to mean “one side.” From the idea of just one of a pair, it extends to senses such as a lone piece or fragment, and by association to something thin and small—a piece of wood or cloth, or a flat sheet or leaf—and even to the nuance of something slight or few in amount."
+  "explanation": "When a wall was built of rammed earth, boards were set upright facing each other and the earth was packed down between them. 片 pictures one of the boards. Its position makes it one side of something that takes two sides to complete.\n\nThe word can single out one of a pair or one side of a whole. It can also name a portion separated from the rest, a piece of wood, a scrap of cloth, a fragment. Its use in counting small, thin things retains something of the flatness of the board.",
+  "sources": [
+    {
+      "title": "字通 · 片",
+      "url": "https://kotobank.jp/word/%E7%89%87-463190#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 片 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24840479.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 541,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -15,5 +15,30 @@
     "to establish",
     "to found"
   ],
-  "explanation": "In its original form, 建 combines 聿, a writing brush set upright, with 廴, the extended enclosure that signifies the walled central court where rites were performed. In that sacred court a brush was erected, directions and the lie of the land were divined, and the site of a city was determined. A marker pillar was raised and the foundation rite of diànji (tenki)—burying offerings to purify and secure the ground—was carried out. After the rites, tools were taken up and the earth was tamped to form the base of construction, the domain later expressed by 築. When such construction was completed, the capital stood and the founding of the state (建国) followed. Thus 建 first evoked surveying, demarcating, and laying out a capital, and by extension came to mean setting up or building in general, even the establishing of laws, calendars, and other institutions."
+  "explanation": "The long enclosing stroke 廴 represents the wall about the central court where rites were held. Within it 聿 is a writing brush set upright. The direction and character of the ground were divined there to determine the site of a capital.\n\n建 seems first to have comprised the work of surveying the site, marking out its divisions and laying out the settlement. The founding of a capital and the erection of a single building could both be expressed by 建. A rule or standard too is 建 when it is set up to stand thereafter.",
+  "sources": [
+    {
+      "title": "字通 · 建",
+      "url": "https://kotobank.jp/word/%E5%BB%BA-491283#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 建 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10242406.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 672,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

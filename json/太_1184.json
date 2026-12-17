@@ -16,22 +16,24 @@
     "large",
     "great"
   ],
-  "explanation": "The old relationship is with 泰. There two hands reach to lift a person who has fallen into water and bring them to safety. In 太 the small mark beneath 大 preserves an abbreviated trace of the water. The form came to express what is ample or great, and as an adverb what is so to a high degree.\n\nJapanese ‘thick’ (*futoi*) gives that largeness a physical dimension. It can also intensify a quality, giving ‘very’ or ‘excessively.’",
+  "explanation": "In 泰 a person, 大, is held above the water by two hands. Someone in danger of drowning has been lifted to safety. This is the origin of the sense ‘at ease’ in 泰. The dot below 大 in the shorter 太 probably represents all that remains of 水.\n\nThe early writings 大 and 太 were also used quite freely for one another. 太 came especially to qualify what follows it, marking greatness, abundance or a high degree of some quality. It can mean ‘very,’ or ‘too’ when the degree is excessive. Japanese *futoi* expresses largeness in girth or thickness.",
   "sources": [
-    {
-      "title": "常用字解 · 太 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/15500551.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
     {
       "title": "字通 · 太",
       "url": "https://kotobank.jp/word/%E5%A4%AA-556043#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "白川静 · 太 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15500551.html",
+      "work": "常用漢字 (as labelled in the quotation)",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静.",
+      "note": "The heading of this quotation reads 常用漢字."
     }
   ],
   "editorial_revision": {
@@ -39,5 +41,12 @@
     "date": "2026-12-14",
     "csv_order": 200,
     "selection_order": 110
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 437,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

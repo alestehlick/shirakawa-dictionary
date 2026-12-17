@@ -15,5 +15,30 @@
     "to lead",
     "to withdraw"
   ],
-  "explanation": "A compound graph formed from 弓, a bow, and a single straight stroke understood as the taut bowstring. Even without securely attested archaic forms, the composition vividly pictures drawing the string of a bow. Other graphs that once shared its on reading also evoke the act of pulling a bowstring, reinforcing this image. From that concrete scene, the sense broadened to pulling by physical strength in general, and further to actions such as leading or drawing back."
+  "explanation": "The straight line beside 弓 in 引 probably represents the string of the bow. The original drawing is too poorly attested for certainty. The act expressed is drawing the string towards oneself.\n\nThe movement is the same when one pulls on a rope to draw a cart along. 引 can even name the rope. What one draws out may become longer as it comes, and so 引 also expresses stretching something out, prolonging it or continuing it in a line.",
+  "sources": [
+    {
+      "title": "字通 · 引",
+      "url": "https://kotobank.jp/word/%E5%BC%95-437073#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 引 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4930622.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 547,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

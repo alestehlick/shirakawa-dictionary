@@ -14,5 +14,22 @@
     "to open",
     "to expand"
   ],
-  "explanation": "A phono-semantic compound: the bow radical signals the idea, and 長 serves as the phonetic, giving the on reading cho. As explained in the Shuowen, the core image is that of drawing a bowstring taut, an action also evoked in the Book of Odes (Minor Odes, Lucky Day), which speaks of having already stretched the bows. From this concrete act of tension and extension, the character broadened in use to mean spreading things out, widening, and opening."
+  "explanation": "A bow, 弓, stands beside 長, which supplies the sound and carries the idea of lengthening or extending. 張 describes the state in which the string has been stretched taut. An old saying pairs it with 弛, slackening, to express the wisdom of knowing when to exert oneself and when to relax.\n\nWhat is drawn taut can also be spread wide. 張 is used of opening something out to its full extent and, more generally, of enlarging or strengthening it. The word can lay the emphasis on the expanse or on the tension that holds it open.",
+  "sources": [
+    {
+      "title": "字通 · 張",
+      "url": "https://kotobank.jp/word/%E5%BC%B5-568018#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 549,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

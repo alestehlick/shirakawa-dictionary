@@ -16,10 +16,30 @@
     "gain",
     "abundance"
   ],
-  "explanation": "This graph combines the signs for water and a dish, depicting water spilling over the rim of a plate. From that image of overflowing came the senses of growing, adding, and rising—what exceeds the vessel—and so it develops the meanings “increase,” and by extension “benefit, gain, profit, abundance.” It also serves as the base graph for 溢 (itsu), “to overflow.”"
-
+  "explanation": "In one early form of 益 the strokes above 皿 are water spilling over the sides of a dish. So much has been added that the vessel can hold no more. The movement of the water is now written 溢, ‘overflow,’ while 益 keeps the sense of an increase.\n\nWhat is added to one’s store is a gain. Hence 益 can name a profit or, more generally, a benefit. The opposition is particularly clear in 損益, what is lost and what is gained.\n\nA second figure came to be written in the same way. It shows the two ends of a divided thread tied fast. This is the 益 that enters 縊, where the governing idea is constriction.",
+  "sources": [
+    {
+      "title": "字通 · 益",
+      "url": "https://kotobank.jp/word/%E7%9B%8A-444048#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 益 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5109891.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 468,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }
-
-
-
-

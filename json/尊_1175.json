@@ -16,5 +16,30 @@
     "revered",
     "noble"
   ],
-  "explanation": "尊 originally sketches a ritual scene. The element 酋 shows the fragrance rising (indicated by 八) from a wine cask 酉, while 廾 or 寸 represents hands. Together they depict presenting that wine vessel with both hands before the gods. In bronze inscriptions the cask is even set before the fu, the divine ladder by which deities ascend and descend. From this act of solemn offering—and from the practice of granting such a cask as a mark of rank—the character came to mean venerable, noble, and to honor or respect."
+  "explanation": "The two strokes above the wine jar 酉 mark the fragrance rising from it. Together they form 酋. In the older writing of 尊 a pair of hands, 廾, lifts the jar and sets it before a god. The two hands are now represented by 寸.\n\n尊 could name the vessel itself. The manner in which it was presented gives the verb its force. To hold someone in such regard is to honour or revere them. From the other side, the person held in honour is 尊, worthy of reverence.",
+  "sources": [
+    {
+      "title": "字通 · 尊",
+      "url": "https://kotobank.jp/word/%E5%B0%8A-90560#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 尊 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15456163.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 596,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

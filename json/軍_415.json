@@ -12,5 +12,30 @@
     "army",
     "war"
   ],
-  "explanation": "In its earliest forms, 軍 depicts a fluttering banner mounted on a chariot. The commander’s carriage bore this flag, and, as described by the verb hui (“to wield”), the general waved it to direct the movements of the entire force. At those signals the army’s chariots wheeled and advanced in unison; early sources even note specific colors, such as raising a blue flag to warn the rear that a river lay ahead. From this image of the command chariot with its signaling banner, the character came to mean the army itself and, by extension, warfare."
+  "explanation": "What arches over 車 in the bronze forms of 軍 is a flag streaming above a chariot. It is the chariot of the commander, whose banner gave direction to the assembled troops. The corresponding movement of the hand is expressed by 揮.\n\nThe single chariot stood for the whole force under its commander. Thus 軍 can mean an army, the presence of an army encamped in a place, or the undertaking in which it is engaged, a campaign.",
+  "sources": [
+    {
+      "title": "字通 · 軍",
+      "url": "https://kotobank.jp/word/%E8%BB%8D-487573#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 軍 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9807685.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 578,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

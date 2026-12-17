@@ -15,5 +15,22 @@
     "to wear",
     "to put on"
   ],
-  "explanation": "Shirakawa views 帯 as a pictograph: the cloth component 巾 depicts a ritual apron or cloth affixed to the belt itself. Classical sources explain that it denotes the personal sash—leather for men, a silk waist-cord for women—with a pendant jewel (佩) hanging from it; such pendants were worn together with the ritual apron. From this image the character comes to mean the sash or belt and, by extension, the act of wearing or putting something on. The term 帯鉤 refers to the metal hook used to fasten such belts, many examples of which survive as fine works of craftsmanship."
+  "explanation": "In 帶, now 帯, a strip of cloth, 巾, hangs from a belt. It is the apron worn with formal dress. Both men and women fastened such a cloth at the waist, and the early drawing includes it along with the belt from which it hangs.\n\nA belt goes round the body and carries what is attached to it. 帯 therefore expresses two related actions, encircling something and wearing or carrying something on one’s person. It can describe the way a strip of material winds about another object as well.",
+  "sources": [
+    {
+      "title": "字通 · 帯",
+      "url": "https://kotobank.jp/word/%E5%B8%AF-41029#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 670,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

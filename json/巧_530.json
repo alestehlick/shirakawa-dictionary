@@ -13,5 +13,30 @@
     "skill",
     "ingenuity"
   ],
-  "explanation": "巧 is a phono-semantic character. The left element, 工, serves as the sound marker for kō and shows a work implement, while the right element depicts a small, bent knife used in making vessels and utensils. Both components evoke the craftsman’s toolkit, but the knife side carries the core sense: the precise, deft work done with a fine blade. From this image the character came to mean skillful work and skillfulness itself, then broadened to adroit excellence in human actions and behavior, as seen in compounds like 巧言 (artful words, flattery) and 巧笑 (a lovely—sometimes affected—smile)."
+  "explanation": "Both parts of 巧 belong to the workshop. 工 pictures a tool and supplies the sound. 丂 is a small, curved implement used in carving. It is the skill with which the craftsman works the material that is called 巧.\n\nA speaker can fashion a phrase with the same dexterity. What is admirable in the handling of a tool may be less innocent in human dealings. 巧言 can be words contrived to please. Even a smile, 巧笑, can have a studied grace.",
+  "sources": [
+    {
+      "title": "字通 · 巧",
+      "url": "https://kotobank.jp/word/%E5%B7%A7-493735#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 巧 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10810269.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 504,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

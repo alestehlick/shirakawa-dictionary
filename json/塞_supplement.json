@@ -17,16 +17,25 @@
     "to fill",
     "frontier fortress"
   ],
-  "explanation": "Shirakawa works back to an earlier form of 塞 in which the entrance to a building is packed with repeated ritual implements shaped like 工. Their purpose in his interpretation is to seal in dangerous spiritual powers. The added 土 represents the local earth deity.\n\nHe places such barriers at roads and strategic border points, where an earth deity is worshipped to prevent alien or harmful spirits from passing. The concrete act is therefore closing and separating a sacred boundary, with the filling of an opening making the barrier effective. He connects this with related boundary vocabulary involving a vessel buried at a sacred site.\n\nThe senses to stop, shut, block, or fill continue that sealing action. A fortified frontier is a later military application of the same protective boundary. Shirakawa compares the Japanese sae-no-kami, a deity guarding passage, with this older religious use.",
+  "explanation": "In the early figure behind 塞 the entrance to a building is stopped up with a number of sacred implements shaped like 工. A dangerous spirit once enclosed there was to be kept from escaping. The acts of filling a gap and barring passage are one and the same.\n\nThe 土 below is the local god of the soil. At a crossing or on a frontier, worship of this god barred the way to harmful spirits coming from outside. The Japanese guardian of the ways, *sae no kami*, preserves this older use of 塞.\n\nA barrier of this kind defined the point beyond which passage was forbidden. The word was later applied to a fort guarding a frontier.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 塞",
-      "url": "https://kotobank.jp/word/%E5%A1%9E-507129#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 塞",
+      "url": "https://kotobank.jp/word/%E5%A1%9E-507129",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 1555,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 626,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

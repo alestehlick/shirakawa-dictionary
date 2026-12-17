@@ -13,5 +13,30 @@
     "to meet by chance",
     "to run into"
   ],
-  "explanation": "A phono-semantic character. The semantic element 辵 (辶) marks movement along a road. The phonetic 曹 (so), in its early form, depicts two people—the accuser and the accused—placing bundles of arrows into a bag-like vessel (東 used as the form of 橐, “bag”) as a solemn oath before the gods to initiate a trial. With the road radical added, the graph came to picture two people coming together on the way, giving the sense “to encounter, to run into unexpectedly,” as seen in compounds like遭遇."
+  "explanation": "The sound sign 曹 brings two parties together at the opening of a suit. Each places a bundle of arrows in a bag and swears an oath before the god. The paired shapes at the top of 曹 are the two bags.\n\nIn 遭, 辶 puts the meeting on the road. The two people now come upon one another in the course of a journey. The word can be used of meeting a person or of encountering circumstances one had no part in choosing. In the latter use it approaches the sense of undergoing what happens to one.",
+  "sources": [
+    {
+      "title": "字通 · 遭",
+      "url": "https://kotobank.jp/word/%E9%81%AD-551732#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 遭 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15193792.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 669,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

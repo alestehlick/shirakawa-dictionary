@@ -13,5 +13,30 @@
     "to shoot",
     "discharge"
   ],
-  "explanation": "In the oldest forms, this character brings together a bow (弓), an arrow (矢), and a hand (又), vividly depicting the act of nocking an arrow and letting it fly. From this concrete scene it comes to mean “to shoot.” In later script the graph was written with 身 over 寸, but the underlying image is the original bow–arrow–hand composition. Because arrows were regarded as sacred, drawing the bow and shooting was performed as a solemn rite to exorcize and purify a place; in later times the verb naturally extended to the discharge of firearms as well."
+  "explanation": "The early forms of 射 bring together 弓, 矢 and 又, the bow, the arrow and the hand of the archer. Even on some bronzes the first two have already run together into a shape resembling 身. This resemblance obscures the original picture of shooting.\n\nShooting had a place among the rites of purification. At the making of a covenant the parties took part in a ceremonial gathering called 會射, in which they pledged themselves to one another. The sacred standing of the arrow also appears in 矢 itself, used as a verb for swearing an oath.",
+  "sources": [
+    {
+      "title": "字通 · 射",
+      "url": "https://kotobank.jp/word/%E5%B0%84-75449#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 射 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12709500.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 619,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

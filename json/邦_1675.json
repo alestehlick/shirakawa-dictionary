@@ -13,5 +13,30 @@
     "country",
     "domain"
   ],
-  "explanation": "Shirakawa sees 邦 as a phono-semantic character: the element 丰 serves as the sound indicator, while the early bronze forms picture a young post set upright atop 士—the original graph of 社, the deity’s shrine—set alongside 邑, a settlement. This composition captures the enfeoffment ceremony by which the Son of Heaven established a fief, planting a marker and founding a domain. From this ritual scene the character comes to mean a feudal territory or country. In contrast, 國 originally denoted the armed, fortified capital, while 邦 points to the territorial state formed through such investiture."
+  "explanation": "The bronze forms show a sapling, 丰, planted on the mound of earth sacred to the local god. Beside it is 邑, a settlement. The young tree gives the sound of 邦 and becomes the sacred tree of the new community.\n\nThe planting belonged to the ceremony by which a lord was established in a territory. 邦 names the domain constituted by that act. The contrast with 國, now 国, is instructive. In its earliest form 或 the eye is drawn to the settlement and its defence. In 邦 it is the founding of a territorial community that makes a country.",
+  "sources": [
+    {
+      "title": "字通 · 邦",
+      "url": "https://kotobank.jp/word/%E9%82%A6-626903#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 邦 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25105522.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 680,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -15,5 +15,30 @@
     "to calm",
     "town"
   ],
-  "explanation": "Originally written 鎭, this is a phono-semantic character with the metal radical and 眞 as its phonetic. In ancient form, 眞 combines the figure of a corpse with an inverted, hanging head, evoking a person struck down by sudden calamity. The fierce anger of such a death was feared, so people placed jade ear-stoppers as offerings within a small shrine and carefully performed chinkon rites to press down and soothe the spirit. From this ritual context the character came to mean pacifying and quelling anger or tumult, growing quiet, and by extension holding things in check."
+  "explanation": "In 鎭, the older form of 鎮, 眞 supplies the sound. It shows a person overtaken by an untimely death, perhaps someone who had fallen by the wayside during famine or pestilence. The anger of a person who died in this way was feared as a source of great spiritual power.\n\nThe dead were buried and a place of worship was provided for them. To settle that anger and bring the spirit to rest was the work of 鎮, still heard in 鎮魂. When the spirit was at peace, the country about it was secure. A great mountain could itself be revered as the guardian of a region.\n\nTo quiet, restrain or hold something down belongs to the same range of meanings. In a quite physical sense a 鎮 is a weight that keeps something in place.",
+  "sources": [
+    {
+      "title": "字通 · 鎮",
+      "url": "https://kotobank.jp/word/%E9%8E%AE-519627#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 鎮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/19930327.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 595,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

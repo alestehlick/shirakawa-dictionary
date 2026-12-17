@@ -12,22 +12,23 @@
     "humaneness",
     "compassion"
   ],
-  "explanation": "The early figure shows a person with two short marks beneath the waist. They probably represent a sleeping or sitting mat spread out below the body. The person at rest on the mat is the image of ease and warmth.\n\nFrom being at ease in someone's company comes the sense of feeling affection and treating the other person with care. 仁 names that regard and, in moral language, the virtue of humanity or benevolence.",
+  "explanation": "The two short strokes in 仁 lie just beneath the waist of the seated figure in the early forms. They probably represent a mat, the kind one spread out to sit or lie on. The first feeling the figure suggests is the warmth and ease of a body at rest.\n\nWhat begins as ease of the body becomes a way of being with another person. Relations are unstrained and warm, and that warmth finds expression in affection and care. As the name of a virtue, 仁 is the humanity with which one treats others.",
   "sources": [
-    {
-      "title": "常用字解 · 仁 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/14030490.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
     {
       "title": "字通 · 仁",
       "url": "https://kotobank.jp/word/%E4%BB%81-81299#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 仁 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14030490.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -35,5 +36,12 @@
     "date": "2026-12-14",
     "csv_order": 233,
     "selection_order": 133
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 344,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

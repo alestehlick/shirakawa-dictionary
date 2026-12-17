@@ -18,5 +18,30 @@
     "on foot",
     "mere"
   ],
-  "explanation": "A phono-semantic character: in bronze inscriptions it follows the walking sign 辵 (later the left-side 彳), combined with 士 as a phonetic giving the sound to. The Shuowen glosses it “to walk, to go,” which underlies the sense of going on foot (toho). Because 士 is the ancient graph that also stands at the root of 社, the shrine-centered community, 徒 came to denote the people attached to such a shrine—hence companions, a group, or the people at large. By further extension it is used adverbially for senses like mere or only, and sometimes for alone."
+  "explanation": "The early 𨑒 shows the sign of movement with 土, which gives the sound. The movement is on foot, as distinct from travel in a carriage. A 徒 might be an attendant who went on foot or a foot soldier without the equipment of a mounted man.\n\nThe absence of equipment gives the force of 徒 in 徒手, ‘with empty hands,’ and 徒跣, ‘barefoot.’ As an adverb the word can mean ‘merely,’ or ‘in vain’ when nothing comes of an effort.\n\n土 was also the old sign for 社, the shrine of a community. Those belonging to the same shrine formed a body of fellows. 徒 can thus name the members of a group, including the pupils gathered around a teacher.",
+  "sources": [
+    {
+      "title": "字通 · 徒",
+      "url": "https://kotobank.jp/word/%E5%BE%92-82794#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 徒 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/21066379.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 566,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

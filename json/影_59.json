@@ -13,5 +13,30 @@
     "reflection",
     "image"
   ],
-  "explanation": "影 is a compound of 景 and 彡. In 景, the element 京 depicts an arched fortress gate, the sort of structure used like a gnomon to read the sun’s shadow and thus measure time; 景 therefore points to the gauging of sunlight. The added 彡 is a sign used to suggest the shimmering beauty or luster of light, sound, form, and color. Joined together, they evoke a figure revealed by light yet half-concealed—a shape cast or mirrored—giving the sense of an image in light and, in particular, a shadow (kage)."
+  "explanation": "In 景 the sun, 日, stands over 京, a high city gate with an arched opening. The gate probably served as a fixed point against which the changing position of the sun’s shadow could be measured to tell the time. 景 itself once did the work of 影.\n\nThe strokes of 彡 mark the visible play of light. The same scene gives two apparently contrary senses of 影. It is the sunshine that falls on an object and the shadow that the object casts. What the light brings out is an outline, and 影 can name that figure or image as well.",
+  "sources": [
+    {
+      "title": "字通 · 影",
+      "url": "https://kotobank.jp/word/%E5%BD%B1-442922#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 影 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5086096.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 587,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

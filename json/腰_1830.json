@@ -12,5 +12,22 @@
     "waist",
     "hip"
   ],
-  "explanation": "A phono‑semantic character: the semantic element 月 marks a body part, while 要 serves as the phonetic. In early forms, 要 depicted a woman’s hipbones and originally named the waist itself. When 要 later took on the abstract sense of “pivot” or “essential,” a new graph was coined to retain the bodily meaning by adding the flesh classifier, producing 腰 for “waist.” This form was established during the Six Dynasties (third to sixth century CE)."
+  "explanation": "要 was once a drawing of a woman’s hip bones. It named the waist itself. As 要 came to be used more and more for what is important or essential, the body part was given a more explicit spelling.\n\nThe old figure was retained for its sound and 肉, flesh, was added at the left in the form 月. This fuller 腰 seems to date from the Six Dynasties. It names the waist, the level of the waist and the place where something is worn or carried at one’s side.",
+  "sources": [
+    {
+      "title": "字通 · 腰",
+      "url": "https://kotobank.jp/word/%E8%85%B0-500955#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 653,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

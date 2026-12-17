@@ -14,5 +14,30 @@
     "to marry into a family",
     "wife"
   ],
-  "explanation": "A phonetic–semantic character formed with 女 “woman” and 家, with 家 serving as the phonetic element (giving the On reading ka) and evoking, in its original sense, the ancestral house or mausoleum where forebears were venerated. In ancient China, clans (xing) married outside the surname, and the newly wed woman was accepted into her husband’s lineage by visiting and serving at its ancestral shrine. The character thus depicts a woman who enters and serves in that ancestral house, yielding the meanings “bride” and “to marry into a family.” By extension, it can also mean to foist or impute something onto another, as in laying blame on someone."
+  "explanation": "In 嫁 the woman, 女, is brought into relation with 家, which gives the sound. 家 was once the place in which a family worshipped its ancestors. A bride entering her husband’s household went before the ancestors in that sanctuary to be acknowledged as one of the family and to take part in their service.\n\nThe woman admitted in this way is the 嫁, the bride or daughter-in-law. The verb describes her marriage from the point of view of entering the new household. A different use, for shifting a burden or blame onto someone else, is shared with the similar-sounding 賈.",
+  "sources": [
+    {
+      "title": "字通 · 嫁",
+      "url": "https://kotobank.jp/word/%E5%AB%81-146494#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 嫁 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/6242769.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 663,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

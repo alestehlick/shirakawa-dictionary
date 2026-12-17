@@ -14,5 +14,30 @@
     "to drink",
     "to swallow"
   ],
-  "explanation": "In its oldest form the character was written as 歆, a compound that sets a covered wine vessel beside 欠, the figure of a person with mouth open. The vessel is the wine jar 酉 capped with 今 as its lid, and 欠 supplies the act of drinking. Together they picture drinking from a cask and thus give the meaning “to drink.” Later, a new graph 飲 was adopted that replaced the wine-jar element with 食, which originally depicted a lidded food container; although that component was not specific to liquids, this form came to be used for the sense “to drink” in place of 歆."
+  "explanation": "The older writing 㱃 lets us see what is being drunk. In 酓 the jar 酉 holds wine and 今 is its cover. Beside it 欠 shows a person opening the mouth to drink. The word names the act of taking in the contents of the jar.\n\nIn 飲 the jar has given way to 食, itself a drawing of a covered vessel for food. The older distinction between the two vessels has disappeared, but the open mouth remains. 飲 can mean to drink or sip, and also to give another creature water to drink.",
+  "sources": [
+    {
+      "title": "字通 · 飲",
+      "url": "https://kotobank.jp/word/%E9%A3%B2-437085#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 飲 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4966260.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 699,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -1,0 +1,36 @@
+{
+  "id": "U+514C",
+  "kanji": "兌",
+  "on_readings_romaji": [
+    "da",
+    "etsu",
+    "tai",
+    "ei"
+  ],
+  "kun_readings_romaji": [
+    "yorokobu",
+    "kaeru"
+  ],
+  "meanings": [
+    "rejoice",
+    "exchange"
+  ],
+  "explanation": "The figure in 兄 is an officiant bearing on the head a vessel containing a prayer. The two strokes above it in 兌 mark the faint descent of the spirit. As the spirit takes possession, the officiant loses all awareness of self.\n\nTwo words preserve different aspects of that experience. 脱 expresses release, the going out of oneself, and 悦 the rapture of that moment. 兌 itself could mean to rejoice. Both the sound and the old association are carried into the fuller writings.\n\nIn another use 兌 means to give one thing in exchange for another. It is also the name of the trigram associated with the west.",
+  "sources": [
+    {
+      "title": "字通 · 兌",
+      "url": "https://kotobank.jp/word/%E5%85%8C-556049#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 628,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

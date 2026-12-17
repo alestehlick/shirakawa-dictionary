@@ -14,5 +14,30 @@
     "breast",
     "bosom"
   ],
-  "explanation": "Shirakawa traces 胸 back to 匈, the earlier graph for the chest. In ancient ritual practice, an X was painted in vermilion across a person’s chest at death to block malign spirits; this incantatory X is the element 凶. Combined with 勹, depicting the human body in profile, it formed 匈, naming the chest itself. By adding the flesh classifier 月 (nikuzuki) to indicate a part of the body, the character became 胸, meaning the chest or bosom. Thus the graph crystallizes a ritual mark on the torso into the concrete sense of the human chest."
+  "explanation": "A red cross was drawn on the breast of a dead person to prevent an evil spirit from entering the body. The mark appears in 凶. In 匈 the enclosing stroke 勹 gives the outline of the whole person seen from the side and locates the mark on the chest.\n\n匈 itself once wrote the word for the chest. It gives the sound in the fuller 胸, where 肉 in the form 月 identifies a part of the body. What is felt or kept within the breast can also be called 胸, the heart or one’s inmost thoughts.",
+  "sources": [
+    {
+      "title": "字通 · 胸",
+      "url": "https://kotobank.jp/word/%E8%83%B8-477617#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 胸 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9377400.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 683,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

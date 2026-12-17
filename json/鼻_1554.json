@@ -11,5 +11,30 @@
   "meanings": [
     "nose"
   ],
-  "explanation": "鼻 is a picto-phonetic character. The upper part 自 sketches the front view of the nose, while 畀 serves as the phonetic element, evoking the hiss or breath sounded through the nose and guiding the on reading bi. From this sense of the nose as foremost, the term 鼻祖 came to mean the first ancestor or originator. Echoing the same imagery, popular belief once held that a child emerges nose-first at birth, and in southern China there was even a custom called 鼻飲, “nose drinking,” of taking in water through the nose."
+  "explanation": "自 was itself a picture of the nose seen from the front. In 鼻 this outline is still at the top. The sound element 畀 was added beneath it and may echo the sound of breath passing through the nose.\n\nThe nose is the part of the face that projects furthest. A projecting knob, handle or spout can accordingly be called the 鼻 of an object. What stands foremost can also be what comes first. In 鼻祖 it is the first ancestor of a line or the founder of a tradition.",
+  "sources": [
+    {
+      "title": "字通 · 鼻",
+      "url": "https://kotobank.jp/word/%E9%BC%BB",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 鼻 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23888723.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 551,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

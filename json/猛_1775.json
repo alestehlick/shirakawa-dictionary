@@ -15,5 +15,30 @@
     "violent",
     "vehement"
   ],
-  "explanation": "Shirakawa reads 猛 as a phono-semantic character: the dog radical 犭 supplies the field of meaning, while 孟 functions as the phonetic that signals the on-yomi mou. In early lexica it is defined concretely as a “fierce dog,” and related forms such as 獳 are glossed as the figure of an enraged dog; the binome 獳猛 originally described a dog’s wild, violent temperament. From this vivid image the sense broadened to the general qualities of being fierce, strong, or vehement. Classical usage preserves this extension, as in the Book of Rites: 苛政猛於虎也—“oppressive rule is fiercer than a tiger.”"
+  "explanation": "The animal at the left of 猛 is a dog, 犬, and 孟 supplies the sound. The old description is of a dog of exceptional vigour, the kind still called a 猛犬.\n\nThe word takes its colour from the effect of that strength. In a person it may be admired as boldness or feared as ferocity. In a storm or a sudden onset of any kind 猛 describes the violence with which it breaks upon one.",
+  "sources": [
+    {
+      "title": "字通 · 猛",
+      "url": "https://kotobank.jp/word/%E7%8C%9B-644795#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 猛 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26354452.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 696,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

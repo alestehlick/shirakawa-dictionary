@@ -13,28 +13,35 @@
     "to admit",
     "to permit"
   ],
-  "explanation": "容 places 谷 beneath 宀, the roof of an ancestral sanctuary. Here 谷 represents a prayer vessel with a faint manifestation of divine breath appearing above it. It is the same sacred element found in 欲, 浴, and 俗, distinct from the graph’s valley use.\n\nThe vessel is offered and the worshipper prays. 容 names the barely perceptible divine form appearing in the sanctuary. From the god’s manifested presence come appearance, figure, and the way something presents itself.\n\nThe character also acquires meanings of receiving, admitting, and allowing, and of being at ease or having room. These broaden its range beyond visible form, while the original scene remains a presence appearing within the sacred enclosure.",
+  "explanation": "Beneath 宀, the roof of the ancestral sanctuary, stands a vessel containing a prayer. The paired strokes above the vessel suggest something just becoming visible in the air. This is the 谷 shared by 容, 欲 and 浴, distinct in origin from the sign for a valley.\n\nWhat takes shape in answer to the prayer is the presence of an ancestor. 欲 is the longing to see that presence, 浴 the washing that precedes worship, and 容 the form in which the spirit appears. From this divine countenance the word extends to the appearance or bearing of a person.\n\nIn another group of uses 容 means to receive or admit. A space can accommodate what is put into it, and a person can admit a request or allow an action.",
   "sources": [
-    {
-      "title": "常用字解 · 容 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/27149592.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-11-08",
-      "scope": "Explicitly attributed opening quotation only; surrounding commentary and other scholars excluded."
-    },
     {
       "title": "字通 · 容",
       "url": "https://kotobank.jp/word/%E5%AE%B9-652695#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 容 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/27149592.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
     "batch": "frequency-0201-0400",
     "date": "2026-11-08",
     "frequency_rank": 356
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 590,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

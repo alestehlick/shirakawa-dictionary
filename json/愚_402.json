@@ -13,5 +13,30 @@
     "stupidity",
     "folly"
   ],
-  "explanation": "A phono-semantic character: 禺 (gu) provides the sound. In its ancient form 禺 likely depicted a crouching reptile with an oversized head. Unlike nimble creatures, it sits still and wary, its movements heavy and slow—an image of dullness. From this sense of sluggish motion the character came to mean “foolish,” and later extended to the dullness of the mind itself."
+  "explanation": "The large head in 禺, the sound element of 愚, probably belongs to a crouching reptile. The animal sits quite still. Seen beside a creature quick to dart away, it gives an impression of extraordinary slowness.\n\nThe slowness is first a matter of movement. With 心, the heart and mind, it becomes a slowness to take in what is happening or to grasp an idea. Hence 愚 means dull or foolish. A speaker can also use it of himself, modestly discounting his own judgment.",
+  "sources": [
+    {
+      "title": "字通 · 愚",
+      "url": "https://kotobank.jp/word/%E6%84%9A-482060#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 愚 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9703706.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 368,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

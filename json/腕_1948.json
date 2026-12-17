@@ -12,5 +12,30 @@
     "arm",
     "skill"
   ],
-  "explanation": "A phono-semantic character: the right-side element 宛 serves as the phonetic and originally depicts a person kneeling in an ancestral mausoleum, bowing in reverence, with the rounded swell of the knees emphasized. Adding the flesh sign 月 marks it as a body part, yielding the image and meaning of a well-fleshed arm."
+  "explanation": "The sound element 宛 shows someone kneeling in the ancestral temple. The rounded swell of the bent knee gives the impression of fullness that 宛 carries here. With 肉, flesh, in the form 月, the word describes the rounded arm.\n\nIn older usage 腕 can mean the wrist or the stretch of the arm between wrist and elbow. Japanese *ude* takes in the arm from shoulder to wrist. A person’s 腕 is also what that arm can accomplish, the skill displayed in a piece of work.",
+  "sources": [
+    {
+      "title": "字通 · 腕",
+      "url": "https://kotobank.jp/word/%E8%85%95-34946#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 腕 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/29132366.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 567,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -14,5 +14,30 @@
     "run dry",
     "crave"
   ],
-  "explanation": "This is a phono-semantic character: the water element signals matters of fluid and the throat, while the phonetic 曷 (katsu) supplies the sound and imagery. In Shirakawa’s reading, 曷 combines the form of bones of the dead (勾) with a sacred receptacle containing a written prayer (日), evoking an intense ritual of supplication in which the bones act as a spirit of malediction. From the scene of crying out in fervent prayer until the throat goes dry, the meaning of thirst and running dry arose; by extension, the graph also came to express craving or devouring, overlapping with the sense later written with 愒. The older form is 渴."
+  "explanation": "In the full form 渴, the water sign stands beside 曷, which gives the sound. The lower part of 曷 represents the remains of a dead person. Above them 曰 is a vessel with a prayer inside. The spirit was addressed in a loud and insistent voice, the shout expressed by 喝.\n\nThe strain of crying out leaves the mouth and throat dry. This is the thirst expressed by 渇. In a related use, shared with 竭 and 歇, the word describes the exhaustion of a supply, as when a source of water runs dry.",
+  "sources": [
+    {
+      "title": "字通 · 渇",
+      "url": "https://kotobank.jp/word/%E6%B8%87-464048#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 渇 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8373747.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 414,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -13,5 +13,30 @@
     "to offer tribute",
     "to present"
   ],
-  "explanation": "貢 is a phono-semantic character: 工 provides the on reading kō, while the graph as a whole conveys the act of formally presenting goods. The Shuowen glosses it as “to present,” specifically in the sense of offering up products as tribute. In practice this meant the delivery of items made by the “hundred crafts,” the work of artisans rendered as dues. The Zhou Rites describe these offerings as the Nine Tributes—ritual items, cloth and cloth-money dedicated to the gods, vessels, timber, goods and garments, banners, and other articles—everything fit to be ceremonially presented. Thus 貢 centers on paying tribute in tangible products."
+  "explanation": "工 supplies the sound in 貢 and recalls the work of the craftsmen known collectively as the 百工. They once served the household of the temple. What they made was presented to those they served. 貝 identifies the goods as valuables.\n\nThe old expression for paying tribute meant presenting the product of one’s labour. This might be an article made in a workshop, cloth woven at home or the produce of the fields. 貢 can name the goods delivered or the act of offering them to a superior.",
+  "sources": [
+    {
+      "title": "字通 · 貢",
+      "url": "https://kotobank.jp/word/%E8%B2%A2-493764#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 貢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11075010.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 633,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

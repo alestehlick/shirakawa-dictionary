@@ -14,5 +14,30 @@
     "to serve",
     "to use"
   ],
-  "explanation": "服 is a phono-semantic character. The phonetic 艮, which provides the sound value, depicts a kneeling figure being pressed down from behind by a hand, an image of bringing someone to submission. The other element, written as 月 here but standing for the component that underlies 盤, points to the ritual tray used in formal ceremonies. Together they express the act of conducting a prescribed rite before the vessel—most notably the rite that follows surrender. From the completion of such a ceremony arise the obligations of subjection (服属) and the performance of attendant service (服事), yielding core senses of “to submit, obey, comply,” and by extension “to carry out, serve, use,” alongside the later noun sense of “clothing.”"
+  "explanation": "In 𠬝 a hand, 又, presses from behind on a kneeling person, 卩. This figure of submission gives 服 its sound. The part at the left, now written 月, was 舟, an early drawing of a shallow ritual vessel. The kneeling figure was probably taking part in a rite of submission before that vessel.\n\nOnce the rite was over, the person who had submitted was assigned a position and duties. In early bronze inscriptions 服 can name the office or the service owed. To 服 a task is to undertake it and carry it out.\n\nThe equipment used in such service, including the things worn on ceremonial occasions, was also called 服. The word thus came to mean what one puts on the body and, in particular, clothing.",
+  "sources": [
+    {
+      "title": "字通 · 服",
+      "url": "https://kotobank.jp/word/%E6%9C%8D-617059#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 服 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24455385.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 666,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

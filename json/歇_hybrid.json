@@ -1,0 +1,35 @@
+{
+  "id": "U+6B47",
+  "kanji": "歇",
+  "on_readings_romaji": [
+    "ketsu",
+    "katsu",
+    "atsu"
+  ],
+  "kun_readings_romaji": [
+    "yamu",
+    "tsukiru"
+  ],
+  "meanings": [
+    "cease",
+    "rest"
+  ],
+  "explanation": "曷 supplies the sound of 歇 and recalls the act of rebuking the spirit of a dead person. A forceful cry was directed at the spirit to check its harmful activity. The cry itself is 喝. The arrest of the danger is expressed in 遏, ‘hold back.’\n\nIn 歇 the open mouth of 欠 shows the uttering of the cry. The word takes its sense from what the cry was meant to accomplish, to put a stop to something. It can also be said of an activity that comes to an end of itself. Where the cessation is temporary, 歇 is a pause, a rest.",
+  "sources": [
+    {
+      "title": "字通 · 歇",
+      "url": "https://kotobank.jp/word/%E6%AD%87-2786276",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 412,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

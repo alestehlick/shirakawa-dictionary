@@ -1,0 +1,32 @@
+{
+  "id": "U+6BCC",
+  "kanji": "毌",
+  "on_readings_romaji": [
+    "kan"
+  ],
+  "kun_readings_romaji": [
+    "tsuranuku"
+  ],
+  "meanings": [
+    "crossbar",
+    "pass through"
+  ],
+  "explanation": "A wooden bar runs across the leaves of a gate, passing through the fittings that hold it in place. 毌 pictures the gate with its bar in position. It is probably the earliest form of 關, now 関, in the sense of a fastening at a gate.\n\nWhat secures the gate is a timber that passes right through. 毌 can accordingly name the bar or express the act of passing something through, the sense familiar in 貫. The word was also used of passing the shuttle through the threads on a loom.",
+  "sources": [
+    {
+      "title": "字通 · 毌",
+      "url": "https://kotobank.jp/word/%E3%81%8B%E3%82%93%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F-3240894#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 404,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

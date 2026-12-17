@@ -12,5 +12,30 @@
     "to throw",
     "to cast away"
   ],
-  "explanation": "投 is a compound of 手 “hand” and 殳, a long cane pike that, in ancient practice, was sometimes adorned with bird feathers. 殳 is the original graph for the weapon itself; adding 手 highlights the act of grasping and wielding it. In early usage the character described brandishing or striking with this pike to drive away malevolent spirits in rites of expulsion. A passage in the Zuo Zhuan says 投諸四裔, “cast it to the four borders,” vividly conveying the idea of flinging something outward to banish it to the margins. From this ritual sense developed the familiar meanings “to throw” and, especially, “to cast away.”"
+  "explanation": "The hand in 投 holds 殳, a ceremonial staff probably adorned with short feathers. With it the officiant struck out to drive off harmful spirits. The intention was to send them far beyond the limits of the community.\n\nAn early expression speaks of sending someone away to the four distant borders. In such a passage 投 is banishment. The force of sending away is still present when the word means to cast something from the hand, throw it aside or abandon it altogether.",
+  "sources": [
+    {
+      "title": "字通 · 投",
+      "url": "https://kotobank.jp/word/%E6%8A%95-579365#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 投 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/21432622.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 584,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

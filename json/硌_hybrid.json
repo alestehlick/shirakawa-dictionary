@@ -1,0 +1,44 @@
+{
+  "id": "U+784C",
+  "kanji": "硌",
+  "on_readings_romaji": [],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "石 and 各 (component study)"
+  ],
+  "explanation": "The two sides of 硌 are easier to distinguish beside the very similar 珞. On the left of 硌 is 石, a stone. On the left of 珞 is 玉, jade. The two characters have 各 in common.\n\nIn 珞 the right side gives the sound *raku*, as it does in 洛 and 絡. A 瓔珞 is a jewelled ornament, while the doubled word 珞珞 can describe a place strewn with small stones. These are uses of 珞. The resemblance of the two forms leaves the particular history of 硌 open.",
+  "sources": [
+    {
+      "title": "字通 · 石 (comparison)",
+      "url": "https://kotobank.jp/word/%E7%9F%B3-11420#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "Comparison of forms only. No separate article by Shirakawa on 硌 could be verified."
+    },
+    {
+      "title": "字通 · 各 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%90%84-453793#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 珞 (comparison)",
+      "url": "https://kotobank.jp/word/%E7%8F%9E-2791017",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 434,
+    "decision": "created",
+    "evidence": "comparison only"
+  }
+}

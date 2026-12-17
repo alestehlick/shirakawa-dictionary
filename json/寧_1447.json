@@ -18,5 +18,30 @@
     "rather",
     "courtesy"
   ],
-  "explanation": "In its oldest form, 寧 shows a rite performed beneath the roof of an ancestral hall: on a raised stand rests a dish upon which the heart of a sacrificial animal is set, the heart itself graphically included to make the offering explicit. Some ancient forms even omit the stand and approach the shape of 盛, reflecting the shared image of a piled offering. This scene embodies the act of prayer for public peace and quiet; hence early sources gloss it as words of supplication and as silence and calm. Oracle-bone divinations ask, “Will the king be calm this evening?” using 寧 for the state of composed tranquility. From this ritual context the character comes to mean peace, quietness, and gentle calm, and by extension careful attentiveness and politeness, as in the word teinei."
+  "explanation": "The heart in 寧 is the heart of a sacrificial animal. Beneath 宀, the roof of the ancestral temple, it rests on a dish, 皿, raised on a stand. The offering was made with a prayer that all might be well.\n\nThe name of the rite expresses what was sought through it, the quiet of a life in which things are settled and secure. To inquire after someone’s 寧 was to ask whether all was well with them. The word could even name the visit home on which a daughter asked after her parents.\n\nIn classical prose 寧 can also introduce a preference, ‘rather,’ or a question, ‘how could …?’ These uses belong with particles of similar sound such as 乃.",
+  "sources": [
+    {
+      "title": "字通 · 寧",
+      "url": "https://kotobank.jp/word/%E5%AF%A7-594489#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 寧 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22531685.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 392,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

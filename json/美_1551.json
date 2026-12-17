@@ -17,19 +17,20 @@
   "explanation": "美 shows a sheep from horns to feet. The outline now written 大 gives the hindquarters of the ewe. The form is an appraisal of the whole animal, whose full growth and fine condition could be admired when it was chosen as an offering. The praise given to a fine sheep comes to apply to anything beautiful or excellent.",
   "sources": [
     {
-      "title": "常用字解 · 美 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/23836452.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 美",
       "url": "https://kotobank.jp/word/%E7%BE%8E-118751#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 美 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23836452.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -37,5 +38,12 @@
     "date": "2026-12-14",
     "csv_order": 71,
     "selection_order": 37
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 553,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

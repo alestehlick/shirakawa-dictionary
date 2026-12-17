@@ -13,5 +13,30 @@
     "enlighten",
     "inform"
   ],
-  "explanation": "啓 is a compound that brings together 戸 (the single-leaf door of a household shrine), 攴 (often written as 又 in older forms, a hand or small striking stick), and 口, which here is not a mouth but the sai—a small covenant receptacle for slips bearing prayers to the gods. It depicts a hand opening the shrine’s door to reveal and consult the divine message kept within. From this image arise the senses of opening and enlightening—uncovering what is hidden—and, by extension, respectfully conveying a received message, reflected in formal usages like keijo, keiso, and keihaku. The meaning later widened to edifying or enlightening others, as in keimo. Relatedly, 肇 (chō) evokes the beginning that follows upon receiving such a divine message."
+  "explanation": "戸 is the single door of a cabinet in which a god was worshipped. The small 口 is a vessel holding the words of a prayer. It was placed out of sight behind the door. In many of the older forms a hand, 又, appears where the modern writing has 攵.\n\nThe hand opens the door to see what answer the god has made to the prayer. 啓 names both the opening of the door and the disclosure of what was hidden behind it. In 啓示 the disclosure is a revelation.\n\nOpening can also mean making a beginning or opening a way for someone to follow. The use of 啓 for addressing a superior preserves the other side of the exchange, the words presented in the first place.",
+  "sources": [
+    {
+      "title": "字通 · 啓",
+      "url": "https://kotobank.jp/word/%E5%95%93-488052#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 啓 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9938157.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 634,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

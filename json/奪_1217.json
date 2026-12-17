@@ -13,5 +13,30 @@
     "seize",
     "rob"
   ],
-  "explanation": "Shirakawa reads 奪 as a figure built from the upper half of the garment sign 衣 (rendered as 大), the bird 隹, and the hand 又/寸, a composition clearly shown in bronze inscriptions. It depicts a hand reaching into clothing to catch a bird trying to escape, an image he connects with a funerary rite to keep the bird‑shaped soul from fleeing the deceased’s garments. From this act arise the senses “to catch,” “to seize,” and by extension “to take by force” or “to rob.” He compares it with 奮, which shows the bird’s legs pinned by a device (the 田 element) to hold it within the garment; the bird’s struggle there yields meanings like “to flutter” and “to rouse, brandish.”"
+  "explanation": "The upper strokes of 奪 are the shoulders of a garment, 衣. A bird, 隹, is slipping out of it, and a hand, 寸, reaches to catch it. The scene probably belongs to a rite for the dead. The departing spirit was conceived in the form of a bird, and an effort was made to detain it as it escaped from the clothing.\n\nThe hand seizes what is on the point of getting away. From this come taking hold of something and taking it forcibly from another. Seen from the side of the person deprived of it, the same event is a loss.",
+  "sources": [
+    {
+      "title": "字通 · 奪",
+      "url": "https://kotobank.jp/word/%E5%A5%AA-561171#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 奪 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/16336802.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 589,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

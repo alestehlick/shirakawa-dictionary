@@ -1,0 +1,31 @@
+{
+  "id": "U+87AB",
+  "kanji": "螫",
+  "on_readings_romaji": [
+    "seki"
+  ],
+  "kun_readings_romaji": [
+    "sasu"
+  ],
+  "meanings": [
+    "sting"
+  ],
+  "explanation": "The creature that stings is marked by 虫. Above it 赦 supplies the sound, once close to that of 赤, ‘red.’ The point of resemblance may lie in what happens to the skin.\n\nIn the old rite behind 赦, fire and a blow were applied in purification. The flesh would have reddened and swollen. The venom of a sting produces much the same appearance. 螫 names the act of stinging and can also refer to the venom that enters with the sting.",
+  "sources": [
+    {
+      "title": "字通 · 螫",
+      "url": "https://kotobank.jp/word/%E8%9E%AB-2042570#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 692,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "U+7256",
+  "kanji": "牖",
+  "on_readings_romaji": [
+    "yū"
+  ],
+  "kun_readings_romaji": [
+    "mado"
+  ],
+  "meanings": [
+    "window"
+  ],
+  "explanation": "A 牖 is a window made in a wall of packed earth. The opening is cut through the wall and fitted with a wooden frame, sometimes crossed by bars of wood. The word can refer particularly to a small lattice window.\n\nThe present shape seems to offer 甫 as the sound element, but its sound is difficult to reconcile with that of 牖. An older connection with 庸, suggested by a writing on a Han stone inscription, would account better for both the sound and the setting in a wall.\n\nA separate use for leading or guiding someone is shared with 誘.",
+  "sources": [
+    {
+      "title": "字通 · 牖",
+      "url": "https://kotobank.jp/word/%E3%82%86%E3%81%86%E3%81%BE%E3%81%A9-2790856",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 548,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

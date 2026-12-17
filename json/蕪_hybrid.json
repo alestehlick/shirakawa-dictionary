@@ -1,0 +1,34 @@
+{
+  "id": "U+856A",
+  "kanji": "蕪",
+  "on_readings_romaji": [
+    "bu"
+  ],
+  "kun_readings_romaji": [
+    "shigeru",
+    "areru",
+    "kabura"
+  ],
+  "meanings": [
+    "overgrown",
+    "turnip"
+  ],
+  "explanation": "The 無 in 蕪 gives the sound and has an old association with luxuriant abundance. 艸 tells us what is abundant. Plants have grown up thickly over the ground.\n\nFrom the point of view of the plants, the growth is vigorous. From the point of view of someone who once cultivated the field, the land has gone to waste. Thus 蕪 can describe both luxuriant growth and the desolation of an untended place. In 蕪菁 it occurs in the name of a particular plant, the turnip.",
+  "sources": [
+    {
+      "title": "字通 · 蕪",
+      "url": "https://kotobank.jp/word/%E3%81%B6%E3%81%97%E3%81%92%E3%82%8B%E3%81%82%E3%82%8C%E3%82%8B%E3%81%8B%E3%81%B6%E3%82%89-2790178",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 660,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

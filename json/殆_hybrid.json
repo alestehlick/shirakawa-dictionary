@@ -1,0 +1,33 @@
+{
+  "id": "U+6B86",
+  "kanji": "殆",
+  "on_readings_romaji": [
+    "tai"
+  ],
+  "kun_readings_romaji": [
+    "ayaui",
+    "hotondo"
+  ],
+  "meanings": [
+    "peril",
+    "almost"
+  ],
+  "explanation": "The sign 歹 represents the bones left of a body. 台 beside it supplies the sound. 殆 describes a perilous situation, one in which a person has come close to harm. It can express the apprehension felt in such a position as well as the danger itself.\n\nThe word ‘close’ is the key to the adverbial use. To be close to disaster is to have almost met with it. Where the nearness alone is in question, 殆 means ‘almost’ or ‘all but.’ 幾 has the same two senses of being near and of nearly having reached a point.",
+  "sources": [
+    {
+      "title": "字通 · 殆",
+      "url": "https://kotobank.jp/word/%E6%AE%86-556238#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 486,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

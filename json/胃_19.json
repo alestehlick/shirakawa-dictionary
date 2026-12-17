@@ -9,5 +9,30 @@
   "meanings": [
     "stomach"
   ],
-  "explanation": "胃 is a compound graph that sets a pictographic stomach atop the flesh radical 月. The upper 田-form sketches the organ itself, while 月, the meat/flesh sign, marks it as one of the body’s viscera. Accordingly, the character names the stomach. In archaic writing the 田-shape was sometimes shown with dots or small marks inside, suggesting the stomach’s contents; from this image of many things gathered within comes the nuance seen in words like 蝟集, evoking a crowd or swarm converging in one place."
+  "explanation": "The part of 胃 that looks like a field, 田, was itself a drawing of the stomach. In a fuller early form there are even grains of food inside its outline. The sign beneath it is 肉, flesh, in the shape 月 that it takes in so many names of bodily organs.\n\nThe whole figure thus names the stomach as the sac in which the food one has eaten collects. The upper part supplies the picture and the lower identifies it as a part of the body.",
+  "sources": [
+    {
+      "title": "字通 · 胃",
+      "url": "https://kotobank.jp/word/%E8%83%83-29720#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 胃 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/4750780.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 402,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

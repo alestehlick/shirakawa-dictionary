@@ -17,16 +17,25 @@
     "to cover over",
     "introductory or conjectural particle"
   ],
-  "explanation": "蓋 combines 艸 with the phonetic 盍. Shirakawa interprets 盍 as a vessel with its lid, so the phonetic also contributes an association with covering. The older definition of 蓋 concerns grass used to roof or thatch a structure.\n\nThatched covering broadens to a cover or lid and to the action of placing something over another object. Shirakawa compares a family of words including 加, 架, and 駕, which likewise involve setting, mounting, or adding something above.\n\nThe grammatical use of 蓋 needs separate treatment. He explains one classical usage through a contraction or sound-based replacement of an expression equivalent to why not, while other contexts use it to introduce a statement. These function-word uses should not be narrated as though a physical lid naturally became every later particle.",
+  "explanation": "The sound sign 盍 shows a vessel with a lid in place. The idea of covering is already there. 艸 above it identifies the material of another kind of cover, the grass cut for thatching a roof.\n\nWhat the thatch does for a dwelling the lid does for a vessel. 蓋 came to name a covering of either kind and to mean putting a cover over something.\n\nIn classical prose 蓋 also introduces a statement, often with the force of ‘presumably.’ In a question it can do the work of 盍, a contraction of 何不, ‘why not?’",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 蓋",
-      "url": "https://kotobank.jp/word/%E8%93%8B-456682#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 蓋",
+      "url": "https://kotobank.jp/word/%E8%93%8B-456682",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 1804,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 570,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

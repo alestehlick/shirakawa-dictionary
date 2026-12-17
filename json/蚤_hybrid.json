@@ -1,0 +1,31 @@
+{
+  "id": "U+86A4",
+  "kanji": "蚤",
+  "on_readings_romaji": [
+    "sō"
+  ],
+  "kun_readings_romaji": [
+    "nomi"
+  ],
+  "meanings": [
+    "flea"
+  ],
+  "explanation": "The creature identified by 虫 in 蚤 is the flea, described in an early gloss by the two things that make it so readily known, its bite and its jump. 蚤 is the shortened form of a writing in which the upper part, 㕚, gives the sound.\n\nAn early contrast between 蚤 and 晏 means ‘early and late.’ Here 蚤 stands for 早 by sound. It could also do duty for 爪, ‘nail,’ in expressions concerned with cutting the nails.",
+  "sources": [
+    {
+      "title": "字通 · 蚤",
+      "url": "https://kotobank.jp/word/%E8%9A%A4-597354#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 588,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

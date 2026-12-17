@@ -18,5 +18,30 @@
     "to seal",
     "to block"
   ],
-  "explanation": "Shirakawa explains 閉 as a compound of the gate 門 and 才, with 才 understood not as “talent” but as a post-like landmark tree set up as a sign. Erected at a gateway, this post becomes a ritual barrier that wards off evil, sealing the threshold and marking the boundary between inside and outside. From this protective act arises the meanings “to shut in,” “to close,” and “to stop up” a door. In the compound 閉口, the sense is literally that of closing the mouth—falling silent—which in Japanese usage came to suggest being talked down or left speechless in surrender."
+  "explanation": "The 才 set between the two leaves of 門 is a timber raised as a marker. At a gateway it established a sacred prohibition, separating what lay inside from what was outside and barring the passage of harmful powers.\n\nThe action of 閉 can thus be seen from either side of the gate. It shuts out what must be kept away and shuts in what must be kept within. More generally the word means to close an opening, cut off communication or bring something to a close.",
+  "sources": [
+    {
+      "title": "字通 · 閉",
+      "url": "https://kotobank.jp/word/%E9%96%89-623769#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 閉 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24787575.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 630,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

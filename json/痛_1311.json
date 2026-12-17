@@ -16,5 +16,30 @@
     "ache",
     "severe"
   ],
-  "explanation": "痛 is a phono-semantic character. On the left, 疒 depicts a sick person lying on a bed, signaling illness; on the right, 甬 provides the sound. In ancient forms 甬 shows a bucket—hollow like a tube—so it came to suggest something passing straight through without congestion. Joined with the sickness sign, the graph evokes an illness in which sharp pain courses through the body. From this core sense arise the readings itai, itamu, and itameru and the meanings “to hurt” and “to ache.” By extension it also describes keenness or severity and even thoroughness, as heard in compounds such as 痛飲 tsuuin (drinking heavily), 痛快 tsuukai (exhilarating), 痛恨 tsuukon (bitter regret), 痛罵 tsuuba (scathing abuse), and 痛烈 tsuuretsu (fierce, severe)."
+  "explanation": "Under 疒, the figure of a sick person lying on a bed, is 甬. This sound element pictures a hollow, cylindrical vessel with a handle. Its open interior gives the sense of passage without obstruction found also in 通. In 痛 what passes through the body is a sudden, intense pain.\n\nThe word can name an ache or describe the suffering it brings. It passes as readily to the anguish of grief or keen regret. Sometimes the intensity alone remains. Before a verb 痛 can mean to do something thoroughly, with all one’s force.",
+  "sources": [
+    {
+      "title": "字通 · 痛",
+      "url": "https://kotobank.jp/word/%E7%97%9B-570394#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 痛 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20084135.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 531,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

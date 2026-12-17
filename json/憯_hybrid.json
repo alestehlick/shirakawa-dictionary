@@ -1,0 +1,34 @@
+{
+  "id": "U+61AF",
+  "kanji": "憯",
+  "on_readings_romaji": [
+    "san",
+    "sen"
+  ],
+  "kun_readings_romaji": [
+    "itamu",
+    "ureeru"
+  ],
+  "meanings": [
+    "anguish",
+    "grieve"
+  ],
+  "explanation": "The sound element 朁 shows pins set over 曰, a vessel containing the words of a prayer. This was a way of laying a curse on someone. 心 beside it places us with the person against whom the curse was directed. 憯 probably meant the anguish of suffering under it.\n\nThe word can describe deep sorrow or the sharpness of pain. It can also be used of the cruelty that inflicts the suffering. In the old songs 憯 sometimes serves instead as a particle with the force of ‘indeed’ or ‘then,’ particularly at a moment of danger.",
+  "sources": [
+    {
+      "title": "字通 · 憯",
+      "url": "https://kotobank.jp/word/%E3%81%95%E3%82%93%E3%81%9B%E3%82%93%E3%81%84%E3%81%9F%E3%82%80%E3%81%86%E3%82%8C%E3%81%88%E3%82%8B-2787079",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 542,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

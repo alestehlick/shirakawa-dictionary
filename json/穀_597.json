@@ -13,5 +13,30 @@
     "to bring up",
     "to live"
   ],
-  "explanation": "穀 is a phono-semantic character. In early forms, the element 殼 functions as the phonetic, pointing to the on-reading and sketching the husk left after threshing — an empty shell with scraps still clinging inside. With 禾, the grain plant, added, the whole graph presents cereal grains enclosed in their husks, and so came to mean cereals and grain in general. A related figure, 穆, shows the grain-bearing ear swelling and about to burst, reinforcing the image of ripening crops. Because cereals sustain human life, the character naturally extends to the senses of nourishing, rearing, and living."
+  "explanation": "The element 㱿 gives the sound of 穀. It preserves the action of threshing, beating the ripened grain until the husk releases its contents. What remains empty is the shell. In 穀 the sign for a cereal plant, 禾, is still inside it. The word names the grain itself, whatever the crop.\n\nAs the food on which people live, 穀 also becomes a verb. In one of the old songs it is the act of feeding the men and women of a community. In another, where life is set against death, it means simply ‘to live.’",
+  "sources": [
+    {
+      "title": "字通 · 穀",
+      "url": "https://kotobank.jp/word/%E7%A9%80-499031#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 穀 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/11327735.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 426,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

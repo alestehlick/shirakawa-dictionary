@@ -17,19 +17,20 @@
   "explanation": "The old 觸 combines 角, a horn, with 蜀. The sound sign shows a male animal, marked by the figure at its lower end. When two such beasts fight, their horns meet as each thrusts at the other.\n\nThat point of contact gives ‘touch’ or ‘strike against.’ It can be no more than feeling something with the hand. In ‘conflict with a rule’ (抵触), what is struck against is a boundary fixed by a law or agreement.",
   "sources": [
     {
-      "title": "常用字解 · 触 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/13808216.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 触",
       "url": "https://kotobank.jp/word/%E8%A7%A6-127509#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 触 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13808216.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -37,5 +38,12 @@
     "date": "2026-12-14",
     "csv_order": 245,
     "selection_order": 142
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 465,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

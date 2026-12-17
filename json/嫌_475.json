@@ -15,5 +15,30 @@
     "to dislike",
     "hate"
   ],
-  "explanation": "A phono-semantic graph with 兼 as its sound element, 嫌 draws its sense from the imagery behind 兼. The old form of 兼 shows two rice stalks (禾) grasped together, whereas 秉 depicts grasping a single stalk. Set against 兼’s two-at-once, the single stalk suggests something insufficient or not quite satisfactory. Characters built with 兼, such as 赚 and 歉, thus carry nuances of discontent or inadequacy. When that notion is applied to human relationships, it becomes 嫌: the feeling that someone or something does not measure up to one’s liking—hence, to dislike."
+  "explanation": "The sound sign 兼 shows a hand holding two stalks of grain together. Compare 秉, in which the hand holds a single stalk. The contrast may once have suggested a sense of insufficiency or dissatisfaction. That feeling is also present in the related words 慊 and 歉.\n\nIn 嫌 the dissatisfaction arises in relations between people. Someone displeases us, we feel ill at ease with them or come to dislike them. Where the feeling takes the form of distrust, 嫌 is suspicion, as in 嫌疑.",
+  "sources": [
+    {
+      "title": "字通 · 嫌",
+      "url": "https://kotobank.jp/word/%E5%AB%8C-436136#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 嫌 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10339805.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 635,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

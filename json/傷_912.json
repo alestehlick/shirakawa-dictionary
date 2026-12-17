@@ -16,22 +16,23 @@
     "to hurt",
     "to injure"
   ],
-  "explanation": "The right side of 傷 is 昜 with a cover over it. In 昜 a jade rests on a stand and sends its rays downward. The light was believed to strengthen a person's vital force. Putting a cover between the jade and the person blocks the light and interferes with the rite. That act of depriving someone of vital force is the harm at the heart of 傷.\n\nWith 亻 the harm is explicitly done to a person. The word comes to cover a wound and the act of inflicting one. The same graph can also express pain left by injury or grief, as in ‘grieve’ (悲傷).",
+  "explanation": "The whole right side of 傷 supplies the sound. Within it can still be seen 昜, a piece of jade on a stand, with rays streaming down from it. The light of the jade was believed to quicken the vital powers of a person taking part in the rite.\n\nA cover has been put over 昜. To cover the jade was to interrupt the rite and deprive that person of its sustaining power. The addition of 亻 makes explicit who suffers the injury.\n\n傷 can name the act of harming someone or the wound it leaves. The word reaches further into the experience of the injured person, to physical pain and to the hurt one feels in grief.",
   "sources": [
-    {
-      "title": "常用字解 · 傷 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/13594628.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
     {
       "title": "字通 · 傷",
       "url": "https://kotobank.jp/word/%E5%82%B7-473885#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 傷 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13594628.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -39,5 +40,12 @@
     "date": "2026-12-14",
     "csv_order": 25,
     "selection_order": 11
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 343,
+    "decision": "revised",
+    "evidence": "headword"
   }
 }

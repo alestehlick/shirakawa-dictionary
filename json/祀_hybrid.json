@@ -1,0 +1,35 @@
+{
+  "id": "U+7940",
+  "kanji": "祀",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "matsuru",
+    "matsuri",
+    "toshi"
+  ],
+  "meanings": [
+    "worship",
+    "rite",
+    "year"
+  ],
+  "explanation": "示 is the altar. The figure beside it in the oracle bones is 巳, a snake, which supplies the sound. 祀 belonged first to the worship of the powers inhabiting the land, the gods of woods and marshes, hills and valleys. In Japan the serpent gods called *Yato no kami* were likewise believed to rule the valleys.\n\nAlready under the Shang the word had come to include the worship of ancestors. The five observances of the ancestral cycle took a full year to run their course. Each time the cycle began again another 祀 had passed.\n\nThus an inscription can reckon time in 祀. The same word names a rite, the complete round of observances and the year measured by that round.",
+  "sources": [
+    {
+      "title": "字通 · 祀",
+      "url": "https://kotobank.jp/word/%E7%A5%80-515238#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 676,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

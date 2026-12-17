@@ -1,0 +1,34 @@
+{
+  "id": "U+8DAE",
+  "kanji": "趮",
+  "on_readings_romaji": [
+    "sō"
+  ],
+  "kun_readings_romaji": [
+    "hayai",
+    "awatadashii",
+    "sawagu"
+  ],
+  "meanings": [
+    "restless haste"
+  ],
+  "explanation": "The old writing 趮 places 走, running, beside 喿. The latter gives the sound and also conveys the clamour of many prayers. Its little enclosures are vessels holding the words of those prayers, hung in numbers from the branches of a tree.\n\nWith the sign for running, the agitation is in the movement of the person. 趮 is to hurry, to be in a bustle, unable to keep still. In 躁, the more familiar spelling, 足 takes the place of 走. Both can describe the restless haste in which a person acts before coming to rest.",
+  "sources": [
+    {
+      "title": "字通 · 躁",
+      "url": "https://kotobank.jp/word/%E8%BA%81-551748#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "The discussion of 趮 is under 躁."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 512,
+    "decision": "created",
+    "evidence": "variant"
+  }
+}

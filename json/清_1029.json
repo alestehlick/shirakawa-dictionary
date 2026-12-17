@@ -21,5 +21,38 @@
     "to clear",
     "clarity"
   ],
-  "explanation": "清 is a phono-semantic character. Its original form 淸 pairs the water element with 青, with 青 serving as the phonetic that signals the on reading sei. 青 names a blue‑green color once derived from cinnabar, a tone felt to be pure and tranquil. As the Shuowen says, the graph means “to become clear,” depicting water that has settled and turned limpid. From this image come senses such as water becoming clear (sumu), to clear or purify (kiyomeru), and, by extension, clarity and purity in a person or feeling—kiyoi, kiyoraka, akiraka."
+  "explanation": "The water at the left of 清 takes its character from 青, which supplies the sound. The blue pigment made with 丹 had a tone that suggested both purity and stillness. These qualities are brought together in water so clear that one can see through it.\n\nOf water, 清 means to be clear or to become clear as the cloudiness subsides. Applied to a person, the same word describes purity of character. It can also express the act of restoring that condition, of cleansing or purifying.",
+  "sources": [
+    {
+      "title": "字通 · 清",
+      "url": "https://kotobank.jp/word/%E6%B8%85-81292#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 清 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14323730.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    },
+    {
+      "title": "字通 · 青 (comparison)",
+      "url": "https://kotobank.jp/word/%E9%9D%92-192607#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 390,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

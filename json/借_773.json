@@ -13,5 +13,30 @@
     "loan",
     "debt"
   ],
-  "explanation": "Borrow is a phono-semantic character formed with the person element on the left and 昔 as its phonetic on the right, which supplies the on-reading shaku and ties it to the same series as 藉 (“to spread”). The Shuowen glosses it as “to borrow; to make use of,” with the key nuance of something provisional or temporary. In early usage it also appears adverbially in expressions like 借使 and 借如, meaning “if, suppose,” and the Book of Odes (Greater Odes, Yoku) employs 借 in this concessive sense. From the core idea of making temporary use grew the everyday meanings of borrowing and, by extension, the paired notion of lending and borrowing (貸借) of goods or money."
+  "explanation": "In 借 the person at the left is joined to 昔, which gives the sound. The old gloss is 假, to have the use of something for a time. What one borrows comes into one’s hands without becoming permanently one’s own. The same transaction can be described from the side of the person lending it.\n\nThe provisional character of the arrangement also enters thought. To grant a point for the moment, just to see what follows from it, is to suppose it. In 借使 the word introduces just such a supposition, ‘even if’ or ‘supposing that.’",
+  "sources": [
+    {
+      "title": "字通 · 借",
+      "url": "https://kotobank.jp/word/%E5%80%9F-524347#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 借 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12785819.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 615,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

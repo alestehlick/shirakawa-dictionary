@@ -1,0 +1,33 @@
+{
+  "id": "U+60B6",
+  "kanji": "悶",
+  "on_readings_romaji": [
+    "mon"
+  ],
+  "kun_readings_romaji": [
+    "modaeru",
+    "ureeru"
+  ],
+  "meanings": [
+    "distress",
+    "suffer"
+  ],
+  "explanation": "The heart, 心, is written within 門, which supplies the sound. The closest guide to the word is 懣, the distress of someone inwardly troubled. Both belong with 憤 in a group of words close in sound and in the feeling they express.\n\nIn 悶 a worry has knotted itself in the heart and gives the sufferer no ease. The word can describe the anxiety that persists within or the more violent distress in which a person writhes in anguish.",
+  "sources": [
+    {
+      "title": "字通 · 悶",
+      "url": "https://kotobank.jp/word/%E6%82%B6-647098#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 636,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

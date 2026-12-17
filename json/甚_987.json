@@ -15,5 +15,30 @@
     "extreme",
     "intense"
   ],
-  "explanation": "This character began as a pictograph of a kitchen hearth with a pot set upon it. From the image of food thoroughly cooked on the stove, it came to express degree—“very,” “intense,” “extreme.” Related graphs illuminate the scene: 斟 shows ladling out something well cooked with a dipper (斗), and 酌 depicts drawing drink from a cask; together they yield 斟酌, literally “ladling and measuring,” hence the idea of weighing things with careful consideration. When the fire element was added to 甚, a character for the stove itself was formed. From the savoring of a well-prepared meal, the sense broadened to enjoyment more generally, coloring words for pleasure—at times even erotic delight—and 湛 can also stand in this role, meaning to enjoy or to be deeply absorbed, alongside its basic sense “to sink.”"
+  "explanation": "The old form of 甚 shows a pot set over a portable hearth. In 斟 a dipper, 斗, is brought to it to ladle out what has been prepared. 甚 itself concerns the cooking, carried far enough for the contents of the pot to be thoroughly done.\n\nThis sense of thoroughness becomes a way of marking degree. 甚 can single out what is particularly intense or mean ‘very’ before a word of description. With 過, ‘go beyond,’ it becomes 過甚, excessive. Of the food in the pot that would mean overcooked.",
+  "sources": [
+    {
+      "title": "字通 · 甚",
+      "url": "https://kotobank.jp/word/%E7%94%9A-432849#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 甚 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14060255.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 480,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

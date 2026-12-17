@@ -1,0 +1,31 @@
+{
+  "id": "U+845A",
+  "kanji": "葚",
+  "on_readings_romaji": [
+    "jin"
+  ],
+  "kun_readings_romaji": [
+    "kuwanomi"
+  ],
+  "meanings": [
+    "mulberry fruit"
+  ],
+  "explanation": "The sign for a plant, 艸, is set over 甚, which gives the sound. 葚 is the fruit of the mulberry tree, 桑. The two occur together in 桑葚, the mulberry itself.\n\nDoves were said to grow intoxicated on the berries. One of the old songs addresses a dove and warns it away from the fruit, then turns in the same breath to a young woman and warns her against losing herself in love. The sweetness and the danger of the berry are felt together in that double address.",
+  "sources": [
+    {
+      "title": "字通 · 葚",
+      "url": "https://kotobank.jp/word/%E3%81%98%E3%82%93%E3%81%8F%E3%82%8F%E3%81%AE%E3%81%BF-2788068",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 650,
+    "decision": "created",
+    "evidence": "headword"
+  }
+}

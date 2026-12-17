@@ -12,5 +12,30 @@
     "figure",
     "appearance"
   ],
-  "explanation": "Shirakawa sees 姿 as a phono-semantic character: 女, “woman,” gives the sense, while 次 serves as the phonetic and in its oldest form depicts a person with mouth agape in lament. This value is echoed in 咨, which combines 次 with a 口 component used in ritual graphs for a receptacle that holds written prayers, and thus signifies chanting, lament, and complaint addressed to the gods. Against this background, 姿 originally evoked the figure of a grieving woman—the posture and bearing shaped by lamentation—then broadened to mean one’s outward figure or pose, as in 姿態, the artful posture or allure."
+  "explanation": "The sound sign 次 shows a person with the mouth open in lamentation. In the related 咨 a vessel with the words of a prayer is added. The lament has become an appeal addressed to a god.\n\nIn 姿 the added sign is 女. The grieving woman is seen as she makes that appeal. What the word singles out is the attitude of her whole figure, the outward bearing in which feeling is visible. It came to describe a person’s appearance and the distinctive grace or character of a posture.",
+  "sources": [
+    {
+      "title": "字通 · 姿",
+      "url": "https://kotobank.jp/word/%E5%A7%BF-515242#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 姿 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12336012.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 621,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

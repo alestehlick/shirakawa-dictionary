@@ -14,5 +14,30 @@
     "jewel",
     "bead"
   ],
-  "explanation": "A phono-semantic graph built from the jade element, indicating a precious stone, and 朱 as the phonetic. The 朱 component provides the reading shu and also suggests roundness and the vivid glow of vermilion, pointing to a lustrous, rounded stone. In origin it named a kind of jade and, by extension, came to signify a fine jewel—hence senses such as gem, pearl, and precious bead."
+  "explanation": "玉, written 王 at the left, places 珠 among precious stones. 朱 gives the sound and carries an association with roundness as well as with the colour vermilion. The earliest sense was probably a rounded jewel, a class of objects to which the pearl belongs.\n\nA pearl, 真珠, was thought to embody the essence of *yin*. An old account even speaks of using pearls to ward off fire. More generally the word 珠 can pick out the beauty of a small, perfectly rounded thing.",
+  "sources": [
+    {
+      "title": "字通 · 珠",
+      "url": "https://kotobank.jp/word/%E7%8F%A0-526053#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 珠 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12902796.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 599,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

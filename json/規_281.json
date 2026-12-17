@@ -11,5 +11,30 @@
     "regulation",
     "compass"
   ],
-  "explanation": "This character combines 夫 and 見, but here 夫 does not mean “husband.” In early forms it pictured a bunmawashi, a compass used to scribe circles, so 規 originally named the compass itself. Paired with 矩, the carpenter’s square for straight lines and right angles, the two tools form 規矩, the instruments that set the rule, hence the senses of rule and regulation. The graph 肅 (粛) similarly shows a brush with the compass, evoking an outline drawn by compass and then completed with brushwork. From the practice of laying out a circle with a compass came extended senses such as judging, measuring, and planning. Later, 定規 came to denote the straightedge or square, while 規 was first the implement for circles."
+  "explanation": "The part of 規 now written 夫 originally pictured a pair of compasses. Beside 見 is the instrument by which one draws a circle and can judge its roundness. 規 was a name for the compasses themselves.\n\nThe instrument gives a way of testing a shape and a model to follow in making it. This is how 規 comes to express a measure, a standard or a rule. Applied to conduct, it can also be a verb, to correct someone by recalling them to the standard.",
+  "sources": [
+    {
+      "title": "字通 · 規",
+      "url": "https://kotobank.jp/word/%E8%A6%8F-471999#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 規 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8760369.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 546,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

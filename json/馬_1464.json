@@ -13,5 +13,30 @@
   "meanings": [
     "horse"
   ],
-  "explanation": "This character is a straightforward pictograph of a horse, drawn with its distinctive mane to make the animal unmistakable. From its earliest forms, it simply names the horse. In the vast reaches of ancient China, horses were indispensable for transport, and carriages appeared early; they were later harnessed as war chariots. The carriage-and-horse pits found in Shang royal tombs, where horses and vehicles were interred together, testify to the animal’s central place in life, ritual, and power."
+  "explanation": "The mane makes the horse unmistakable in the oracle bones and bronzes. The old drawing gives the animal in profile, with the hair standing out along the neck. The familiar 馬 retains the outline in a much more regular arrangement of strokes.\n\nAn unusually large family of characters grew up around 馬. Dealings with the peoples of the northwest and the administration of the horse herds probably called for increasingly fine distinctions. In such words as 駒, a young horse, the whole figure of 馬 serves to identify the animal being described.",
+  "sources": [
+    {
+      "title": "字通 · 馬",
+      "url": "https://kotobank.jp/word/%E9%A6%AC-441289#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 馬 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22792321.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 526,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

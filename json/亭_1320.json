@@ -18,5 +18,30 @@
     "watchtower",
     "arbor"
   ],
-  "explanation": "Originally a pictograph of a tall building with an arched gateway, sometimes drawn with a lookout set on the roof, 亭 named a structure that combined lodging with a watch post. In the Han period, such 亭 were installed at fixed intervals of ten li as official waystations, which is why the character came to mean a posting or relay station, an inn, or a watchtower. In later usage it also referred to the simple roofed garden pavilion or arbor where people rest and take in the view."
+  "explanation": "The old drawing of 亭 shows a tall building with an arched entrance. It served two purposes. A traveller could lodge there, and from its height a watch could be kept over the surrounding country.\n\nThe word thus came to name a stopping place on a route or the lodging provided there. It could equally well designate a lookout. The lighter building familiar as a pavilion or a garden shelter is a later use of the name.",
+  "sources": [
+    {
+      "title": "字通 · 亭",
+      "url": "https://kotobank.jp/word/%E4%BA%AD",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 亭 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20296070.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 604,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

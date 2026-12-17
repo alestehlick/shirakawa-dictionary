@@ -13,5 +13,30 @@
     "kind",
     "cordial"
   ],
-  "explanation": "This character combines 厂, the roofline of a mausoleum where ancestral spirits are venerated, with 旱, here depicting perfumed wine set out as a ritual offering. Together they portray presenting offerings in the ancestral hall and reverently honoring the departed with great care. From this core sense of devoted attentiveness arose meanings of kindness, consideration, and courteous warmth toward others. Only later did the graph extend to the concrete notion of physical thickness, as in the thickness of a solid in contrast to thinness."
+  "explanation": "The sheltering stroke 厂 in 厚 is the roof of an ancestral temple. Beneath it 㫗 shows the presentation of fragrant sacrificial wine. The word describes the ample provision made for the ancestors, the care with which they were honoured.\n\nThat fullness can be felt in what is given and in the disposition of the giver. A favour may be generous, a welcome warm, the regard shown to a person deep. 厚 also describes physical depth or thickness. An old image of it is the depth of the earth, sufficient to bear all the things that rest upon it.",
+  "sources": [
+    {
+      "title": "字通 · 厚",
+      "url": "https://kotobank.jp/word/%E5%8E%9A-493827#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 厚 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10977492.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 376,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

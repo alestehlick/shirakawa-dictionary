@@ -14,5 +14,30 @@
     "victory",
     "to excel"
   ],
-  "explanation": "A phono-semantic graph: the phonetic element 朕 belongs to a group of characters that depict goods set in a tray or boat-like dish and presented with both hands—hence their shared sense of formal offering, as seen in 賸 (presenting shell money), 媵 (a woman accompanying a bride), and 謄 (a duplicate document). The 力 component is the form of a plow. Together they portray placing the offered items upon the plow in a rite to pray for a rich harvest; from this image of securing a favorable outcome arose the meanings ‘to prevail,’ ‘to be superior,’ and ‘to win.’"
+  "explanation": "The upper element of 勝, 朕, supplies the sound. In its old form two hands lift a dish with something in it to present to another. The part now written 月 was the dish. Below it 力 represents a plough.\n\nThe offering was probably set beside the plough when the prospects for the growing season were being divined. What the worshippers sought was a favourable response, the prospect of a good harvest. A result that accorded with the will of the god was 勝.\n\nThe word can express being equal to a task or excelling in it. When the outcome is decided between two parties, the favourable result on one side is victory, 勝, and on the other defeat, 敗.",
+  "sources": [
+    {
+      "title": "字通 · 勝",
+      "url": "https://kotobank.jp/word/%E5%8B%9D-530344#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 勝 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13557457.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 514,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

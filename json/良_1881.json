@@ -14,5 +14,30 @@
     "genuine",
     "sincere"
   ],
-  "explanation": "This character began as a pictograph of a grain-handling implement: a long sack or box for measuring grain, shown with a mouth for pouring at the top and an outlet below. It corresponds to a winnowing device known as the “wind box that leaves the kernels,” which drives air through harvested grain so the chaff is blown away and only the true seed remains. Because the tool separates the bad from the good, the graph came to mean “good,” and by extension what is genuine and sincere."
+  "explanation": "The old drawing of 良 shows a long bag with an opening at either end. Grain was put through it to be sorted and measured. As the husks were separated from the grain, one could see how much was fit for food. The figure in 量, ‘measure,’ has a similar opening, and the two words are close in sound.\n\nThe judgment made in sorting the grain is the familiar meaning of 良. It is the good part of what has been examined, the part worth keeping. Bronze inscriptions praise fine horses, fine metal and worthy ministers with this same word. In a person the quality we prize may be sincerity, and 良 can mean ‘true’ or ‘sincere.’",
+  "sources": [
+    {
+      "title": "字通 · 良",
+      "url": "https://kotobank.jp/word/%E8%89%AF-659018#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 良 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/28194276.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 450,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

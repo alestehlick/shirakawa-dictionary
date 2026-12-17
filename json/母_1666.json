@@ -18,19 +18,20 @@
   "explanation": "母 takes the old outline of 女 and marks the two breasts at the chest. The added marks identify the figure as a mother. The word also served as a respectful form of address for women. In bronze inscriptions it can follow a woman's name, much as 父 can follow a man's.\n\nThe uses for an older woman or a wet nurse retain that association. In compounds such as ‘mother tongue’ (母語), 母 identifies the source from which a person first receives something.",
   "sources": [
     {
-      "title": "常用字解 · 母 (opening quotation)",
-      "url": "https://gaus.livedoor.biz/archives/25020676.html",
-      "work": "常用字解",
-      "author": "白川静",
-      "accessed": "2026-12-14"
-    },
-    {
       "title": "字通 · 母",
       "url": "https://kotobank.jp/word/%E6%AF%8D-115871#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "publisher": "Heibonsha / Kotobank",
-      "accessed": "2026-11-08"
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 母 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25020676.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
     }
   ],
   "editorial_revision": {
@@ -38,5 +39,12 @@
     "date": "2026-12-14",
     "csv_order": 27,
     "selection_order": 12
+  },
+  "editorial_audit": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 616,
+    "decision": "retained",
+    "evidence": "headword"
   }
 }

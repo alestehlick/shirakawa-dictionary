@@ -1,0 +1,52 @@
+{
+  "id": "U+7085",
+  "kanji": "炅",
+  "on_readings_romaji": [],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "日 and 火 (component study)"
+  ],
+  "explanation": "In 炅 the sun stands above a flame. 日 draws the sun, with a small mark inside its outline to indicate the body of the sun itself. The strokes of 火 below it draw the upward movement of a flame.\n\nCompare 晃, ‘the brilliance of sunlight.’ Both characters have 日 at the top. Below it, 晃 has the whole character 光, ‘light.’ In 炅 one sees only the flame. The comparison helps in recognizing the form of 炅. Its earliest use remains uncertain.",
+  "sources": [
+    {
+      "title": "字通 · 日 (comparison)",
+      "url": "https://kotobank.jp/word/%E6%97%A5-109713#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "Comparison of forms only. No separate article by Shirakawa on 炅 could be verified."
+    },
+    {
+      "title": "字通 · 火 (comparison)",
+      "url": "https://kotobank.jp/word/%E7%81%AB-118747#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 晃 (comparison)",
+      "url": "https://kotobank.jp/word/%E6%99%83-493847#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 光 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%85%89-119206#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 520,
+    "decision": "created",
+    "evidence": "comparison only"
+  }
+}

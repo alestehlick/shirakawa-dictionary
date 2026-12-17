@@ -16,5 +16,30 @@
     "utmost",
     "extreme"
   ],
-  "explanation": "In the ancient forms, 至 depicts an inverted arrow coming to rest at a marked spot on the ground. Because the arrow was treated as a sacred implement, people would shoot it to select an auspicious patch of earth, and the place where it landed was chosen for important buildings—hence 至 appears as an element in characters like 室 and 臺. From the image of the arrow reaching the limit of its flight, the character means “to arrive, to reach,” and by extension “the utmost, the extreme,” yielding adverbial senses such as kiwamete and hanahada, “extremely, very.”"
+  "explanation": "The arrow in 至 points downwards. The line below it is the ground at the very point where the arrow has come to rest. 至 expresses arrival, the reaching of a destination. In 致 a person follows to the spot marked by the arrow.\n\nThe point reached can be the limit of what is possible. The two solstices, 夏至 and 冬至, mark the extremes of the year, when the day is longest and shortest. In describing a quality, 至 can likewise mean that it has reached its utmost degree.",
+  "sources": [
+    {
+      "title": "字通 · 至",
+      "url": "https://kotobank.jp/word/%E8%87%B3-515202#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 至 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12258224.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 456,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

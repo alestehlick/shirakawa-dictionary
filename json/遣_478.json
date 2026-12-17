@@ -16,5 +16,38 @@
     "to use",
     "to spend"
   ],
-  "explanation": "A phono-semantic graph: the movement radical 辵 provides the idea of going, while the right-hand element acts as the phonetic, giving the on-reading ken and depicting a sacred meat offering borne in both hands. In early military ritual, troops departing for the front held a victory rite at the army shrine and set out carrying a large piece of consecrated meat into which their guardian spirit was believed to have been transferred. A sacred post was erected before this offering when the force marched or encamped, and when the army divided, the meat was ritually cut and apportioned by the commander. Against this ritual background, 遣 first meant to send out or dispatch an army. The sense later broadened to sending in general, and further extended to presenting something or even casting it away. In Japanese it also developed the everyday sense “to use, spend,” as heard in expressions like ki o tsukau, kane o tsukau, and kozukai."
+  "explanation": "In 𠳋 two hands carry a great portion of sacrificial meat, 𠂤. Before an army set out, an offering was made at its shrine to pray for victory. The protecting spirit of the army was believed to have passed into the meat, which the men carried with them.\n\nWhen a detachment was sent off on its own, the offering too was divided. Each part of the army went its way with a share of the meat. This is the occasion pictured in 遣. To 𠳋, which also gives the sound, is added 辶, the sign of going. In 帰 the offering comes home to the ancestors.\n\n遣 thus means to send a body of men on its way. One may also dispatch a messenger, send a gift or give someone a task to perform.",
+  "sources": [
+    {
+      "title": "字通 · 遣",
+      "url": "https://kotobank.jp/word/%E9%81%A3-491308#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 遣 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10347729.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    },
+    {
+      "title": "字通 · 帰 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%B8%B0-471990#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 627,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

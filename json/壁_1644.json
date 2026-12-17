@@ -13,5 +13,30 @@
     "fence",
     "cliff"
   ],
-  "explanation": "A phono-semantic character: the element 辟 provides the on reading heki and originally referred to a punitive cutting of the waist, performed with 辛, depicted as a small crooked knife with a handle. Classical lexica already gloss it as 垣, a wall or fence, and its sense encompasses the wall of a house (kabe) and, by extension, a sheer rock face, as in zeppeki, a precipice that rises like a wall."
+  "explanation": "Earth, 土, is the material of the wall. 辟 above it supplies the sound and carries an association with the side or flank of something, as in 僻. 壁 is used of an earthen boundary wall as well as of the plastered wall at the side of a room.\n\nThe scale can change considerably. A wall protecting a city is a 壁, and so is the face of a cliff where the rock rises straight up like a wall.",
+  "sources": [
+    {
+      "title": "字通 · 壁",
+      "url": "https://kotobank.jp/word/%E5%A3%81-46364#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 壁 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24813408.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 677,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

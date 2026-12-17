@@ -16,5 +16,30 @@
     "meager",
     "humble self (of a ruler)"
   ],
-  "explanation": "This graph combines the shrine roof 宀 with a human figure 人 and the head 頁. It pictures a mourner seen in profile within an ancestral mausoleum, a ritual headband tied around the head, paying respects to the departed—some old forms even show tears flowing. From this image it came to mean a widow; the Book of Rites glosses 寡 as “old and without a husband.” Together with 鰥 (widower), 孤 (orphan), and 独 (the aged without children), it designated those bereft and thus in need of care. Because a widow was thought of as “one with little fortune,” the sense broadened to “few, scant,” and by extension “weak, small.” In classical usage rulers styled themselves modestly as 寡人, “my poor self.” The on reading ka stands close in feel to the ko of 孤, and the character also carries overtones of solitude."
+  "explanation": "Beneath 宀, the roof of the ancestral temple, a mourner is shown in profile. 頁 draws attention to the head with its mourning headdress. The figure looks up in lamentation before the spirits of the ancestors. 寡 is the woman who has lost her husband, the widow.\n\nA bereaved heir on succeeding to the throne could speak of himself as 孤 or 寡. The expression 寡人 continued in use as a humble way for a ruler to refer to himself, understood as ‘a man of little virtue.’ In this sense of having little of something, 寡 comes to mean scanty or few, the opposite of 多.",
+  "sources": [
+    {
+      "title": "字通 · 寡",
+      "url": "https://kotobank.jp/word/%E5%AF%A1-456276#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 寡 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/6274213.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 424,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

@@ -13,16 +13,33 @@
     "to sniff",
     "to give off an odour"
   ],
-  "explanation": "Shirakawa treats 嗅 as an abbreviation of a fuller graph combining 鼻, nose, with 臭, odour. That fuller formation joins the organ to what it approaches and perceives. The older explanation describes bringing the nose toward a smell; 臭 also participates in the sound.\n\nThe modern 口 form therefore needs comparison with its fuller predecessor before its formation becomes clear. Its principal use is verbal: to smell or sniff, with an additional lexical sense of being odorous.\n\nShirakawa relates it to words for odour and putrefaction. He also questions a famous Analects occurrence apparently describing a bird sniffing before flight, proposing a textual confusion with a word for spreading the wings. That passage should not be used uncritically as evidence for an unusual original meaning of 嗅.",
+  "explanation": "The full writing 齅 brings 鼻, the nose, up against 臭, the odour it perceives. 臭 also gives the sound. The old definition is precise about the movement. One brings the nose towards the source of a smell.\n\nIn the shorter 嗅 only 口 remains on the left. The action is still that of the nose, to sniff at something or take in its scent. The capacity to perceive odours in this way is 嗅覚, the sense of smell.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 嗅",
-      "url": "https://kotobank.jp/word/%E5%97%85-476567#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 嗅",
+      "url": "https://kotobank.jp/word/%E5%97%85-476567",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 臭 (comparison)",
+      "url": "https://kotobank.jp/word/%E8%87%AD-526131#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 1863,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 643,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

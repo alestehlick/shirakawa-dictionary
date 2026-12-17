@@ -14,5 +14,30 @@
     "to strike",
     "to hit"
   ],
-  "explanation": "打 is a phono-semantic character built from the hand element and 丁. 丁 originally depicts the flat head of a nail and here serves as the phonetic, while the whole graph evokes the act of driving a nail, giving the core sense “to strike, to hit.” The sound value of 丁 (tei), likened to the sharp ding of a blow on a nail head, suits this image. Later, 打 came to stand before verbs: from the Edo period in Sino-Japanese compounds such as 打聴 and 打睡 as a light prefixed element, and in classical Japanese as uchi- in forms like 打ち興ずる and うち見る, where it intensifies the following verb or simply smooths the rhythm of the phrase."
+  "explanation": "丁 is the head of a nail. In 打 it gives the sound, while the hand at the left brings the picture into action. The stroke that drives the nail in gives the word its ordinary sense of striking or beating.\n\nIn Japanese *utsu* can describe a range of actions that call for a distinct application of force. One can even speak of striking a field, 田を打つ, in the sense of working the soil. Before another verb 打 can simply lend force to the action.",
+  "sources": [
+    {
+      "title": "字通 · 打",
+      "url": "https://kotobank.jp/word/%E6%89%93-556048#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 打 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15486024.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 593,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

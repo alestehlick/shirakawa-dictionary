@@ -14,5 +14,30 @@
     "to lodge",
     "to anchor"
   ],
-  "explanation": "This is a phonetic-semantic character: the water element points to a watery setting, while 白 acts as the phonetic, yielding the on reading haku. Early dictionaries gloss it as shallow water, and later as the calm stretch where a ship halts—an anchorage suitable for dropping anchor (as in teihaku, anchoring). From that scene grows its uses: to stop for the night, to lodge, to remain. It also appears in literary phrases such as 泊然 (hakuzen), evoking a mind tranquil and unruffled like still water."
+  "explanation": "Water stands at the left of 泊 and 白 gives the sound. An early gloss describes shallow water, another the act of bringing a boat to rest. The two meet in a stretch of quiet water by the shore, sheltered enough for a boat to lie at anchor.\n\n泊 can name the mooring place as well as the act of stopping there. A traveller too breaks a journey and stays for the night. The stillness of the water survives in another use of the word, for a quiet, untroubled state of mind.",
+  "sources": [
+    {
+      "title": "字通 · 泊",
+      "url": "https://kotobank.jp/word/%E6%B3%8A-105801#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 泊 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23125952.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 378,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

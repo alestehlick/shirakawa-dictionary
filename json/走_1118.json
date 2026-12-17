@@ -12,5 +12,30 @@
     "to run",
     "to hasten"
   ],
-  "explanation": "A pictograph of running: the upper element sketches a human figure with one arm raised, the other lowered, the body leaning forward in a runner’s posture, while the lower element 止 shows footprints or steps, emphasizing forward motion. Hence the basic sense is to run. From this base, 奔 was formed by combining the same figure with multiple 止 to express even swifter running, giving compounds like 奔走, ‘to run about busily,’ a term used in ritual contexts for the rapid movements required during worship, as in the Sacrificial Odes of the Book of Odes: ‘Grandly they hurried about in the temple.’"
+  "explanation": "In the early figure of 走 the whole body is in motion. The arms swing out on either side as the person runs. To this figure, which resembles 夭, a footprint, 止, was added below to bring out the forward movement.\n\nThe word can draw attention to either end of the course. With a destination in view it is to hurry towards it. From the place one has left it is to run away or flee. A person sent running on another’s business could also be called a 走, a messenger.",
+  "sources": [
+    {
+      "title": "字通 · 走",
+      "url": "https://kotobank.jp/word/%E8%B5%B0-551691#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 走 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15054761.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 524,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

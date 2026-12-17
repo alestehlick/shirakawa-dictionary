@@ -1,0 +1,34 @@
+{
+  "id": "U+81C8",
+  "kanji": "臈",
+  "on_readings_romaji": [
+    "rō"
+  ],
+  "kun_readings_romaji": [
+    "matsuri",
+    "kure"
+  ],
+  "meanings": [
+    "year-end rite",
+    "seniority"
+  ],
+  "explanation": "臈 is a variant of 臘, the name of the great sacrifice held after the winter solstice to see out the year. Many gods were welcomed and worshipped together. The festival marked the turning of the season, and its name came to stand for the close of the year.\n\nIn Japan a monk’s seniority was reckoned by the number of summer retreats completed after ordination. Each retreat of ninety days counted towards his 法臈. Here the annual observance was a measure of standing.\n\nThis way of speaking of rank passed into lay society. 上臈, *jōrō*, could designate a lady of high standing at court.",
+  "sources": [
+    {
+      "title": "字通 · 臘",
+      "url": "https://kotobank.jp/word/%E8%87%98-662440#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "The discussion of 臈 is under 臘."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 533,
+    "decision": "created",
+    "evidence": "variant"
+  }
+}

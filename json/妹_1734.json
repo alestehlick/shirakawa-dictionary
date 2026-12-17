@@ -11,5 +11,30 @@
   "meanings": [
     "younger sister"
   ],
-  "explanation": "妹 is a phonetic–semantic character: 女 (woman) supplies the meaning field, while 未 contributes the sound, yielding the on-yomi mai. The Shuowen glosses it as “female younger brother,” that is, a younger sister, and sets it in contrast to 姉, “female elder brother,” for an elder sister. The graph was also borrowed to write 昧 (“dark”), a usage visible in bronze inscriptions where 妹辰 stands for the dim light of dawn."
+  "explanation": "The older language defines 妹 and 姉 by a precise parallel. What 弟, the younger brother, is among sons, 妹 is among daughters. What 兄 is among sons, 姉 is among daughters. 女 marks the relationship on the female side and 未 supplies the sound of 妹.\n\nThe word could also be applied to a young woman, a bride or a wife. A quite separate use occurs on the bronzes. In 妹辰, the dim hour before dawn, 妹 stands by sound for 昧, ‘dark.’",
+  "sources": [
+    {
+      "title": "字通 · 妹",
+      "url": "https://kotobank.jp/word/%E5%A6%B9-436053#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 妹 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25821182.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 617,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

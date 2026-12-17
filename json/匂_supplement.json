@@ -11,16 +11,25 @@
     "to smell",
     "nioi"
   ],
-  "explanation": "Shirakawa identifies 匂 as a Japanese-created character. He proposes that it arose by abbreviating a variant writing of 韻 and confusing the resulting simple shape with another existing graph. An older Japanese dictionary records two such simple forms with nio(u) among their readings.\n\nHe compares earlier explanations by Ogyū Sorai and Fujitani Nariakira, who proposed different miswritings, including a cursive form connected with fragrance. Shirakawa prefers the abbreviation from the 韻 variant.\n\nThe entry therefore concerns the development of a Japanese written form and competing explanations of its shape. It does not supply an ancient Chinese pictograph of fragrance enclosed in something. The familiar smell and fragrance use should be understood against that Japanese orthographic history.",
+  "explanation": "The Japanese word *niou*, ‘give off a scent,’ is older than the settled spelling 匂. An early Japanese dictionary gives the word under two closely resembling forms. One of them also has the reading *kaoru*, ‘be fragrant.’\n\n匂 probably arose in the course of shortening a variant of 韻. The abbreviated writing seems to have been confused with another simple sign of very similar shape. This is a Japanese history of spelling. It explains how a word for scent came to be written with these few strokes.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 匂",
-      "url": "https://kotobank.jp/word/%E5%8C%82-2070700#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "title": "字通 · 匂",
+      "url": "https://kotobank.jp/word/%E5%8C%82-2070700",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 2129,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 529,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }

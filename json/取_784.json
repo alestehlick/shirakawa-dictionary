@@ -16,5 +16,30 @@
     "to rob",
     "to marry (a wife)"
   ],
-  "explanation": "取 combines the ear (耳) with a hand (又), picturing the ancient battlefield custom of cutting off a slain enemy’s left ear as proof of the kill and bringing it back to be counted for military merit. From this concrete act of taking an ear, the character broadened to the general sense “to take,” further shading into “to seize, to rob,” and even “to take a wife.” Related graphs preserve this background: there are characters that explicitly mean “to cut off the ear” and “to cut off the head,” while 最 shows the sense of covering over a heap when many ears have been gathered, and 撮 depicts pinching and taking with the fingers; even 聚 likely began with the idea of collecting severed ears."
+  "explanation": "The two parts of 取 are 耳, an ear, and 又, a hand. A warrior took the left ear of a fallen enemy as evidence of his achievement. On the army’s return the ears were presented and counted, and credit was assigned accordingly.\n\nThe particular object taken soon ceased to matter. 取 could express capturing something, seizing it from another or simply taking it into one’s possession. The older expression for taking a wife also used 取. That use acquired its own spelling when 女 was added to form 娶.",
+  "sources": [
+    {
+      "title": "字通 · 取",
+      "url": "https://kotobank.jp/word/%E5%8F%96-76660#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 取 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12864998.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-16",
+      "scope": "Only the quotation explicitly attributed to 白川静."
+    }
+  ],
+  "editorial_revision": {
+    "batch": "mawangdui-inuyasha-0330-0700",
+    "date": "2026-12-16",
+    "order": 384,
+    "decision": "revised",
+    "evidence": "headword"
+  }
 }
