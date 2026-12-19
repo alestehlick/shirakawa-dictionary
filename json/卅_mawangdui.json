@@ -1,0 +1,36 @@
+{
+  "id": "U+5345",
+  "kanji": "卅",
+  "on_readings_romaji": [
+    "sō"
+  ],
+  "kun_readings_romaji": [
+    "miso"
+  ],
+  "meanings": [
+    "thirty"
+  ],
+  "explanation": "Three signs for ten, 十, share a single horizontal stroke. The result can be read at a glance as three tens. The joined form occurs already on oracle bones and bronzes.\n\nShirakawa notes it in another silk work from Mawangdui, the letters and speeches of the Warring States strategists. In chapter 11 here, the thirty things being counted are the spokes of a wheel.",
+  "sources": [
+    {
+      "title": "字通 · 卅",
+      "url": "https://kotobank.jp/word/%E5%8D%85-2788506",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 72,
+    "occurrences": 1,
+    "chapters": [
+      11
+    ]
+  }
+}

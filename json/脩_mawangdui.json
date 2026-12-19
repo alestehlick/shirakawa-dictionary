@@ -1,0 +1,40 @@
+{
+  "id": "U+8129",
+  "kanji": "脩",
+  "on_readings_romaji": [
+    "shū"
+  ],
+  "kun_readings_romaji": [
+    "hojishi",
+    "nagai",
+    "osameru"
+  ],
+  "meanings": [
+    "strips of dried meat",
+    "set in order"
+  ],
+  "explanation": "In the purification rite pictured by 攸, branches were gathered into a bundle for washing the body. Shirakawa sees a likeness between those branches and the long, even strips of dried meat 肉 bound together as a ceremonial gift. The gift was called 束脩. The length of the strips accounts for the sense ‘long’.\n\nThe same rite lies behind 修, the state of having been cleansed. 脩 and 修 often exchange places. In 脩除 in chapter 10 it is this sense of cleansing that belongs with the question of a blemish.",
+  "sources": [
+    {
+      "title": "字通 · 脩",
+      "url": "https://kotobank.jp/word/%E8%84%A9-526157#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 19,
+    "occurrences": 6,
+    "chapters": [
+      54,
+      10
+    ]
+  }
+}

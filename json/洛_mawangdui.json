@@ -1,0 +1,40 @@
+{
+  "id": "U+6D1B",
+  "kanji": "洛",
+  "on_readings_romaji": [
+    "raku"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "Luo River",
+    "capital"
+  ],
+  "explanation": "Water 氵 marks a river name. 各 supplies the sound heard also in 絡 and 烙. Shirakawa distinguishes the river of early inscriptions in Shaanxi from the history of the spelling used for Luoyang. His examples include a bronze account of a campaign north of the river.\n\n洛 later served as a short name for Luoyang and hence for a capital. The 甘洛 of chapter 32 belongs with the comparison to sweet dew, 甘露, in the received wording.",
+  "sources": [
+    {
+      "title": "字通 · 洛",
+      "url": "https://kotobank.jp/word/%E6%B4%9B-655827#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "Notes on chapter 32",
+      "url": "https://irlib.pccu.edu.tw/retrieve/58136/gsweb.pdf#page=51",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 121,
+    "occurrences": 1,
+    "chapters": [
+      32
+    ]
+  }
+}

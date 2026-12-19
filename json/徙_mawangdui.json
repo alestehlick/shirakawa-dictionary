@@ -1,0 +1,36 @@
+{
+  "id": "U+5F99",
+  "kanji": "徙",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "utsuru"
+  ],
+  "meanings": [
+    "move to another place"
+  ],
+  "explanation": "The component 止 was originally the mark of a foot. It supplies the sound in 徙, where the other strokes also belong to the writing of a journey on foot. Shirakawa places the word among early expressions for advancing a step.\n\nIn chapter 80 徙 is the move from one place of settlement to another. A ruler may also move a population. Once the point of departure and the destination drop from view, what remains is a change of condition.",
+  "sources": [
+    {
+      "title": "字通 · 徙",
+      "url": "https://kotobank.jp/word/%E5%BE%99-2787209",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 50,
+    "occurrences": 1,
+    "chapters": [
+      80
+    ]
+  }
+}

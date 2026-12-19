@@ -1,0 +1,40 @@
+{
+  "id": "U+4FFE",
+  "kanji": "俾",
+  "on_readings_romaji": [
+    "hi",
+    "hei"
+  ],
+  "kun_readings_romaji": [
+    "shimobe",
+    "shitagau",
+    "seshimu"
+  ],
+  "meanings": [
+    "cause someone to",
+    "attendant"
+  ],
+  "explanation": "A person 亻 stands beside 卑. Shirakawa finds in this phonetic both subordinate rank and the act of setting someone to a task. Bronze inscriptions already use 卑 by itself when someone is made to act.\n\nThe relation can be named from either end. 俾 may be the attendant who obeys, or it can be the verb by which one person gets another to do something. In chapter 32 A’s 俾 and B’s 卑 introduce a comparison, a use best considered separately.",
+  "sources": [
+    {
+      "title": "字通 · 俾",
+      "url": "https://kotobank.jp/word/%E4%BF%BE-2789906",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 122,
+    "occurrences": 1,
+    "chapters": [
+      32
+    ]
+  }
+}

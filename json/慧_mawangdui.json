@@ -1,0 +1,38 @@
+{
+  "id": "U+6167",
+  "kanji": "慧",
+  "on_readings_romaji": [
+    "kei",
+    "e"
+  ],
+  "kun_readings_romaji": [
+    "satoi",
+    "kashikoi"
+  ],
+  "meanings": [
+    "quick discernment"
+  ],
+  "explanation": "The heart 心 is paired with 彗. Besides supplying the sound, 彗 suggests to Shirakawa a faint gleam of starlight, familiar in 彗星, a comet. 慧 is the quickness with which a mind sees what is there.\n\nSuch quickness may be admired or distrusted. The Analects speaks of someone fond of displaying 小慧, the little cleverness by which a person tries to impress others.",
+  "sources": [
+    {
+      "title": "字通 · 慧",
+      "url": "https://kotobank.jp/word/%E6%85%A7-488102#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 90,
+    "occurrences": 1,
+    "chapters": [
+      18
+    ]
+  }
+}

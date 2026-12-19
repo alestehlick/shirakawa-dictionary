@@ -1,0 +1,45 @@
+{
+  "id": "U+516A",
+  "kanji": "兪",
+  "on_readings_romaji": [
+    "yu",
+    "shu"
+  ],
+  "kun_readings_romaji": [
+    "ieru",
+    "shikari"
+  ],
+  "meanings": [
+    "heal",
+    "assent"
+  ],
+  "explanation": "In 兪, also written 俞, the vessel 舟 is a basin and 余 a surgical blade. In the bronze forms Shirakawa sees fluid being drawn off through an incision and collected in the basin. Once the pressure is relieved, the patient can recover. 兪 is an early spelling of 癒.\n\nTwo moments in the operation recur in related words. Moving the fluid from one place to another gives the idea of transfer in 輸. The relief felt afterwards appears with the heart in 愉. A separate early use of 兪 is the answer ‘yes’. In 動而兪出 in chapter 5 it has the comparative force of 愈, ‘all the more’.",
+  "sources": [
+    {
+      "title": "字通 · 兪",
+      "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "異體字字典 · 兪",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=1437&la=0",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 66,
+    "occurrences": 2,
+    "chapters": [
+      5,
+      32
+    ]
+  }
+}

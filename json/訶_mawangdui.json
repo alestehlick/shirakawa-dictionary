@@ -1,0 +1,38 @@
+{
+  "id": "U+8A36",
+  "kanji": "訶",
+  "on_readings_romaji": [
+    "ka"
+  ],
+  "kun_readings_romaji": [
+    "shikaru",
+    "uta"
+  ],
+  "meanings": [
+    "rebuke",
+    "chant"
+  ],
+  "explanation": "A branch strikes the vessel in which a prayer has been placed. In 可, the phonetic, Shirakawa sees the worshipper pressing a god to fulfil the petition. 言 draws our attention to the voice in which that demand is made.\n\nIts insistence can be heard in a rebuke. Its measured rise and fall belonged to chanting, and bronze inscriptions already use 訶 for singing. In chapter 20 the sharp reply 訶 is set beside the assent 唯.",
+  "sources": [
+    {
+      "title": "字通 · 訶",
+      "url": "https://kotobank.jp/word/%E8%A8%B6-2784956",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 91,
+    "occurrences": 1,
+    "chapters": [
+      20
+    ]
+  }
+}

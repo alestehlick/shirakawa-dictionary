@@ -1,0 +1,36 @@
+{
+  "id": "U+8F4D",
+  "kanji": "轍",
+  "on_readings_romaji": [
+    "tetsu"
+  ],
+  "kun_readings_romaji": [
+    "wadachi"
+  ],
+  "meanings": [
+    "wheel track"
+  ],
+  "explanation": "The component at the right belongs to the same family as 徹, to pass all the way through. With 車, what remains after that passage comes into view. A wheel has cut a continuous line in the ground.\n\nShirakawa quotes the opening of chapter 27. The traveller of consummate skill passes through and leaves no track. The next phrase asks us to imagine speech just as free of a telltale flaw.",
+  "sources": [
+    {
+      "title": "字通 · 轍",
+      "url": "https://kotobank.jp/word/%E8%BD%8D-576026#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 111,
+    "occurrences": 1,
+    "chapters": [
+      27
+    ]
+  }
+}

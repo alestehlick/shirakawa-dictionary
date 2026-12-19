@@ -1,0 +1,39 @@
+{
+  "id": "U+6C8C",
+  "kanji": "沌",
+  "on_readings_romaji": [
+    "ton"
+  ],
+  "kun_readings_romaji": [
+    "atsumaru",
+    "fusagaru",
+    "midareru"
+  ],
+  "meanings": [
+    "turbid",
+    "undifferentiated"
+  ],
+  "explanation": "Water 氵 gathers in one place. Its movement is checked and the waters mingle until they are hard to distinguish. The gathering together is already present in 屯, the phonetic.\n\nWhen the same word is applied to the mind, it can suggest confusion or dullness. Shirakawa also notes an interchange with 純, ‘all of one piece’. The comparison with timber still in its plain state in chapter 15 makes this last possibility especially interesting.",
+  "sources": [
+    {
+      "title": "字通 · 沌",
+      "url": "https://kotobank.jp/word/%E6%B2%8C-2789579",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 88,
+    "occurrences": 1,
+    "chapters": [
+      15
+    ]
+  }
+}

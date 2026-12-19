@@ -1,0 +1,45 @@
+{
+  "id": "U+53AD",
+  "kanji": "厭",
+  "on_readings_romaji": [
+    "en",
+    "yō",
+    "atsu",
+    "ō",
+    "on"
+  ],
+  "kun_readings_romaji": [
+    "taru",
+    "aku",
+    "itō",
+    "osaeru"
+  ],
+  "meanings": [
+    "have one’s fill",
+    "loathe",
+    "hold down"
+  ],
+  "explanation": "Within a sacred precinct 厂 an offering of meat is laid before a god. Shirakawa identifies 猒 as the older form, showing the shoulder meat of a dog. The worshipper’s immediate concern is that the god should be satisfied. In 厭食 in chapter 53 it is people who have eaten their fill.\n\nThe same offering had another office. Used in a rite of protection, it was something a malign spirit would recoil from. Hence the senses of finding a thing repugnant and, from the worshipper’s side, of keeping a hostile power down or driving it off.",
+  "sources": [
+    {
+      "title": "字通 · 厭",
+      "url": "https://kotobank.jp/word/%E5%8E%AD-447282#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 16,
+    "occurrences": 1,
+    "chapters": [
+      53
+    ]
+  }
+}

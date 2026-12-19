@@ -1,0 +1,56 @@
+{
+  "id": "U+6E22",
+  "kanji": "渢",
+  "on_readings_romaji": [
+    "fū"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "sound of water",
+    "spread abroad in chapter 34"
+  ],
+  "explanation": "渢 can describe the sound of water. The direction of the next words in chapter 34, ‘to the left or to the right’, suggests a different reading. A has 汎 at the point where B has 渢.\n\nShirakawa illustrates 汎 with a boat borne along by the water. He also records its interchange with 氾 and the sense of spreading far and wide. Read in this way, the line allows the Way to move freely to either side.",
+  "sources": [
+    {
+      "title": "字通 · 汎",
+      "url": "https://kotobank.jp/word/%E6%B1%8E-605957#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 汎"
+    },
+    {
+      "title": "字通 · 氾",
+      "url": "https://kotobank.jp/word/%E6%B0%BE-605964#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 氾"
+    },
+    {
+      "title": "漢字辞典オンライン · 渢",
+      "url": "https://kanji.jitenon.jp/kanjiy/15664",
+      "accessed": "2026-12-19",
+      "note": "Japanese reading and lexical reference"
+    },
+    {
+      "title": "《老子》的哲學 · 34",
+      "url": "https://chinese.nccu.edu.tw/upload/35/doc/4592/1.%E3%80%8A%E8%80%81%E5%AD%90%E3%80%8B%E7%9A%84%E5%93%B2%E5%AD%B8.pdf#page=55",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 123,
+    "occurrences": 1,
+    "chapters": [
+      34
+    ]
+  }
+}

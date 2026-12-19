@@ -1,0 +1,36 @@
+{
+  "id": "U+8F3B",
+  "kanji": "輻",
+  "on_readings_romaji": [
+    "fuku"
+  ],
+  "kun_readings_romaji": [
+    "kurumaya"
+  ],
+  "meanings": [
+    "spoke"
+  ],
+  "explanation": "Each 輻 runs from the hub to the rim and helps support the wheel 車. 畐 supplies the sound. An early manual of craftsmanship likens the thirty radiating spokes to the days of a month.\n\nFollow the spokes inwards and the same arrangement gives a different image. Goods arriving from every quarter converge on one place. This gathering is called 輻湊.",
+  "sources": [
+    {
+      "title": "字通 · 輻",
+      "url": "https://kotobank.jp/word/%E8%BC%BB-617084#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 73,
+    "occurrences": 1,
+    "chapters": [
+      11
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "U+7984",
+  "kanji": "禄",
+  "on_readings_romaji": [
+    "roku"
+  ],
+  "kun_readings_romaji": [
+    "saiwai",
+    "yorokobi",
+    "yoi",
+    "fuchi"
+  ],
+  "meanings": [
+    "blessing",
+    "stipend"
+  ],
+  "explanation": "The earliest gift meant by 禄 is good fortune bestowed by Heaven. The altar 示 makes the source of the gift explicit. Shirakawa takes the older use of the right-hand graph 录 for a bestowal to be a borrowing for its sound. Its own image is of cutting with a twisting motion.\n\nA grant from a ruler, and in particular the regular allowance that went with a rank, could likewise be called 禄. The doubled 禄禄 in chapter 39 describes the appearance of jade. It gives no reason to picture a stipend.",
+  "sources": [
+    {
+      "title": "字通 · 禄",
+      "url": "https://kotobank.jp/word/%E7%A6%84-663263#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "漢字ペディア · 禄",
+      "url": "https://www.kanjipedia.jp/kanji/0007387900",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 4,
+    "occurrences": 2,
+    "chapters": [
+      39
+    ]
+  }
+}

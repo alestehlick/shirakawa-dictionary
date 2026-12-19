@@ -1,0 +1,40 @@
+{
+  "id": "U+947F",
+  "kanji": "鑿",
+  "on_readings_romaji": [
+    "saku"
+  ],
+  "kun_readings_romaji": [
+    "ugatsu",
+    "nomi",
+    "ana"
+  ],
+  "meanings": [
+    "chisel",
+    "pierce",
+    "opening"
+  ],
+  "explanation": "In the intricate upper part Shirakawa sees someone gripping a tool and cutting into a surface. This part gives the sound. 金 identifies the metal implement, a chisel for cutting into wood.\n\nThe same word can follow the tool through its work, from the chisel to the cutting and finally to the hole left behind. In chapter 11 the openings cut for doors and windows are what make a room habitable.",
+  "sources": [
+    {
+      "title": "字通 · 鑿",
+      "url": "https://kotobank.jp/word/%E9%91%BF-112468#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 77,
+    "occurrences": 1,
+    "chapters": [
+      11
+    ]
+  }
+}

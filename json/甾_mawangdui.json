@@ -1,0 +1,43 @@
+{
+  "id": "U+753E",
+  "kanji": "甾",
+  "on_readings_romaji": [
+    "shi",
+    "sai"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "baggage carriage in 甾重",
+    "earthenware jar"
+  ],
+  "explanation": "The traveller in chapter 26 can walk all day without leaving his 甾重. Both silk copies give the same clue, 甾, which survives inside 輜 when the sign for a vehicle 車 is added.\n\nShirakawa describes the 輜 as a carriage with coverings at front and back. The accompanying 重 was a wagon for a heavy load. Together the words came to designate the baggage train. The weight in the opening contrast between heavy and light is now travelling with the man.",
+  "sources": [
+    {
+      "title": "字通 · 輜",
+      "url": "https://kotobank.jp/word/%E8%BC%9C-515277#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 輜"
+    },
+    {
+      "title": "漢字辞典オンライン · 甾",
+      "url": "https://kanji.jitenon.jp/kanjiu/10301",
+      "accessed": "2026-12-19",
+      "note": "Japanese reading and lexical reference"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 109,
+    "occurrences": 1,
+    "chapters": [
+      26
+    ]
+  }
+}

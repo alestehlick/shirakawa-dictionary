@@ -1,0 +1,37 @@
+{
+  "id": "U+537F",
+  "kanji": "卿",
+  "on_readings_romaji": [
+    "kei",
+    "kyō"
+  ],
+  "kun_readings_romaji": [
+    "maetsukimi"
+  ],
+  "meanings": [
+    "high minister"
+  ],
+  "explanation": "Two people sit facing each other across a vessel of food. It is the kind of vessel used at a sacrifice or a formal feast. The ancient sign could designate the banquet and also the rank of a man entitled to take his place at it.\n\nShirakawa suggests that representatives of local communities came to share both in public affairs and in these meals. With time, 郷 came to designate the community and 卿 the dignitary. The title could also serve as a respectful form of address.",
+  "sources": [
+    {
+      "title": "字通 · 卿",
+      "url": "https://kotobank.jp/word/%E3%81%91%E3%81%84%E3%81%8D%E3%82%88%E3%81%86-2810532#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 38,
+    "occurrences": 1,
+    "chapters": [
+      62
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "U+67E2",
+  "kanji": "柢",
+  "on_readings_romaji": [
+    "tei"
+  ],
+  "kun_readings_romaji": [
+    "ne",
+    "nezasu"
+  ],
+  "meanings": [
+    "root",
+    "foundation"
+  ],
+  "explanation": "Look for the part of the tree 木 at its very base. The phonetic 氐 already carries this sense of the bottom, also heard in 底. In a tree the supporting base is the root. In a vessel it is the part on which the vessel rests.\n\nThe verb means to take root or to be founded on something. In 深根固柢 in chapter 59 the roots go deep and their hold is firm.",
+  "sources": [
+    {
+      "title": "字通 · 柢",
+      "url": "https://kotobank.jp/word/%E6%9F%A2-2789166",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 36,
+    "occurrences": 1,
+    "chapters": [
+      59
+    ]
+  }
+}

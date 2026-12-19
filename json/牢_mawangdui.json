@@ -1,0 +1,41 @@
+{
+  "id": "U+7262",
+  "kanji": "牢",
+  "on_readings_romaji": [
+    "rō"
+  ],
+  "kun_readings_romaji": [
+    "ori",
+    "hitoya",
+    "kakomu",
+    "ikenie"
+  ],
+  "meanings": [
+    "pen",
+    "prison",
+    "sacrificial animal"
+  ],
+  "explanation": "The outline above 牛 is the fence of a cattle pen. The early drawings show a narrow entrance leading into a roomy enclosure. Its strength keeps the animals in. That strength gives 牢 the sense ‘secure’, while the confinement gives it the sense ‘prison’.\n\nThe name of the pen could also be applied to an animal kept for sacrifice. In the great feast of chapter 20, 大牢 calls to mind the sacrificial provisions shared on such an occasion.",
+  "sources": [
+    {
+      "title": "字通 · 牢",
+      "url": "https://kotobank.jp/word/%E7%89%A2-152356#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 94,
+    "occurrences": 1,
+    "chapters": [
+      20
+    ]
+  }
+}

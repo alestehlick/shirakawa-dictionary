@@ -1,0 +1,42 @@
+{
+  "id": "U+77DC",
+  "kanji": "矜",
+  "on_readings_romaji": [
+    "kyō",
+    "kin",
+    "kan"
+  ],
+  "kun_readings_romaji": [
+    "awaremu",
+    "hokoru"
+  ],
+  "meanings": [
+    "pride",
+    "pity"
+  ],
+  "explanation": "The spear 矛 and the phonetic 今 appear to have written the name of a spear shaft. Shirakawa considers this the likely original sense, although he cites no occurrence of the graph in this sense.\n\nThe familiar uses for pity and pride probably came to this spelling through sound. The construction tells us which word we have. In 自矜 in chapter 24 the regard is directed towards oneself, and the speaker is warning against self-importance.",
+  "sources": [
+    {
+      "title": "字通 · 矜",
+      "url": "https://kotobank.jp/word/%E7%9F%9C-477614#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 100,
+    "occurrences": 3,
+    "chapters": [
+      24,
+      22,
+      30
+    ]
+  }
+}

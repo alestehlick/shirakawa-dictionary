@@ -1,0 +1,37 @@
+{
+  "id": "U+6B83",
+  "kanji": "殃",
+  "on_readings_romaji": [
+    "ō"
+  ],
+  "kun_readings_romaji": [
+    "wazawai",
+    "togame"
+  ],
+  "meanings": [
+    "calamity"
+  ],
+  "explanation": "The phonetic 央 shows a person facing us with the neck caught in a wooden collar. It gives the misfortune in 殃 a particular character. Beside 歹, the sign of mortal harm, we see what befalls someone under sentence.\n\nAn affliction sent down as punishment, including punishment from Heaven, is an 殃. The word also came to cover calamity more generally.",
+  "sources": [
+    {
+      "title": "字通 · 殃",
+      "url": "https://kotobank.jp/word/%E6%AE%83-2784857",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 15,
+    "occurrences": 1,
+    "chapters": [
+      52
+    ]
+  }
+}

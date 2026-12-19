@@ -1,0 +1,47 @@
+{
+  "id": "U+5155",
+  "kanji": "兕",
+  "on_readings_romaji": [
+    "ji",
+    "shi"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "horned beast"
+  ],
+  "explanation": "Chapter 50 lets us identify the animal by what it cannot do. The 兕 finds nowhere to drive its horn, the tiger nowhere to set its claws and a soldier nowhere to lodge a blade. The horn belongs to 兕 as distinctly as the claws belong to the tiger.\n\nIt is often identified as a rhinoceros or a related beast. Shirakawa’s explanation of 犀 concerns a different written form, and he himself leaves its design in doubt. The horn in this passage is firmer ground than an identification of the species.",
+  "sources": [
+    {
+      "title": "字通 · 犀",
+      "url": "https://kotobank.jp/word/%E7%8A%80-67680#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 犀"
+    },
+    {
+      "title": "漢字辞典オンライン · 兕",
+      "url": "https://kanji.jitenon.jp/kanjiy/12680",
+      "accessed": "2026-12-19",
+      "note": "Japanese reading and lexical reference"
+    },
+    {
+      "title": "CUHK · 兕",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%85%95",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 13,
+    "occurrences": 2,
+    "chapters": [
+      50
+    ]
+  }
+}

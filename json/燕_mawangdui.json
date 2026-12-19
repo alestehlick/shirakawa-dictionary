@@ -1,0 +1,38 @@
+{
+  "id": "U+71D5",
+  "kanji": "燕",
+  "on_readings_romaji": [
+    "en"
+  ],
+  "kun_readings_romaji": [
+    "tsubame",
+    "tanoshimu"
+  ],
+  "meanings": [
+    "swallow",
+    "be at ease"
+  ],
+  "explanation": "The old sign catches a swallow in flight. Its wings are spread to either side and the divided tail trails behind.\n\nThe bird’s name also supplied a spelling for a word of enjoyment shared with 宴 and 讌. In 燕処 in chapter 26 the point is the ease with which someone settles down to rest. 燕 is also the name of an ancient state.",
+  "sources": [
+    {
+      "title": "字通 · 燕",
+      "url": "https://kotobank.jp/word/%E7%87%95-37938#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 110,
+    "occurrences": 1,
+    "chapters": [
+      26
+    ]
+  }
+}

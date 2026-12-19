@@ -1,0 +1,38 @@
+{
+  "id": "U+7ABA",
+  "kanji": "窺",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "ukagau",
+    "miru"
+  ],
+  "meanings": [
+    "peer",
+    "watch for an opening"
+  ],
+  "explanation": "A person looking through an opening 穴 sees only a little at a time. The phonetic 規 has a doubled use, 規規, for something cramped or confined. Shirakawa hears the same constraint in this way of looking.\n\nOne who peers from concealment may also be watching for a chance to act. Hence 窺 can suggest a design on what one has in view. In chapter 47 the opening through which one might look out is a window.",
+  "sources": [
+    {
+      "title": "字通 · 窺",
+      "url": "https://kotobank.jp/word/%E7%AA%BA-472028#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 10,
+    "occurrences": 1,
+    "chapters": [
+      47
+    ]
+  }
+}

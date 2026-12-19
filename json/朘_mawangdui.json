@@ -1,0 +1,56 @@
+{
+  "id": "U+6718",
+  "kanji": "朘",
+  "on_readings_romaji": [
+    "sen"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "infant boy’s genitals"
+  ],
+  "explanation": "Chapter 55 observes that a response of the body can precede any knowledge of what brings it about. The infant knows nothing of the union of female and male, yet an erection occurs spontaneously. 朘 names the organ and 怒 describes its rising.\n\nThe distinction between 朘 and the flesh spelling 脧 is easy to miss in print. The gloss belongs to the old readings of this particular line. The separate word written 朘 for dwindling would give a misleading sense here.",
+  "sources": [
+    {
+      "title": "字通 · 牡",
+      "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 牡"
+    },
+    {
+      "title": "漢字辞典オンライン · 朘",
+      "url": "https://kanji.jitenon.jp/kanjiy/15138",
+      "accessed": "2026-12-19",
+      "note": "distinguishes the two character codes"
+    },
+    {
+      "title": "老子道德經校釋 · 55",
+      "url": "https://ctext.org/wiki.pl?chapter=521392&if=gb&remap=gb",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "漢字辞典オンライン · 脧",
+      "url": "https://kanji.jitenon.jp/kanjix/11822",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "Mawangdui B · 55",
+      "url": "https://ctext.org/text.pl?if=gb&node=83090&show=parallel",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 23,
+    "occurrences": 1,
+    "chapters": [
+      55
+    ]
+  }
+}

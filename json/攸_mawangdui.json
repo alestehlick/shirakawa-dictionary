@@ -1,0 +1,39 @@
+{
+  "id": "U+6538",
+  "kanji": "攸",
+  "on_readings_romaji": [
+    "yū"
+  ],
+  "kun_readings_romaji": [
+    "misogi",
+    "yuruyaka",
+    "tokoro"
+  ],
+  "meanings": [
+    "ritual cleansing",
+    "place"
+  ],
+  "explanation": "A person stands with drops of water falling down the back. A hand at the right washes the body. Shirakawa reads the whole as a rite of purification, *misogi*. The branches used in washing appear in 條, now 条, and the state of being cleansed in 修.\n\nWith the heart added, 悠 expresses the ease of a mind refreshed. The common grammatical use of 攸 in the sense of 所, ‘the place where’ or ‘that which’, rests on a borrowing of the sound.",
+  "sources": [
+    {
+      "title": "字通 · 攸",
+      "url": "https://kotobank.jp/word/%E6%94%B8-2790815",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 81,
+    "occurrences": 1,
+    "chapters": [
+      14
+    ]
+  }
+}

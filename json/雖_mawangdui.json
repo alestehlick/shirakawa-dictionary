@@ -1,0 +1,36 @@
+{
+  "id": "U+96D6",
+  "kanji": "雖",
+  "on_readings_romaji": [
+    "sui"
+  ],
+  "kun_readings_romaji": [
+    "iedomo"
+  ],
+  "meanings": [
+    "even though"
+  ],
+  "explanation": "Shirakawa starts with 唯. A prayer is placed in a vessel 口 and a sign is sought from a bird 隹. The oracle’s assent gives 唯 the force of ‘yes’. In 雖 the added 虫 represents a curse, a counterforce that puts a condition on the assent.\n\nThe speaker grants what has just been said while withholding the consequence one might expect. Even granting the splendid gifts in chapter 62, something else would be worth more.",
+  "sources": [
+    {
+      "title": "字通 · 雖",
+      "url": "https://kotobank.jp/word/%E9%9B%96-2004944#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 39,
+    "occurrences": 1,
+    "chapters": [
+      62
+    ]
+  }
+}

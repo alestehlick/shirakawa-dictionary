@@ -1,0 +1,42 @@
+{
+  "id": "U+758F",
+  "kanji": "疏",
+  "on_readings_romaji": [
+    "so",
+    "sho"
+  ],
+  "kun_readings_romaji": [
+    "tōru",
+    "utoi",
+    "arai"
+  ],
+  "meanings": [
+    "open at intervals",
+    "distant"
+  ],
+  "explanation": "In an open mesh there is room for something to pass. Shirakawa relates the form of 疏 to just such a widely spaced pattern. 疋 supplies the sound. One can clear a passage between two places or describe the spaces that keep things apart.\n\nChapter 73 gives us the open mesh of Heaven’s net. The same interval felt between people becomes estrangement, as when 疏 is set against 親 in chapter 56. Japanese commonly writes 疎 in these senses.",
+  "sources": [
+    {
+      "title": "字通 · 疏・疎",
+      "url": "https://kotobank.jp/word/%E7%96%8E-455544#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "first article, on 疏 and 疎"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "form in article",
+    "reading_order": 25,
+    "occurrences": 2,
+    "chapters": [
+      56,
+      73
+    ]
+  }
+}

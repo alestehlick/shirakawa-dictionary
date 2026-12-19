@@ -1,0 +1,37 @@
+{
+  "id": "U+66F3",
+  "kanji": "曳",
+  "on_readings_romaji": [
+    "ei"
+  ],
+  "kun_readings_romaji": [
+    "hiku"
+  ],
+  "meanings": [
+    "drag",
+    "pull along"
+  ],
+  "explanation": "The old strokes resolve into a person and a pair of hands. The hands have taken hold of the person and are pulling the body along. Shirakawa compares 牽, in which an ox is led by a rope. In 曳 the hands themselves do the pulling.\n\nIn chapter 27 the phrase 曳明 follows B. A gives 申明. The image of dragging supplies no secure explanation of the phrase.",
+  "sources": [
+    {
+      "title": "字通 · 曳",
+      "url": "https://kotobank.jp/word/%E6%9B%B3-442934#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 115,
+    "occurrences": 1,
+    "chapters": [
+      27
+    ]
+  }
+}

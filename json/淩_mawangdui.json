@@ -1,0 +1,39 @@
+{
+  "id": "U+6DE9",
+  "kanji": "淩",
+  "on_readings_romaji": [
+    "ryō"
+  ],
+  "kun_readings_romaji": [
+    "shinogu",
+    "norikoeru"
+  ],
+  "meanings": [
+    "ride over a wave",
+    "surmount"
+  ],
+  "explanation": "Shirakawa sets two kinds of rising ground beside one another. On land there is the height of a 陵. On water 氵 there is the swell of a wave. The two words share the phonetic 夌. To 淩 is to take advantage of the swell and ride over it.\n\nThe sense of surmounting an obstacle survives in 凌. The comparison 淩沢 in chapter 15 presents a separate difficulty, since 凌 also has a history as a word for ice. Both silk transcriptions keep the water form.",
+  "sources": [
+    {
+      "title": "字通 · 淩・凌",
+      "url": "https://kotobank.jp/word/%E5%87%8C-659042#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "first article, water form. Compare the separate ice form below it"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "form in article",
+    "reading_order": 87,
+    "occurrences": 1,
+    "chapters": [
+      15
+    ]
+  }
+}

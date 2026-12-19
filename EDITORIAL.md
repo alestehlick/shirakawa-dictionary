@@ -33,3 +33,9 @@ The second batch updates only the canonical displayed records for duplicate head
 The hybrid batch consulted all 200 headword articles from 字通 and compared 151 attributed 常用字解 excerpts for those headwords, plus 暮 for its discussion of 莫. The source ledger records the CSV order and article receipts. 梲 also links to the classical text for the appearance of that spelling in chapter nine.
 
 On 2026-12-15 all 200 hybrid entries were audited against the first 400 and the underlying source material. The audit revised 193 entries, including all 43 originally added, and retained seven. The ledger records each decision and the textual evidence for the classical examples.
+
+## Mawangdui reading supplement · 2026-12-19
+
+The collated reading has 779 distinct Han graphs. Of these, 124 needed headwords in this index. The study edition is a reading of both silk witnesses. It is not a physical reconstruction of A. Numbers in the ledger are received chapter references, in the order of the study edition.
+
+The English explanations follow Shirakawa’s 字通. Comparisons between A and B and comments on the present reading are editorial. 115 entries have the graph or its form in the cited article. For 兕朘嚘潚銼恍甾纆渢, the source notes distinguish a related article or expression from the lexical and textual evidence. No independent Shirakawa derivation is claimed for these nine. See editorial/mawangdui-reading-2026.json.

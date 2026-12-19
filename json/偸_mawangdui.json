@@ -1,0 +1,45 @@
+{
+  "id": "U+5078",
+  "kanji": "偸",
+  "on_readings_romaji": [
+    "tō",
+    "chū"
+  ],
+  "kun_readings_romaji": [
+    "karisome",
+    "nusumu",
+    "toru"
+  ],
+  "meanings": [
+    "make do for the moment",
+    "steal"
+  ],
+  "explanation": "The person 亻 in 偸, also written 偷, has obtained a little respite. Its phonetic 兪 depicts a surgeon drawing off pus and blood into a basin. The pain lets up, if only for a time. Shirakawa finds just this interval of relief in 偸安, the ease one secures for the present.\n\nWhat suffices for the moment can also be casual or half-hearted. This helps us hear the paradox of 建徳如偸 in chapter 41. A virtue firmly established can look almost careless. 偸 also means to steal.",
+  "sources": [
+    {
+      "title": "字通 · 偸",
+      "url": "https://kotobank.jp/word/%E5%81%B8-579384#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "漢字ペディア · 偸",
+      "url": "https://www.kanjipedia.jp/kanji/0005187200",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 5,
+    "occurrences": 1,
+    "chapters": [
+      41
+    ]
+  }
+}

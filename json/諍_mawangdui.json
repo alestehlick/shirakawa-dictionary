@@ -1,0 +1,38 @@
+{
+  "id": "U+8ACD",
+  "kanji": "諍",
+  "on_readings_romaji": [
+    "sō"
+  ],
+  "kun_readings_romaji": [
+    "isameru",
+    "uttaeru"
+  ],
+  "meanings": [
+    "remonstrate",
+    "contend"
+  ],
+  "explanation": "In 爭 two hands have seized the same object from opposite ends. That struggle gives 諍 its sound and its direction. With 言 the resistance is offered in words.\n\nOne speaks against what someone is about to do in the hope of stopping it. This is remonstrance. When each side presses its own case, the word comes to mean a dispute. In chapter 66 A writes 諍 where B has 争.",
+  "sources": [
+    {
+      "title": "字通 · 諍",
+      "url": "https://kotobank.jp/word/%E8%AB%8D-2788594",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 49,
+    "occurrences": 2,
+    "chapters": [
+      66
+    ]
+  }
+}

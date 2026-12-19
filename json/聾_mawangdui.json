@@ -1,0 +1,36 @@
+{
+  "id": "U+807E",
+  "kanji": "聾",
+  "on_readings_romaji": [
+    "rō"
+  ],
+  "kun_readings_romaji": [
+    "mimishii"
+  ],
+  "meanings": [
+    "deaf"
+  ],
+  "explanation": "耳 identifies the faculty affected. 龍, now 竜, supplies the sound. The old definition is quite direct, the ear hears nothing. The word can also describe a person slow to understand.\n\nChapter 12 puts an unexpected cause before the familiar effect. It is the five notes themselves that leave the ear unable to hear, just as the five colours leave the eye unable to see.",
+  "sources": [
+    {
+      "title": "字通 · 聾",
+      "url": "https://kotobank.jp/word/%E3%82%8D%E3%81%86%E3%81%BF%E3%81%BF%E3%81%97%E3%81%84-2791418",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 79,
+    "occurrences": 1,
+    "chapters": [
+      12
+    ]
+  }
+}

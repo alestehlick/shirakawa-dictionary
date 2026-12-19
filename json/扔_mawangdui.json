@@ -1,0 +1,38 @@
+{
+  "id": "U+6254",
+  "kanji": "扔",
+  "on_readings_romaji": [
+    "jō"
+  ],
+  "kun_readings_romaji": [
+    "tsuku",
+    "yoru",
+    "hiku"
+  ],
+  "meanings": [
+    "draw toward oneself"
+  ],
+  "explanation": "The bow in 乃 has had its string released. When the hand 扌 is added, Shirakawa thinks we may be seeing the archer fitting the string to the bow again. 乃 thus gives the sound and suggests what the hand brings into contact.\n\nThe older senses include coming close and touching, as well as drawing something towards oneself. In chapter 38, when no one responds to the gestures of courtesy, a man bares his arm and gives a pull. The transcriptions write the simpler 乃 here.",
+  "sources": [
+    {
+      "title": "字通 · 扔",
+      "url": "https://kotobank.jp/word/%E3%81%98%E3%82%88%E3%81%86%E3%81%A4%E3%81%8F%E3%82%88%E3%82%8B%E3%81%B2%E3%81%8F-2787881",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 1,
+    "occurrences": 1,
+    "chapters": [
+      38
+    ]
+  }
+}

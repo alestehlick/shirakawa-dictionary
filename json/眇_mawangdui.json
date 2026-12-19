@@ -1,0 +1,40 @@
+{
+  "id": "U+7707",
+  "kanji": "眇",
+  "on_readings_romaji": [
+    "byō"
+  ],
+  "kun_readings_romaji": [
+    "sugame",
+    "chiisai"
+  ],
+  "meanings": [
+    "minute",
+    "subtle"
+  ],
+  "explanation": "The starting point is an eye 目 that is unusually small. 少 describes its size and also helps give the sound, as in 秒. The word can refer to the eye itself or to looking with the eyes narrowed.\n\nSmallness then comes to belong to what is seen. 眇 can describe something so fine or distant that it is barely discernible. This is worth keeping in sight in chapter 1, where 眇 is what one looks for and the familiar received spelling is 妙.",
+  "sources": [
+    {
+      "title": "字通 · 眇",
+      "url": "https://kotobank.jp/word/%E7%9C%87-540855#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 61,
+    "occurrences": 4,
+    "chapters": [
+      1,
+      15,
+      27
+    ]
+  }
+}

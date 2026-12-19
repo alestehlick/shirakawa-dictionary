@@ -1,0 +1,36 @@
+{
+  "id": "U+6789",
+  "kanji": "枉",
+  "on_readings_romaji": [
+    "ō"
+  ],
+  "kun_readings_romaji": [
+    "magaru"
+  ],
+  "meanings": [
+    "bend out of true"
+  ],
+  "explanation": "The wood 木 has been forced away from its natural line. In the older form of the phonetic, Shirakawa sees a foot given extra power in a rite before setting out. What carries over into 枉 is the application of a force from outside.\n\nWood can be bent and a course of action distorted. The same turn can be gracious when someone important goes out of the way to visit. In chapter 22 the bent thing is precisely what can come straight.",
+  "sources": [
+    {
+      "title": "字通 · 枉",
+      "url": "https://kotobank.jp/word/%E6%9E%89-448699#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 102,
+    "occurrences": 1,
+    "chapters": [
+      22
+    ]
+  }
+}

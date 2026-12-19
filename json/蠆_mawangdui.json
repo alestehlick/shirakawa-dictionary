@@ -1,0 +1,36 @@
+{
+  "id": "U+8806",
+  "kanji": "蠆",
+  "on_readings_romaji": [
+    "tai"
+  ],
+  "kun_readings_romaji": [
+    "sasori"
+  ],
+  "meanings": [
+    "scorpion"
+  ],
+  "explanation": "Shirakawa reads the old figure as a scorpion. The curve of its tail must have been particularly vivid to an early reader. A poem in the Book of Odes compares the curls of a young woman’s hair to a 蠆.\n\nIn chapter 55 it is the sting that matters. The scorpion is among the creatures that leave the infant unharmed.",
+  "sources": [
+    {
+      "title": "字通 · 蠆",
+      "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%84%E3%81%95%E3%81%9D%E3%82%8A-2788780",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 21,
+    "occurrences": 1,
+    "chapters": [
+      55
+    ]
+  }
+}

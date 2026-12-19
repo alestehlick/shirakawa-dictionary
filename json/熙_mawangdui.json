@@ -1,0 +1,37 @@
+{
+  "id": "U+7199",
+  "kanji": "熙",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "tanoshimu",
+    "hiroi"
+  ],
+  "meanings": [
+    "glad radiance"
+  ],
+  "explanation": "In the phonetic at the top of 熙, Shirakawa sees a woman nursing her child. He associates the scene with quiet contentment. Light is added to this sense of well-being, and in the Book of Odes the word evokes a radiant brightness.\n\nThe warmth of the expression carries over to people happy together. In chapter 20 the doubled 熙熙 belongs to a crowd in holiday spirits, as if setting out for a feast.",
+  "sources": [
+    {
+      "title": "字通 · 熙",
+      "url": "https://kotobank.jp/word/%E7%86%99-472018#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 93,
+    "occurrences": 2,
+    "chapters": [
+      20
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "U+5B69",
+  "kanji": "孩",
+  "on_readings_romaji": [
+    "gai"
+  ],
+  "kun_readings_romaji": [
+    "akago"
+  ],
+  "meanings": [
+    "infant",
+    "soothe a child"
+  ],
+  "explanation": "Behind 孩 is a sound made by a little child. Shirakawa connects the phonetic 亥 with an imitative word also written 咳. With 子, the child itself comes into view, and the name came to mean a baby.\n\nThe verb can describe what one does in turn to the child, coaxing or soothing it. Hence the tenderness of 皆孩之 in chapter 49, where the sage treats them all as infants.",
+  "sources": [
+    {
+      "title": "字通 · 孩",
+      "url": "https://kotobank.jp/word/%E3%81%8C%E3%81%84%E3%81%82%E3%81%8B%E3%81%94-2785135",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 11,
+    "occurrences": 1,
+    "chapters": [
+      49
+    ]
+  }
+}

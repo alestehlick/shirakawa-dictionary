@@ -1,0 +1,39 @@
+{
+  "id": "U+929B",
+  "kanji": "銛",
+  "on_readings_romaji": [
+    "sen",
+    "katsu"
+  ],
+  "kun_readings_romaji": [
+    "suki",
+    "mori"
+  ],
+  "meanings": [
+    "sharp metal implement",
+    "harpoon"
+  ],
+  "explanation": "The right side has the shape of 舌 today. Shirakawa relates its older form to the cutting action also found in 刮. He sees a handled engraving knife scoring a vessel for prayers. With 金 the sharp metal edge itself comes to the fore.\n\nA ploughshare and a harpoon can both be called 銛. The phrase following the reluctant use of weapons in chapter 31 has several competing spellings. The literal edge of the tool cannot settle how the phrase should be read.",
+  "sources": [
+    {
+      "title": "字通 · 銛",
+      "url": "https://kotobank.jp/word/%E9%8A%9B-142829#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 120,
+    "occurrences": 1,
+    "chapters": [
+      31
+    ]
+  }
+}

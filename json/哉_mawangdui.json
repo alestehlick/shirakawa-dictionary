@@ -1,0 +1,39 @@
+{
+  "id": "U+54C9",
+  "kanji": "哉",
+  "on_readings_romaji": [
+    "sai"
+  ],
+  "kun_readings_romaji": [
+    "hajimeru",
+    "kana",
+    "ya"
+  ],
+  "meanings": [
+    "beginning",
+    "exclamatory particle"
+  ],
+  "explanation": "Shirakawa sees a halberd 戈 bearing a charm and, beside it, the vessel 口 containing a prayer. He suggests that the new weapon was consecrated before it was first put to use. The sense of an inauguration survives in bronze inscriptions that mark the beginning of a phase of the moon.\n\nThose inscriptions also use 哉 for its sound at the end of an utterance. In that position it can let the voice rise in wonder or in a question.",
+  "sources": [
+    {
+      "title": "字通 · 哉",
+      "url": "https://kotobank.jp/word/%E5%93%89-464995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 92,
+    "occurrences": 1,
+    "chapters": [
+      20
+    ]
+  }
+}

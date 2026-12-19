@@ -1,0 +1,38 @@
+{
+  "id": "U+8000",
+  "kanji": "耀",
+  "on_readings_romaji": [
+    "yō"
+  ],
+  "kun_readings_romaji": [
+    "kagayaku",
+    "hikari",
+    "akiraka"
+  ],
+  "meanings": [
+    "shine forth"
+  ],
+  "explanation": "The light 光 in 耀 goes out from its source and illuminates what lies before it. 翟 supplies the sound heard also in 曜. The verb can describe the radiance itself or the act of bringing something into full view.\n\nIn 光而不耀 in chapter 58 the distinction is delicate. One can have light without shining it in another person’s eyes.",
+  "sources": [
+    {
+      "title": "字通 · 耀",
+      "url": "https://kotobank.jp/word/%E8%80%80-652721#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 34,
+    "occurrences": 1,
+    "chapters": [
+      58
+    ]
+  }
+}

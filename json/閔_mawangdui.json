@@ -1,0 +1,40 @@
+{
+  "id": "U+9594",
+  "kanji": "閔",
+  "on_readings_romaji": [
+    "bin",
+    "min"
+  ],
+  "kun_readings_romaji": [
+    "itamu",
+    "awaremu",
+    "ureeru"
+  ],
+  "meanings": [
+    "grieve for",
+    "feel concern"
+  ],
+  "explanation": "An old explanation places us at the gate 門 as words of condolence are spoken. 文 gives the sound. In early narrative, to encounter the grief called 閔 could mean losing a member of one’s family.\n\nThe word encompasses the sorrow of the bereaved and the concern felt by someone who shares it. The latter sense is familiar in 憫, a later spelling. The doubled description of government in chapter 58 needs to be read alongside its opposite 察察, close scrutiny.",
+  "sources": [
+    {
+      "title": "字通 · 閔",
+      "url": "https://kotobank.jp/word/%E9%96%94-2790092",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 30,
+    "occurrences": 2,
+    "chapters": [
+      58
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "U+7FD5",
+  "kanji": "翕",
+  "on_readings_romaji": [
+    "kyū"
+  ],
+  "kun_readings_romaji": [
+    "atsumaru",
+    "au"
+  ],
+  "meanings": [
+    "come together",
+    "close"
+  ],
+  "explanation": "A flock takes wing all at once. 羽 gives us the wings and the phonetic 合 the accordance of many movements. Shirakawa recalls Confucius describing the opening of a piece of music. All the instruments enter together, their sounds already in accord.\n\nThere is also a use shared with 闔, to close. That is the use to hear in chapter 36, where what is to be drawn together is first stretched open.",
+  "sources": [
+    {
+      "title": "字通 · 翕",
+      "url": "https://kotobank.jp/word/%E7%BF%95-2785768",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 124,
+    "occurrences": 1,
+    "chapters": [
+      36
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "U+82AE",
+  "kanji": "芮",
+  "on_readings_romaji": [
+    "zei"
+  ],
+  "kun_readings_romaji": [
+    "mebae"
+  ],
+  "meanings": [
+    "tender shoot"
+  ],
+  "explanation": "The reduplicated word 芮芮 describes grass just coming up. The plant sign 艹 and the phonetic 内 write a word for the shoot in its first small, pliant state. The same word can describe something very small.\n\nIn the silk text a different use is unusually easy to recognize. Where A has 芮 after the completion of one’s work in chapter 9, and opposite an advance in chapter 69, B writes 退. In both places the movement is withdrawal.",
+  "sources": [
+    {
+      "title": "字通 · 芮",
+      "url": "https://kotobank.jp/word/%E3%81%9C%E3%81%84%E3%82%81%E3%81%B0%E3%81%88-2788223",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 51,
+    "occurrences": 3,
+    "chapters": [
+      69,
+      7,
+      9
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "U+8F9F",
+  "kanji": "辟",
+  "on_readings_romaji": [
+    "heki",
+    "hi",
+    "hei"
+  ],
+  "kun_readings_romaji": [
+    "tsumi",
+    "kimi",
+    "osameru",
+    "nori",
+    "tsukaeru"
+  ],
+  "meanings": [
+    "punishment",
+    "law",
+    "ruler"
+  ],
+  "explanation": "尸 shows a person in profile. Beside the waist is 辛, a slender curved knife with a handle. Shirakawa takes the little round form now written 口 to be the piece of flesh cut away in punishment.\n\nFrom a penalty imposed for an offence, 辟 came to denote the rule under which the sentence was passed, and hence the exercise of government. Bronze inscriptions also use it for a lord and for serving a lord. In 不辟兕虎 in chapter 50 it has the separate force of 避, to avoid.",
+  "sources": [
+    {
+      "title": "字通 · 辟",
+      "url": "https://kotobank.jp/word/%E8%BE%9F-624591#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 12,
+    "occurrences": 1,
+    "chapters": [
+      50
+    ]
+  }
+}

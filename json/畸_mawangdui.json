@@ -1,0 +1,36 @@
+{
+  "id": "U+7578",
+  "kanji": "畸",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "mezurashii"
+  ],
+  "meanings": [
+    "irregular"
+  ],
+  "explanation": "When a field 田 has been divided into equal plots, a strip may remain that will fit none of them. That leftover piece is a 畸. The phonetic 奇 already suggests something that departs from a regular shape.\n\nA person who falls outside the ordinary run is a 畸人. In chapter 57 the contrast is with 正, the regular course of government. Warfare allows for a move the other side would hardly expect.",
+  "sources": [
+    {
+      "title": "字通 · 畸",
+      "url": "https://kotobank.jp/word/%E7%95%B8-2785582",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 26,
+    "occurrences": 1,
+    "chapters": [
+      57
+    ]
+  }
+}

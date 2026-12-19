@@ -1,0 +1,36 @@
+{
+  "id": "U+7D32",
+  "kanji": "紲",
+  "on_readings_romaji": [
+    "setsu"
+  ],
+  "kun_readings_romaji": [
+    "kizuna"
+  ],
+  "meanings": [
+    "tether"
+  ],
+  "explanation": "The thread 糸 here has become a cord by which one creature is held to another. 世 supplies the sound, as it does in 泄. A horseman holds the reins, and an old rule of etiquette speaks of taking a dog by its leash. Both are 紲.\n\nThe word follows the cord into the prison. 縲紲 is the binding of a prisoner and, by extension, captivity itself.",
+  "sources": [
+    {
+      "title": "字通 · 紲",
+      "url": "https://kotobank.jp/word/%E7%B4%B2-2788297",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 33,
+    "occurrences": 1,
+    "chapters": [
+      58
+    ]
+  }
+}

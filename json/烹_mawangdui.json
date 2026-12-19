@@ -1,0 +1,36 @@
+{
+  "id": "U+70F9",
+  "kanji": "烹",
+  "on_readings_romaji": [
+    "hō"
+  ],
+  "kun_readings_romaji": [
+    "niru"
+  ],
+  "meanings": [
+    "cook by boiling"
+  ],
+  "explanation": "Shirakawa sees in 亨 the pot in which food was cooked. The addition of fire, written 灬 below the pot, brings the cooking itself into view.\n\nThe image in chapter 60 is domestic and very exact. It asks us to think of a small fish cooking in a pot as we consider how to govern a great state.",
+  "sources": [
+    {
+      "title": "字通 · 烹",
+      "url": "https://kotobank.jp/word/%E7%83%B9-626923#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 37,
+    "occurrences": 1,
+    "chapters": [
+      60
+    ]
+  }
+}

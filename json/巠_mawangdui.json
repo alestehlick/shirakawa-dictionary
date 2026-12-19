@@ -1,0 +1,36 @@
+{
+  "id": "U+5DE0",
+  "kanji": "巠",
+  "on_readings_romaji": [
+    "kei"
+  ],
+  "kun_readings_romaji": [
+    "tateito"
+  ],
+  "meanings": [
+    "warp threads"
+  ],
+  "explanation": "The threads have been stretched lengthwise on a loom. What looks like 工 at the foot of the graph is the crosspiece about which they are wound. Shirakawa singles out the tension that keeps them straight from top to bottom. 巠 is the early form of 經, now 経.\n\nChapter 26 makes a different use of the graph. Where A sets 巠 against 重, B gives 輕, now 軽, with 巠 as its phonetic. The opposition is between light and heavy. The threads of the loom explain 巠 itself, while the paired copies establish how to read it here.",
+  "sources": [
+    {
+      "title": "字通 · 巠",
+      "url": "https://kotobank.jp/word/%E3%81%91%E3%81%84%E3%81%9F%E3%81%A6%E3%81%84%E3%81%A8-2786121",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 108,
+    "occurrences": 3,
+    "chapters": [
+      26
+    ]
+  }
+}

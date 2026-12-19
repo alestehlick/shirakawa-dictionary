@@ -1,0 +1,38 @@
+{
+  "id": "U+9598",
+  "kanji": "閘",
+  "on_readings_romaji": [
+    "kō",
+    "ō"
+  ],
+  "kun_readings_romaji": [
+    "suimon",
+    "hinokuchi"
+  ],
+  "meanings": [
+    "sluice gate"
+  ],
+  "explanation": "What distinguishes a sluice from an ordinary gate 門 is the use made of its closure. Lower the gate and water gathers behind it. Raise it a little and one can regulate how much passes through. Shirakawa finds a suggestion of closing things in the phonetic 甲, as in 匣, a box.\n\nAs a verb 閘 can mean shutting the gate. In chapter 72 the injunction concerns the space people live in. B writes 狹, which makes the danger of hemming them in particularly clear.",
+  "sources": [
+    {
+      "title": "字通 · 閘",
+      "url": "https://kotobank.jp/word/%E9%96%98-1312574#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 52,
+    "occurrences": 1,
+    "chapters": [
+      72
+    ]
+  }
+}

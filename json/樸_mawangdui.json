@@ -1,0 +1,46 @@
+{
+  "id": "U+6A38",
+  "kanji": "樸",
+  "on_readings_romaji": [
+    "boku",
+    "haku"
+  ],
+  "kun_readings_romaji": [
+    "araki",
+    "kiji",
+    "moto",
+    "sunao"
+  ],
+  "meanings": [
+    "plain timber",
+    "unadorned nature"
+  ],
+  "explanation": "The timber has already been stripped of bark and brought roughly to shape. What the craftsman has before him is still simply wood. Shirakawa hears the sound of stripping the surface in both phonetics, 菐 in 樸 and 卜 in 朴. The corresponding word for jade in the rough is 璞.\n\nThe wood still has its own character before it is worked into a particular utensil. Hence 樸 can describe the original simplicity of a person. Chapter 28 lets us watch the distinction emerge as the timber is divided and vessels take shape.",
+  "sources": [
+    {
+      "title": "字通 · 樸",
+      "url": "https://kotobank.jp/word/%E6%A8%B8-629369#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 29,
+    "occurrences": 8,
+    "chapters": [
+      57,
+      15,
+      19,
+      28,
+      32,
+      37
+    ]
+  }
+}

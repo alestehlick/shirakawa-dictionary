@@ -1,0 +1,39 @@
+{
+  "id": "U+5FD2",
+  "kanji": "忒",
+  "on_readings_romaji": [
+    "toku"
+  ],
+  "kun_readings_romaji": [
+    "kawaru",
+    "tagau",
+    "utagau"
+  ],
+  "meanings": [
+    "deviate",
+    "change"
+  ],
+  "explanation": "The same 弋 appears in 代, where one thing takes the place of another. Shirakawa suspects that this arrow with a cord attached was once thought to have the power to effect a change. In 忒 it gives the sound and stands beside the heart 心.\n\nA thing that changes may cease to agree with what it was or with the measure set for it. Chapter 28 has just spoken of serving as a pattern for the world. 不忒 means holding to that measure without deviation.",
+  "sources": [
+    {
+      "title": "字通 · 忒",
+      "url": "https://kotobank.jp/word/%E3%81%A8%E3%81%8F%E3%81%8B%E3%82%8F%E3%82%8B%E3%81%9F%E3%81%8C%E3%81%86%E3%81%86%E3%81%9F%E3%81%8C%E3%81%86-2789546",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 117,
+    "occurrences": 2,
+    "chapters": [
+      28
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "U+8F3F",
+  "kanji": "輿",
+  "on_readings_romaji": [
+    "yo"
+  ],
+  "kun_readings_romaji": [
+    "koshi",
+    "noseru",
+    "katsugu",
+    "kuruma"
+  ],
+  "meanings": [
+    "carriage",
+    "palanquin"
+  ],
+  "explanation": "Hands reach in from four sides and take hold of the vehicle 車 at its corners. The part they raise is the body of the carriage, the platform on which someone can ride.\n\nThe bearers were called 輿人. What they said among themselves came to count as the voice of the people, hence 輿論, public opinion. At the end of the question in chapter 62, 輿 serves as a particle. B writes 與 there.",
+  "sources": [
+    {
+      "title": "字通 · 輿",
+      "url": "https://kotobank.jp/word/%E8%BC%BF-500981#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 42,
+    "occurrences": 1,
+    "chapters": [
+      62
+    ]
+  }
+}

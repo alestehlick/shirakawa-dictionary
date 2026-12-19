@@ -1,0 +1,40 @@
+{
+  "id": "U+65C1",
+  "kanji": "旁",
+  "on_readings_romaji": [
+    "bō",
+    "hō"
+  ],
+  "kun_readings_romaji": [
+    "amaneshi",
+    "katawara",
+    "katayoru"
+  ],
+  "meanings": [
+    "on every side",
+    "beside"
+  ],
+  "explanation": "Shirakawa suspects that an early form joined 凡, suggesting wide diffusion, to the phonetic 方, with its sense of the four directions. In 万物旁作 in chapter 16, things spring up on every side.\n\nFollow the movement in just one direction and something branches off to the side. 旁 can then designate what is beside a thing. To incline too far to one side is to be partial.",
+  "sources": [
+    {
+      "title": "字通 · 旁",
+      "url": "https://kotobank.jp/word/%E6%97%81-571407#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 89,
+    "occurrences": 1,
+    "chapters": [
+      16
+    ]
+  }
+}

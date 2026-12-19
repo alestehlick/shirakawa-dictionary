@@ -1,0 +1,38 @@
+{
+  "id": "U+8822",
+  "kanji": "蠢",
+  "on_readings_romaji": [
+    "shun"
+  ],
+  "kun_readings_romaji": [
+    "ugomeku",
+    "oroka"
+  ],
+  "meanings": [
+    "stir",
+    "stupid"
+  ],
+  "explanation": "Beneath 春 the insects begin to move. The season supplies the sound, and an early text on ritual hears the first stirrings of life in the very word for spring. 蠢 can describe the small movements that show something is coming to life.\n\nIt can also describe a sluggish or foolish mind. Chapter 20 places the doubled word beside the speaker’s avowal of a fool’s heart. Where A repeats 蠢, B repeats the phonetic 春 alone.",
+  "sources": [
+    {
+      "title": "字通 · 蠢",
+      "url": "https://kotobank.jp/word/%E8%A0%A2-529628#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 96,
+    "occurrences": 2,
+    "chapters": [
+      20
+    ]
+  }
+}

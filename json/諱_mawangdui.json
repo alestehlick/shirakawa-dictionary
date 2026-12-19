@@ -1,0 +1,38 @@
+{
+  "id": "U+8AF1",
+  "kanji": "諱",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "imina",
+    "imu"
+  ],
+  "meanings": [
+    "avoid saying",
+    "a name withheld out of respect"
+  ],
+  "explanation": "The old rule on entering a house was to ask which names must go unspoken. Out of respect one avoided using a person’s private name. After death the avoidance could extend even to the characters with which the name was written.\n\n諱, formed with speech 言 and the phonetic 韋, thus came to name both the act of refraining from utterance and the very name withheld. In 忌諱 the range extends to prohibitions generally.",
+  "sources": [
+    {
+      "title": "字通 · 諱",
+      "url": "https://kotobank.jp/word/%E3%81%8D%E3%81%84%E3%81%BF%E3%81%AA%E3%81%84%E3%82%80-2785625",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 27,
+    "occurrences": 1,
+    "chapters": [
+      57
+    ]
+  }
+}

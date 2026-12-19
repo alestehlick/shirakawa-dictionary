@@ -1,0 +1,39 @@
+{
+  "id": "U+7E8D",
+  "kanji": "纍",
+  "on_readings_romaji": [
+    "rui"
+  ],
+  "kun_readings_romaji": [
+    "toraeru",
+    "tsunagu",
+    "matsuwaru"
+  ],
+  "meanings": [
+    "bind together",
+    "entangle"
+  ],
+  "explanation": "The thread 糸 below 畾 is used to wind about something. Shirakawa finds the idea of wrapping already in the phonetic. To wind a cord about a captive is to hold him fast, and 纍 can mean both capturing and keeping in bonds.\n\nA cord can also join one thing to the next. This gives the quieter senses of linking and continuing. The spelling alternates with 累, as it does between the two copies in chapter 20.",
+  "sources": [
+    {
+      "title": "字通 · 纍",
+      "url": "https://kotobank.jp/word/%E3%82%8B%E3%81%84%E3%81%A8%E3%82%89%E3%81%88%E3%82%8B%E3%81%A4%E3%81%AA%E3%81%90%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B-2791245",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 95,
+    "occurrences": 1,
+    "chapters": [
+      20
+    ]
+  }
+}

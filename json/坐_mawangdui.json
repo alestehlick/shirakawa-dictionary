@@ -1,0 +1,39 @@
+{
+  "id": "U+5750",
+  "kanji": "坐",
+  "on_readings_romaji": [
+    "za"
+  ],
+  "kun_readings_romaji": [
+    "suwaru",
+    "inagara"
+  ],
+  "meanings": [
+    "sit",
+    "be held answerable"
+  ],
+  "explanation": "Two people sit facing each other on opposite sides of 土. Shirakawa takes the central sign to be the earthen seat prepared to receive a deity. This is where the parties to a dispute sat to have their case heard.\n\nThat scene accounts for an otherwise puzzling use. To be seated as a party to a case is to be implicated in it, and one can be held answerable for an offence. In ordinary use the posture alone remains, as in 坐而進此, presenting something while seated.",
+  "sources": [
+    {
+      "title": "字通 · 坐",
+      "url": "https://kotobank.jp/word/%E5%9D%90-506888#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 41,
+    "occurrences": 2,
+    "chapters": [
+      62,
+      29
+    ]
+  }
+}

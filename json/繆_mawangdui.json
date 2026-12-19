@@ -1,0 +1,41 @@
+{
+  "id": "U+7E46",
+  "kanji": "繆",
+  "on_readings_romaji": [
+    "byū",
+    "boku",
+    "kyū",
+    "ryō"
+  ],
+  "kun_readings_romaji": [
+    "matou",
+    "ayamari"
+  ],
+  "meanings": [
+    "wind together",
+    "error"
+  ],
+  "explanation": "The old explanations begin with bundles of hemp. A thread 糸 passes round the strands, binds them and holds them together. 翏 supplies the sound. In 綢繆 the strands are so closely entwined that the winding seems continuous.\n\nThe word can describe people joined as closely as the threads. The use for an error belongs to an interchange with 謬. In chapter 25 its partner 繡 varies with it between the two silk copies.",
+  "sources": [
+    {
+      "title": "字通 · 繆",
+      "url": "https://kotobank.jp/word/%E7%B9%86-2790018",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 106,
+    "occurrences": 1,
+    "chapters": [
+      25
+    ]
+  }
+}

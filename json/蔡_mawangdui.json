@@ -1,0 +1,38 @@
+{
+  "id": "U+8521",
+  "kanji": "蔡",
+  "on_readings_romaji": [
+    "sai",
+    "satsu"
+  ],
+  "kun_readings_romaji": [
+    "kusamura",
+    "korosu"
+  ],
+  "meanings": [
+    "tangled growth of grass"
+  ],
+  "explanation": "The plant sign 艹 is joined to 祭, which Shirakawa takes as the phonetic in the word for a mass of grass. The grass has grown so thickly that its stems lie in disorder. Other ancient uses of the written form have a different history.\n\nThe doubled 蔡蔡 in chapter 20 becomes easier to read when the two silk copies are placed together. B has 察察 at this point. The people who see every detail so clearly are set against the speaker’s own dimness.",
+  "sources": [
+    {
+      "title": "字通 · 蔡",
+      "url": "https://kotobank.jp/word/%E3%81%95%E3%81%84%E3%81%95%E3%81%A4%E3%81%8F%E3%81%95%E3%82%80%E3%82%89%E3%81%93%E3%82%8D%E3%81%99-2786990",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 98,
+    "occurrences": 2,
+    "chapters": [
+      20
+    ]
+  }
+}

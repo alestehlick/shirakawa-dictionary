@@ -209,7 +209,7 @@ def render_sources(data: dict) -> str:
         suffix = f" — {html.escape(note)}" if note else ""
         items.append(f'<li><a href="{html.escape(url, quote=True)}" rel="noopener noreferrer">{title}</a>{suffix}</li>')
     return ('\n    <aside class="entry-sources" aria-label="Sources">'
-            '<h3>Sources</h3><p>English summary of Shirakawa’s analysis.</p><ul>'
+            '<h3>Sources</h3><p>' + html.escape(data.get('source_intro') or 'English summary of Shirakawa’s analysis.') + '</p><ul>'
             + "".join(items) + '</ul></aside>')
 
 def write_if_changed(path: Path, content: str) -> bool:

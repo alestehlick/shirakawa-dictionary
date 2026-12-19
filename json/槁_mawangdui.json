@@ -1,0 +1,38 @@
+{
+  "id": "U+69C1",
+  "kanji": "槁",
+  "on_readings_romaji": [
+    "kō"
+  ],
+  "kun_readings_romaji": [
+    "kareru",
+    "kawaku"
+  ],
+  "meanings": [
+    "wither",
+    "dry up"
+  ],
+  "explanation": "In explaining 槁, Shirakawa takes the phonetic 高 as an image of bones bleached bare. With 木 he sees that condition transferred to a tree. What is left of the branches when the sap has gone is like the dry frame of a body.\n\nThe comparison can run in either direction. The Zhuangzi describes a man’s form as like a withered skeleton. In chapter 76 it is the stiffness of a plant after death that makes the comparison telling.",
+  "sources": [
+    {
+      "title": "字通 · 槁",
+      "url": "https://kotobank.jp/word/%E6%A7%81-2786730",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 57,
+    "occurrences": 1,
+    "chapters": [
+      76
+    ]
+  }
+}

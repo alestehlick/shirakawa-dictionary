@@ -1,0 +1,38 @@
+{
+  "id": "U+8A6C",
+  "kanji": "詬",
+  "on_readings_romaji": [
+    "kō"
+  ],
+  "kun_readings_romaji": [
+    "haji",
+    "nonoshiru"
+  ],
+  "meanings": [
+    "disgrace",
+    "revile"
+  ],
+  "explanation": "The phonetic 后 brings with it a sense of the stain of humiliation, familiar also in 垢. Speech 言 makes that humiliation something one person can inflict on another in words.\n\nViewed from the speaker’s side, 詬 is to revile. What the other person bears is the insult or disgrace. In chapter 78 the person fit to preside over a state is prepared to bear its disgrace.",
+  "sources": [
+    {
+      "title": "字通 · 詬",
+      "url": "https://kotobank.jp/word/%E8%A9%AC-2786716",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 59,
+    "occurrences": 1,
+    "chapters": [
+      78
+    ]
+  }
+}

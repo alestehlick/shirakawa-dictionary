@@ -1,0 +1,47 @@
+{
+  "id": "U+5475",
+  "kanji": "呵",
+  "on_readings_romaji": [
+    "ka"
+  ],
+  "kun_readings_romaji": [
+    "semeru",
+    "shikaru"
+  ],
+  "meanings": [
+    "call out",
+    "rebuke"
+  ],
+  "explanation": "In 可 a branch strikes the vessel holding a written prayer. Shirakawa understands the blow as a demand that the prayer be fulfilled. With 口 beside this phonetic, the insistence can be heard in a voice calling out or taking someone to task.\n\nIn the silk text 呵 often gives voice to a pause. In 忽呵望呵 it marks the same exhalation twice. Neither addresses a person in anger.",
+  "sources": [
+    {
+      "title": "字通 · 呵",
+      "url": "https://kotobank.jp/word/%E5%91%B5-456309#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 63,
+    "occurrences": 32,
+    "chapters": [
+      4,
+      6,
+      14,
+      15,
+      17,
+      20,
+      21,
+      25,
+      34,
+      35
+    ]
+  }
+}

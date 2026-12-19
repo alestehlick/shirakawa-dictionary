@@ -1,0 +1,42 @@
+{
+  "id": "U+5FFD",
+  "kanji": "忽",
+  "on_readings_romaji": [
+    "kotsu"
+  ],
+  "kun_readings_romaji": [
+    "tachimachi",
+    "yurugase",
+    "kasuka"
+  ],
+  "meanings": [
+    "in a flash",
+    "faint",
+    "heedless"
+  ],
+  "explanation": "Shirakawa places 忽 among words that catch the way something happens. In an instant a thing is there, yet the impression it leaves may be too faint to grasp. He relates this elusive state to the expression 恍惚. The heart 心 accompanies the phonetic 勿.\n\n忽 also describes a failure to attend to something. Shirakawa connects that use with an older related spelling in which a vessel of prayers is opened heedlessly. In chapter 21 it is the fleeting quality of the impression that matters.",
+  "sources": [
+    {
+      "title": "字通 · 忽",
+      "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 82,
+    "occurrences": 5,
+    "chapters": [
+      14,
+      20,
+      21
+    ]
+  }
+}

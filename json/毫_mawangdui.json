@@ -1,0 +1,38 @@
+{
+  "id": "U+6BEB",
+  "kanji": "毫",
+  "on_readings_romaji": [
+    "gō"
+  ],
+  "kun_readings_romaji": [
+    "fude",
+    "wazuka"
+  ],
+  "meanings": [
+    "fine hair",
+    "the slightest amount"
+  ],
+  "explanation": "The lower part is 毛, hair. An abbreviated 高 supplies the sound. An animal’s new coat in autumn was prized as an image of fineness. Mencius speaks of eyesight keen enough to discern the very tip of one of those hairs.\n\nIn 毫末, the beginning of the great tree in chapter 64, scarcely anything is visible yet. Animal hair also furnished the tip of the writing brush, so that 毫 could name the brush itself.",
+  "sources": [
+    {
+      "title": "字通 · 毫",
+      "url": "https://kotobank.jp/word/%E6%AF%AB-493899#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 44,
+    "occurrences": 1,
+    "chapters": [
+      64
+    ]
+  }
+}

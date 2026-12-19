@@ -1,0 +1,41 @@
+{
+  "id": "U+5B30",
+  "kanji": "嬰",
+  "on_readings_romaji": [
+    "ei"
+  ],
+  "kun_readings_romaji": [
+    "midorigo",
+    "kubikazari",
+    "kakeru"
+  ],
+  "meanings": [
+    "infant",
+    "necklace"
+  ],
+  "explanation": "The two shells 貝 above 女 belong to a necklace. Shirakawa takes it to be a protective charm hung about the neck of a newborn girl. The shell ornament and the little one who wore it could both be called 嬰.\n\nThe name of the child survives in 嬰児. The action of putting the necklace on also left its mark in the senses of hanging something about a person, encircling and linking together.",
+  "sources": [
+    {
+      "title": "字通 · 嬰",
+      "url": "https://kotobank.jp/word/%E5%AC%B0-171169#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 69,
+    "occurrences": 3,
+    "chapters": [
+      10,
+      20,
+      28
+    ]
+  }
+}

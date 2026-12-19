@@ -1,0 +1,48 @@
+{
+  "id": "U+6F5A",
+  "kanji": "潚",
+  "on_readings_romaji": [
+    "shuku",
+    "shū",
+    "shō"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "deep and clear"
+  ],
+  "explanation": "The spelling of the exclamation in chapter 4 varies even among transcriptions of A. One gives 潚, the other 瀟. B supplies a particularly useful comparison, 淵. Shirakawa describes the older form of 淵 as water turning back upon itself in a pool. The word can convey both depth and stillness.\n\nThis helps one hear the exclamation about the depth of the Way. The circling water belongs to the explanation of 淵. The strokes of 潚 show the water sign with 肅.",
+  "sources": [
+    {
+      "title": "字通 · 淵",
+      "url": "https://kotobank.jp/word/%E6%B7%B5-447269#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 淵"
+    },
+    {
+      "title": "漢字辞典オンライン · 潚",
+      "url": "https://kanji.jitenon.jp/kanjiy/15837",
+      "accessed": "2026-12-19",
+      "note": "Japanese reading and lexical reference"
+    },
+    {
+      "title": "Academia Sinica · 老子甲本, 4",
+      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 62,
+    "occurrences": 1,
+    "chapters": [
+      4
+    ]
+  }
+}

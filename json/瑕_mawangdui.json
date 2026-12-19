@@ -1,0 +1,36 @@
+{
+  "id": "U+7455",
+  "kanji": "瑕",
+  "on_readings_romaji": [
+    "ka"
+  ],
+  "kun_readings_romaji": [
+    "kizu"
+  ],
+  "meanings": [
+    "flaw"
+  ],
+  "explanation": "The phonetic 叚 shows the cutting out of rough jade. Beside 玉 it brings us close enough to the stone to notice a little reddish mark or a fine crack. Such a slight defect in the jade is a 瑕.\n\nA flaw in conduct or a fault in speech can be just as revealing. In chapter 27 the perfect speaker leaves no such mark for another person to detect.",
+  "sources": [
+    {
+      "title": "字通 · 瑕",
+      "url": "https://kotobank.jp/word/%E7%91%95-456327#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 112,
+    "occurrences": 1,
+    "chapters": [
+      27
+    ]
+  }
+}

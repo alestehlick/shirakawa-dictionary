@@ -1,0 +1,42 @@
+{
+  "id": "U+660F",
+  "kanji": "昏",
+  "on_readings_romaji": [
+    "kon"
+  ],
+  "kun_readings_romaji": [
+    "kure",
+    "yoru",
+    "kurai"
+  ],
+  "meanings": [
+    "dusk",
+    "dim"
+  ],
+  "explanation": "Shirakawa sees in 氏 the little knife with which meat was apportioned at a clan meal. What now looks like the sun 日 may have been the piece of meat itself. Oracle texts already use 昏 for the time of day opposite dawn. Many important rites began at dusk.\n\nA wedding united two clans and was held in the evening. Both circumstances may help explain why 昏 once served for 婚. As light fails, outlines also become indistinct. Applied to the mind, 昏 describes the loss of clarity.",
+  "sources": [
+    {
+      "title": "字通 · 昏",
+      "url": "https://kotobank.jp/word/%E6%98%8F-505780#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 28,
+    "occurrences": 4,
+    "chapters": [
+      57,
+      14,
+      18,
+      20
+    ]
+  }
+}

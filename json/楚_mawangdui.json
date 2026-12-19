@@ -1,0 +1,40 @@
+{
+  "id": "U+695A",
+  "kanji": "楚",
+  "on_readings_romaji": [
+    "so"
+  ],
+  "kun_readings_romaji": [
+    "shiba",
+    "muchi",
+    "kurushimu"
+  ],
+  "meanings": [
+    "brushwood",
+    "switch",
+    "pain"
+  ],
+  "explanation": "In the early poems 楚 is brushwood that can be cut and gathered in bundles. 林 gives the growth of woody stems and 疋 the sound. In chapter 30 these shrubs and the thorns 棘 come up together on ground occupied by troops.\n\nA stem cut from such a bush could be used as a switch. The word followed it from the shrub to the instrument of punishment and then to the suffering a blow inflicts. 楚 is also the name of the ancient southern state.",
+  "sources": [
+    {
+      "title": "字通 · 楚",
+      "url": "https://kotobank.jp/word/%E6%A5%9A-89056#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 119,
+    "occurrences": 1,
+    "chapters": [
+      30
+    ]
+  }
+}

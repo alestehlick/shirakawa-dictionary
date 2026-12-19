@@ -1,0 +1,38 @@
+{
+  "id": "U+7261",
+  "kanji": "牡",
+  "on_readings_romaji": [
+    "bo",
+    "bō"
+  ],
+  "kun_readings_romaji": [
+    "osu"
+  ],
+  "meanings": [
+    "male animal"
+  ],
+  "explanation": "The mark now written 土 beside 牛 represents the male organ. Oracle scribes could add the same mark to a sheep, a pig or a deer. The corresponding sign for a female, still visible in 牝, was 匕. The animal could change while the distinction remained.\n\nThe projecting part of a lock that fits into its counterpart could also be called 牡.",
+  "sources": [
+    {
+      "title": "字通 · 牡",
+      "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 22,
+    "occurrences": 2,
+    "chapters": [
+      55,
+      61
+    ]
+  }
+}

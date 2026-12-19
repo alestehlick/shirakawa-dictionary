@@ -1,0 +1,39 @@
+{
+  "id": "U+61FC",
+  "kanji": "懼",
+  "on_readings_romaji": [
+    "ku",
+    "gu"
+  ],
+  "kun_readings_romaji": [
+    "osoreru",
+    "odoroku"
+  ],
+  "meanings": [
+    "fear",
+    "take fright"
+  ],
+  "explanation": "In 瞿 a startled bird 隹 looks to either side. The two eyes at the top hold our attention on that instant of alarm. Early bronze inscriptions could use 瞿 itself for fear.\n\nWhen the sign for the heart 忄 is added, the sound stays with 瞿 and the feeling that makes the bird look about becomes explicit. The verb may also take an object. In chapter 74 the question is how the threat of death could frighten people.",
+  "sources": [
+    {
+      "title": "字通 · 懼",
+      "url": "https://kotobank.jp/word/%E6%87%BC-482054#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 55,
+    "occurrences": 1,
+    "chapters": [
+      74
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "U+62F1",
+  "kanji": "拱",
+  "on_readings_romaji": [
+    "kyō"
+  ],
+  "kun_readings_romaji": [
+    "komaneku",
+    "kakaeru"
+  ],
+  "meanings": [
+    "cup both hands together"
+  ],
+  "explanation": "The two hands in 共 lift an offering between them. 共 gives 拱 its sound, and 扌 singles out the gesture. In greeting or reverence one draws the hands together in front of the body.\n\nThe space enclosed by the hands can also serve as a measure. A tree may be a whole embrace in girth. In chapter 62 it is the size of a ceremonial jade disc that we are invited to gauge with our hands.",
+  "sources": [
+    {
+      "title": "字通 · 拱",
+      "url": "https://kotobank.jp/word/%E6%8B%B1-477612#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 40,
+    "occurrences": 1,
+    "chapters": [
+      62
+    ]
+  }
+}

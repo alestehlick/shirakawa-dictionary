@@ -1,0 +1,36 @@
+{
+  "id": "U+75B5",
+  "kanji": "疵",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "kizu"
+  ],
+  "meanings": [
+    "blemish"
+  ],
+  "explanation": "An old expression speaks of blowing the hairs apart to look for a 疵. The defect is so slight that a person intent on finding fault must go out of the way to uncover it. The phonetic 此 suggests the same smallness as in 些細, while 疒 places the mark on the body.\n\nFrom a flaw in a surface one passes to a fault in a person, and then to the act of speaking ill of someone.",
+  "sources": [
+    {
+      "title": "字通 · 疵",
+      "url": "https://kotobank.jp/word/%E7%96%B5-515251#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 70,
+    "occurrences": 1,
+    "chapters": [
+      10
+    ]
+  }
+}

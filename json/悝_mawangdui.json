@@ -1,0 +1,39 @@
+{
+  "id": "U+609D",
+  "kanji": "悝",
+  "on_readings_romaji": [
+    "kai",
+    "ri"
+  ],
+  "kun_readings_romaji": [
+    "ureeru",
+    "tawamureru"
+  ],
+  "meanings": [
+    "grieve",
+    "jest"
+  ],
+  "explanation": "The Book of Odes twice writes 里 where the sense is sorrow. Shirakawa thinks this is the early word preserved in 悝. Its sound is still heard in the reading *ri*, and the added heart 忄 makes the feeling explicit.\n\nThe apparently contrary sense of joking belongs to an interchange with 詼. The last word of the speaker’s self-description in chapter 20 is uncertain. A ends with 悝 and B with 鄙.",
+  "sources": [
+    {
+      "title": "字通 · 悝",
+      "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%84%E3%82%8A%E3%81%86%E3%82%8C%E3%81%88%E3%82%8B%E3%81%9F%E3%82%8F%E3%82%80%E3%82%8C%E3%82%8B-2785058",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 99,
+    "occurrences": 1,
+    "chapters": [
+      20
+    ]
+  }
+}

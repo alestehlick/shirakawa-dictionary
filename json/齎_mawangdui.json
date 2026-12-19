@@ -1,0 +1,40 @@
+{
+  "id": "U+9F4E",
+  "kanji": "齎",
+  "on_readings_romaji": [
+    "sei",
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "motarasu",
+    "okuru"
+  ],
+  "meanings": [
+    "bring",
+    "hand over"
+  ],
+  "explanation": "A gift has to be carried to its recipient. The valuables 貝 in 齎 are seen in the course of that journey, with 斉 in its older form 齊 supplying the sound. One could bring an offering to a god or a present to another person. Goods placed in the grave accompanied the dead.\n\n齎 can also name the possessions a traveller carries. That is the force of 齎 in chapter 53, where the well fed carry more wealth than they need.",
+  "sources": [
+    {
+      "title": "字通 · 齎",
+      "url": "https://kotobank.jp/word/%E9%BD%8E-2788216",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 17,
+    "occurrences": 3,
+    "chapters": [
+      53,
+      27
+    ]
+  }
+}

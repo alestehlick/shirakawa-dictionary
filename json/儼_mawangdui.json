@@ -1,0 +1,37 @@
+{
+  "id": "U+513C",
+  "kanji": "儼",
+  "on_readings_romaji": [
+    "gen"
+  ],
+  "kun_readings_romaji": [
+    "ogosoka",
+    "tsutsushimu"
+  ],
+  "meanings": [
+    "solemn and composed"
+  ],
+  "explanation": "The figure 亻 holds the head high and carries the body with care. The phonetic 嚴, now 厳, recalls a rite in which vessels of prayer are set out to receive a deity. Shirakawa sees in 儼 the bearing appropriate to that occasion.\n\nChapter 15 offers a quieter way to recognize the same composure. Think of someone entering another person’s house as a guest, attentive to every movement.",
+  "sources": [
+    {
+      "title": "字通 · 儼",
+      "url": "https://kotobank.jp/word/%E5%84%BC-2786446",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 85,
+    "occurrences": 1,
+    "chapters": [
+      15
+    ]
+  }
+}

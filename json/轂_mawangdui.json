@@ -1,0 +1,36 @@
+{
+  "id": "U+8F42",
+  "kanji": "轂",
+  "on_readings_romaji": [
+    "koku"
+  ],
+  "kun_readings_romaji": [
+    "koshiki"
+  ],
+  "meanings": [
+    "hub"
+  ],
+  "explanation": "The phonetic surrounding 車 evokes, for Shirakawa, the husk left when the grain has been removed. The shell remains and the middle is empty. Look at a wheel from the side and the likeness becomes clear.\n\nAll the spokes meet the outer surface of the hub. Through the opening at its centre passes the axle. Shirakawa cites chapter 11 of the Laozi here. The spokes need the solid wood to hold them, and the wheel needs the opening to turn.",
+  "sources": [
+    {
+      "title": "字通 · 轂",
+      "url": "https://kotobank.jp/word/%E8%BD%82-499032#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 74,
+    "occurrences": 1,
+    "chapters": [
+      11
+    ]
+  }
+}

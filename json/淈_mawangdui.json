@@ -1,0 +1,38 @@
+{
+  "id": "U+6DC8",
+  "kanji": "淈",
+  "on_readings_romaji": [
+    "kotsu"
+  ],
+  "kun_readings_romaji": [
+    "nigoru",
+    "midareru"
+  ],
+  "meanings": [
+    "stir up",
+    "run out"
+  ],
+  "explanation": "Dig into the mud at the bottom and the water 氵 clouds over. Shirakawa hears in 屈 the sound it has in 堀, a place dug out. One can speak either of stirring up the sediment or of the water becoming turbid. The word also describes throwing things into disorder.\n\nIn 虚而不淈 in chapter 5 a different use matters. 淈 can stand for 屈 in the sense of coming to an end. Empty though the bellows are, their supply is never exhausted.",
+  "sources": [
+    {
+      "title": "字通 · 淈",
+      "url": "https://kotobank.jp/word/%E3%81%93%E3%81%A4%E3%81%AB%E3%81%94%E3%82%8B%E3%81%BF%E3%81%A0%E3%82%8C%E3%82%8B-2786850",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 65,
+    "occurrences": 1,
+    "chapters": [
+      5
+    ]
+  }
+}

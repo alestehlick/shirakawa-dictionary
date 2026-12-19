@@ -1,0 +1,53 @@
+{
+  "id": "U+5698",
+  "kanji": "嚘",
+  "on_readings_romaji": [
+    "yū",
+    "u"
+  ],
+  "kun_readings_romaji": [],
+  "meanings": [
+    "choke up",
+    "lose one’s voice"
+  ],
+  "explanation": "The infant in chapter 55 cries all day. What the negative 不 denies is the failure of the voice one might expect to follow. Both transcriptions have 嚘, with the mouth 口 at the left.\n\nThe received wording has 嗄. Shirakawa explains that word as the breaking of the voice after crying, and mentions an older writing with 憂 for a word of crying. That comparison is especially close to the form on the silk. The cry continues without breaking.",
+  "sources": [
+    {
+      "title": "字通 · 嗄",
+      "url": "https://kotobank.jp/word/%E5%97%84-2786924",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "comparison with 嗄"
+    },
+    {
+      "title": "漢字辞典オンライン · 嚘",
+      "url": "https://kanji.jitenon.jp/kanjiy/13570",
+      "accessed": "2026-12-19",
+      "note": "Japanese reading and lexical reference"
+    },
+    {
+      "title": "Mawangdui B · 55",
+      "url": "https://ctext.org/text.pl?if=gb&node=83090&show=parallel",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "老子道德經校釋 · 55",
+      "url": "https://ctext.org/wiki.pl?chapter=521392&if=gb&remap=gb",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "comparison",
+    "reading_order": 24,
+    "occurrences": 1,
+    "chapters": [
+      55
+    ]
+  }
+}

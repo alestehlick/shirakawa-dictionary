@@ -1,0 +1,38 @@
+{
+  "id": "U+7AED",
+  "kanji": "竭",
+  "on_readings_romaji": [
+    "ketsu"
+  ],
+  "kun_readings_romaji": [
+    "tsukiru",
+    "horobiru"
+  ],
+  "meanings": [
+    "exhaust",
+    "run dry"
+  ],
+  "explanation": "Shirakawa begins with the ritual ground marked by 立. He hears in the phonetic 曷 a sense of bringing something to a stop, as in 遏 and 歇, and suggests that 竭 once meant carrying a rite of restraint through to completion at its appointed place.\n\nThe enduring sense is exhaustion. One may put forth all one’s strength, or a supply may give out. In chapter 39 a valley once full of water threatens to run dry. Both transcriptions write 渴 at this point.",
+  "sources": [
+    {
+      "title": "字通 · 竭",
+      "url": "https://kotobank.jp/word/%E7%AB%AD-2786280",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 2,
+    "occurrences": 1,
+    "chapters": [
+      39
+    ]
+  }
+}

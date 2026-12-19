@@ -1,0 +1,38 @@
+{
+  "id": "U+6E19",
+  "kanji": "渙",
+  "on_readings_romaji": [
+    "kan"
+  ],
+  "kun_readings_romaji": [
+    "chiru",
+    "hanareru"
+  ],
+  "meanings": [
+    "scatter",
+    "disperse"
+  ],
+  "explanation": "Water 氵 in 渙 breaks away with a rush. Shirakawa tentatively sees childbirth in the phonetic 奐. What he finds especially significant in the words he compares is the force with which something comes forth.\n\nThe force loosens what was held together and sends it in different directions. Thus the word can describe the dispersal of water or the breaking up of a gathering. The reading edition uses 渙 to introduce the comparison in chapter 15. Both supplied transcriptions have 浼 in that position.",
+  "sources": [
+    {
+      "title": "字通 · 渙",
+      "url": "https://kotobank.jp/word/%E6%B8%99-469071#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 86,
+    "occurrences": 1,
+    "chapters": [
+      15
+    ]
+  }
+}

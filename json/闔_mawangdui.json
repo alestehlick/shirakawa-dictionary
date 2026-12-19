@@ -1,0 +1,39 @@
+{
+  "id": "U+95D4",
+  "kanji": "闔",
+  "on_readings_romaji": [
+    "kō"
+  ],
+  "kun_readings_romaji": [
+    "tojiru",
+    "osameru",
+    "subete"
+  ],
+  "meanings": [
+    "shut",
+    "the whole"
+  ],
+  "explanation": "In 盍 a lid comes down over a vessel. It gives 闔 both its sound and the action now performed at a gateway 門. 闔 can be the leaf of the gate or the act of drawing it shut. In chapter 10 it answers to 啓, opening.\n\nOnce the gate is closed, everything within it can be taken together. 闔邑 embraces the entire town, 闔国 the whole country.",
+  "sources": [
+    {
+      "title": "字通 · 闔",
+      "url": "https://kotobank.jp/word/%E9%97%94-2786784",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 71,
+    "occurrences": 1,
+    "chapters": [
+      10
+    ]
+  }
+}

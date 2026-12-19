@@ -1,0 +1,39 @@
+{
+  "id": "U+65B2",
+  "kanji": "斲",
+  "on_readings_romaji": [
+    "taku",
+    "choku"
+  ],
+  "kun_readings_romaji": [
+    "kiru",
+    "chiribameru"
+  ],
+  "meanings": [
+    "hew",
+    "carve"
+  ],
+  "explanation": "Shirakawa sees a shield with a hollowed contour on the left and a cutting tool 斤 on the right. The shields of different clans could be distinguished by their shapes and carved designs. The tool cuts the surface to give it a pattern.\n\nThe word ranges from hewing timber to carving its finer detail. Chapter 74 brings the reader close to the edge of the tool. Someone who presumes to do the master carpenter’s cutting is liable to wound his own hand.",
+  "sources": [
+    {
+      "title": "字通 · 斲",
+      "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%A1%E3%82%88%E3%81%8F%E3%81%8D%E3%82%8B%E3%81%A1%E3%82%8A%E3%81%B0%E3%82%81%E3%82%8B-2788811",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-19",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "editorial_revision": {
+    "batch": "mawangdui-reading-2026",
+    "date": "2026-12-19",
+    "decision": "created",
+    "evidence": "headword",
+    "reading_order": 56,
+    "occurrences": 2,
+    "chapters": [
+      74
+    ]
+  }
+}
