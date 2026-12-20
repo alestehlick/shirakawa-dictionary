@@ -1,43 +1,35 @@
 {
   "id": "U+6F5A",
   "kanji": "潚",
-  "on_readings_romaji": [
-    "shuku",
-    "shū",
-    "shō"
-  ],
+  "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "deep and clear"
+    "deep as a pool"
   ],
-  "explanation": "The spelling of the exclamation in chapter 4 varies even among transcriptions of A. One gives 潚, the other 瀟. B supplies a particularly useful comparison, 淵. Shirakawa describes the older form of 淵 as water turning back upon itself in a pool. The word can convey both depth and stillness.\n\nThis helps one hear the exclamation about the depth of the Way. The circling water belongs to the explanation of 淵. The strokes of 潚 show the water sign with 肅.",
+  "explanation": "Beside 潚呵 in the silk reading one may set the words 淵乎, ‘how deep.’ The old figure at the right of 淵 shows water turning back upon itself. The figure could once stand alone for a deep pool.\n\nWhat first strikes one about such a pool may be its stillness. One looks into the water and cannot tell how far down it goes. In the words 淵乎 the depth of the pool has become a way of speaking of the fathomless depth of the Way.",
   "sources": [
     {
       "title": "字通 · 淵",
       "url": "https://kotobank.jp/word/%E6%B7%B5-447269#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "comparison with 淵"
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "漢字辞典オンライン · 潚",
-      "url": "https://kanji.jitenon.jp/kanjiy/15837",
-      "accessed": "2026-12-19",
-      "note": "Japanese reading and lexical reference"
-    },
-    {
-      "title": "Academia Sinica · 老子甲本, 4",
-      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
-      "accessed": "2026-12-19"
+      "title": "字通 · 淵乎",
+      "url": "https://kotobank.jp/word/%E6%B7%B5%E4%B9%8E-2794691",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "source_intro": "The explanation of depth belongs to 淵 and the parallel expression 淵乎.",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "comparison",
     "reading_order": 62,
     "occurrences": 1,

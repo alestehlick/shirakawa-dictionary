@@ -12,22 +12,48 @@
     "call out",
     "rebuke"
   ],
-  "explanation": "In 可 a branch strikes the vessel holding a written prayer. Shirakawa understands the blow as a demand that the prayer be fulfilled. With 口 beside this phonetic, the insistence can be heard in a voice calling out or taking someone to task.\n\nIn the silk text 呵 often gives voice to a pause. In 忽呵望呵 it marks the same exhalation twice. Neither addresses a person in anger.",
+  "explanation": "In 可 a written prayer lies in the little vessel 口. A branch is brought down upon the vessel to urge the god to grant the prayer. There are two sides to the act. The worshipper presses his demand, and the god, in granting it, gives his assent. It is the assent that we ordinarily express by 可.\n\n呵 takes up the insistence of the worshipper. The demand is made aloud, in a voice that calls upon someone to answer for what he has done or has failed to do. Hence the force of 呵 in calling out sharply to a person and in scolding him. 可 gives the sound as well.",
   "sources": [
     {
       "title": "字通 · 呵",
       "url": "https://kotobank.jp/word/%E5%91%B5-456309#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 可",
+      "url": "https://gaus.livedoor.biz/archives/5864296.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
+    },
+    {
+      "title": "字統 · 口",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+      "work": "字統",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "p. 284, quoted excerpt"
+    },
+    {
+      "title": "字通 · 訶",
+      "url": "https://kotobank.jp/word/%E8%A8%B6-2784956",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 63,
     "occurrences": 32,

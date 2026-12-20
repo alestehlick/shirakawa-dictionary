@@ -12,22 +12,38 @@
     "exhaust",
     "run dry"
   ],
-  "explanation": "Shirakawa begins with the ritual ground marked by 立. He hears in the phonetic 曷 a sense of bringing something to a stop, as in 遏 and 歇, and suggests that 竭 once meant carrying a rite of restraint through to completion at its appointed place.\n\nThe enduring sense is exhaustion. One may put forth all one’s strength, or a supply may give out. In chapter 39 a valley once full of water threatens to run dry. Both transcriptions write 渴 at this point.",
+  "explanation": "In the early form of 立 a short line beneath the feet marks the place where a person stands. Here it is probably the appointed place for a rite. 曷 gives the sound and recalls the cry addressed to the spirit of a dead person to arrest its harmful activity. The cry itself is 喝. Its effect in bringing something to a stop is expressed in 歇.\n\n竭 appears to have meant carrying the rite through to the very end. What comes to the fore in 竭 is the completeness of the action. To 竭力 is to exert oneself until no strength remains in reserve. Of a supply of water, 竭 means to run dry.",
   "sources": [
     {
       "title": "字通 · 竭",
       "url": "https://kotobank.jp/word/%E7%AB%AD-2786280",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 立",
+      "url": "https://kotobank.jp/word/%E7%AB%8B-561147#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 歇",
+      "url": "https://kotobank.jp/word/%E6%AD%87-2786276",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 2,
     "occurrences": 1,

@@ -13,28 +13,23 @@
     "stump",
     "dull"
   ],
-  "explanation": "檮, also printed 梼, joins wood 木 to the phonetic 壽, now 寿. One old explanation concerns a tree that has been cut through, the stump left after felling. The word also occurs in descriptions of a person slow to understand.\n\nNeither sense by itself explains 檮策 in chapter 27. A writes 檮策 and B 篿策. The clause concerns the implements a skilled reckoner can dispense with. The variation cautions against trying to recover the implement from the shape of 檮 alone.",
+  "explanation": "When a tree is cut down, the part left standing is a 檮. 木 is the tree. 壽, now written 寿, gives the sound it has in 濤. The old expression 檮柮 names a piece of timber cut off short.\n\nThe word is also used of hard wood. In speaking of a person, 檮昧 describes the dullness of one who understands little.",
   "sources": [
     {
       "title": "字通 · 檮",
       "url": "https://kotobank.jp/word/%E6%AA%AE-2789493",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank",
       "note": "also written 梼"
-    },
-    {
-      "title": "漢字ペディア · 檮",
-      "url": "https://www.kanjipedia.jp/kanji/0005240400",
-      "accessed": "2026-12-19"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "form in article",
     "reading_order": 113,
     "occurrences": 1,

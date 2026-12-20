@@ -10,24 +10,33 @@
     "hiku"
   ],
   "meanings": [
-    "draw toward oneself"
+    "attach",
+    "draw close"
   ],
-  "explanation": "The bow in 乃 has had its string released. When the hand 扌 is added, Shirakawa thinks we may be seeing the archer fitting the string to the bow again. 乃 thus gives the sound and suggests what the hand brings into contact.\n\nThe older senses include coming close and touching, as well as drawing something towards oneself. In chapter 38, when no one responds to the gestures of courtesy, a man bares his arm and gives a pull. The transcriptions write the simpler 乃 here.",
+  "explanation": "The bent line of 乃 is probably the outline of a bow from which the string has been released. In 扔 a hand 扌 is added to the figure of the bow. The word is explained as ‘to attach.’ What the hand does is probably to slip the loop of the loose string back over the tip of the bow. 乃 gives the sound.\n\n乃 and 扔 thus appear to have named opposite conditions of the bow. In the wider use of 扔 one can still distinguish the contact of one thing with another and the pull of the hand that draws it close.",
   "sources": [
     {
       "title": "字通 · 扔",
       "url": "https://kotobank.jp/word/%E3%81%98%E3%82%88%E3%81%86%E3%81%A4%E3%81%8F%E3%82%88%E3%82%8B%E3%81%B2%E3%81%8F-2787881",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 乃",
+      "url": "https://kotobank.jp/word/%E4%B9%83-556269",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 1,
     "occurrences": 1,

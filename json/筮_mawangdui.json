@@ -11,22 +11,22 @@
   "meanings": [
     "divine by stalks"
   ],
-  "explanation": "Above the ritual specialist 巫 are the stalks used to consult the oracle. The stalks were counted out and the results combined to obtain the figures of the Book of Changes. 筮 can name the stalks or the act of consulting them.\n\nThere is no consultation in 大曰筮 in chapter 25. The next words lead us from 筮 to distance and from distance to return. The received text writes 逝, to go on one’s way, where both silk transcriptions have 筮.",
+  "explanation": "Above the figure of the diviner 巫 are the stalks with which the divination is made. They are represented by 竹. The stalks themselves are called 筮, in Japanese *medogi*, and so is the act of consulting the oracle by their means.\n\nIn the divination of the *Book of Changes* a figure is built up line by line. The distinction between odd and even numbers seems to have entered into the procedure at an early stage. Even in the words attached to the lines there are traces of the older practice of consulting the tortoise shell, from which divination by stalks probably arose.",
   "sources": [
     {
       "title": "字通 · 筮",
       "url": "https://kotobank.jp/word/%E7%AD%AE-85470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 107,
     "occurrences": 2,

@@ -11,22 +11,38 @@
   "meanings": [
     "change"
   ],
-  "explanation": "In 兪 a surgeon uses a blade to draw fluid from the body into a basin. Of all that is involved in the operation, it is the passage from here to there that Shirakawa singles out in 渝. 兪 supplies the sound and water 氵 the setting.\n\nA change of place gives way to a change of condition. Clear water turning turbid is an old example. A person who remains true to a charge is described as 不渝, unchanged.",
+  "explanation": "The sound element 兪 pictures the removal of pus from a wound. A knife opens the wound and the fluid passes from the body into a basin. The movement from one place to another survives in 輸, to convey something in a vehicle.\n\nIn 渝 the passage is from one condition to another. The water sign 氵 recalls the old example of clear water turning turbid. A change of heart or a departure from one’s undertaking can likewise be called 渝. In an old song a man who has received a charge is praised for remaining true to it, 不渝.",
   "sources": [
     {
       "title": "字通 · 渝",
       "url": "https://kotobank.jp/word/%E6%B8%9D-1430595#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 兪",
+      "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 輸",
+      "url": "https://kotobank.jp/word/%E8%BC%B8-526061#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 6,
     "occurrences": 1,

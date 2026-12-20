@@ -13,22 +13,30 @@
     "say",
     "cloud"
   ],
-  "explanation": "In the oracle forms a dragon has hidden its head in a cloud. A curl of its tail still hangs in sight below. 云 was itself the early writing of ‘cloud’. The later 雲 adds the sign for rain.\n\nThe very common use in speech has a different history. Shirakawa relates the sound of 云 to words of saying such as 曰. At the end of 聖人之言云 in chapter 78, 云 introduces the words we are about to hear.",
+  "explanation": "In the oracle inscriptions a dragon has hidden its head in a cloud. Below the cloud one can still see the curl of its tail. 云 was the early way of writing ‘cloud.’ The sign for rain 雨 was later placed above the figure to form 雲.\n\nIn an expression such as 古人云, ‘the men of old say,’ 云 writes a word close in sound to 曰 and 謂. It is by this use of the figure for its sound that 云 has come to be so familiar as a verb of saying.",
   "sources": [
     {
       "title": "字通 · 云",
       "url": "https://kotobank.jp/word/%E4%BA%91-442497#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 雲",
+      "url": "https://kotobank.jp/word/%E9%9B%B2-56087#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 58,
     "occurrences": 1,

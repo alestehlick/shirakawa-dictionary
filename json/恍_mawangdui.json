@@ -6,17 +6,17 @@
   ],
   "kun_readings_romaji": [],
   "meanings": [
-    "indistinct",
-    "entranced"
+    "entranced",
+    "indistinct"
   ],
-  "explanation": "The pair 恍惚 names a condition in which one senses something without seeing it clearly. Shirakawa illustrates it from chapter 21 of the Laozi. Even as one says how indistinct the Way is, one speaks of an image within it.\n\nThe reading in chapter 14 reverses the order to 惚恍. B writes 忽望 there, and 望 and 忽 alternate again in chapter 21. Reading the two passages together is more illuminating than assigning a separate image to each half of the pair.",
+  "explanation": "In the old spelling 怳惚 the first character has 兄 beside the heart 忄. The figure 兄 is a person bearing on the head a vessel containing a prayer. At the coming of the god the worshipper is carried out of himself. 怳 describes his state of absorption. The expression is also written 恍惚.\n\nThe same words can convey the indistinctness of what is perceived in such a state. The *Laozi* uses them in both orders. In 惚恍 there is an image, yet one cannot single out any object of which it is the image.",
   "sources": [
     {
       "title": "字通 · 恍惚",
       "work": "普及版 字通",
       "url": "https://kotobank.jp/word/%E3%81%93%E3%81%86%E3%81%93%E3%81%A4-2806414",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     },
     {
@@ -24,30 +24,31 @@
       "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "the paired expression as used in chapter 21"
-    },
-    {
-      "title": "字通 · 忽",
-      "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "work": "普及版 字通",
-      "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "漢字ペディア · 恍",
-      "url": "https://www.kanjipedia.jp/kanji/0002212900",
-      "accessed": "2026-12-19",
-      "note": "Japanese reading and lexical reference"
+      "title": "字通 · 怳",
+      "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%88%E3%81%86%E3%81%93%E3%81%86%E3%81%86%E3%81%A4%E3%81%A8%E3%82%8A%E3%81%99%E3%82%8B-2785858",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 惚恍",
+      "url": "https://kotobank.jp/word/%E6%83%9A%E6%81%8D-2819605",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa discusses the pair 恍惚. The comparison with the silk spellings is editorial.",
+  "source_intro": "The ritual figure belongs to 怳. The articles on the paired words include the passages with 恍.",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "comparison",
     "reading_order": 84,
     "occurrences": 1,

@@ -11,22 +11,31 @@
     "god of grain",
     "grain"
   ],
-  "explanation": "Beside the grain stalk 禾, Shirakawa recognizes in the phonetic a figure of the divinity of the fields. He gives priority to this agricultural power. The word also named a principal cereal, which he identifies as sorghum.\n\nThe Zhou revered their ancestor 后稷 as a god of agriculture. Paired with 社, the god of the soil, 稷 gave a name to the two powers on which the people depended. To take charge of the 社稷 was to take charge of the state.",
+  "explanation": "The figure to the right of 禾 in 稷 represents the divinity who presided over the fields. It also gives the sound. The ancestor of the house of Zhou, worshipped as the god of agriculture, bore the name 后稷. The name 稷 was also given to sorghum, the tall grain held to be foremost among the five grains.\n\n社 was the god of the soil and 稷 the god of the crops it bore. A country had its own altars to the two gods. To speak of preserving the 社稷 was to speak of preserving the country itself.",
   "sources": [
     {
       "title": "字通 · 稷",
       "url": "https://kotobank.jp/word/%E7%A8%B7-1175357#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 来",
+      "url": "https://gaus.livedoor.biz/archives/27504495.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 60,
     "occurrences": 1,

@@ -10,22 +10,31 @@
   "meanings": [
     "scorpion"
   ],
-  "explanation": "Shirakawa reads the old figure as a scorpion. The curve of its tail must have been particularly vivid to an early reader. A poem in the Book of Odes compares the curls of a young woman’s hair to a 蠆.\n\nIn chapter 55 it is the sting that matters. The scorpion is among the creatures that leave the infant unharmed.",
+  "explanation": "The older figure shows a scorpion with its tail curled up over its back. The shape of the tail was so familiar that an old song could describe a young woman’s curled hair by comparing it to a 蠆.\n\nA similar figure, 萬, now 万, was used from very early times for the number ten thousand. The addition of 虫 beneath it distinguishes the name of the creature itself. 蠆 can also refer to the sting.",
   "sources": [
     {
       "title": "字通 · 蠆",
       "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%84%E3%81%95%E3%81%9D%E3%82%8A-2788780",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 万",
+      "url": "https://gaus.livedoor.biz/archives/25906582.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 21,
     "occurrences": 1,

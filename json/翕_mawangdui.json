@@ -9,25 +9,33 @@
     "au"
   ],
   "meanings": [
-    "come together",
+    "move as one",
     "close"
   ],
-  "explanation": "A flock takes wing all at once. 羽 gives us the wings and the phonetic 合 the accordance of many movements. Shirakawa recalls Confucius describing the opening of a piece of music. All the instruments enter together, their sounds already in accord.\n\nThere is also a use shared with 闔, to close. That is the use to hear in chapter 36, where what is to be drawn together is first stretched open.",
+  "explanation": "A flock of birds rises from the ground. Many wings 羽 move, yet the birds seem to take flight in a single movement. 合 gives the sound of 翕 and expresses the accord of their movements. The word can also be used of the swiftness with which the birds gather in one place.\n\nAn old description of music uses 翕 of the very beginning of a performance. At the first instant the several instruments sound together. One hears in the agreement of their notes what one saw in the flight of the birds.\n\nWhere 翕 means ‘to close,’ it is used in common with 闔.",
   "sources": [
     {
       "title": "字通 · 翕",
       "url": "https://kotobank.jp/word/%E7%BF%95-2785768",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 闔",
+      "url": "https://kotobank.jp/word/%E9%97%94-2786784",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 124,
     "occurrences": 1,

@@ -1,42 +1,43 @@
 {
   "id": "U+92BC",
   "kanji": "銼",
-  "on_readings_romaji": [
-    "sa"
-  ],
+  "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "file down",
-    "blunt"
+    "blunt an edge"
   ],
-  "explanation": "The metal sign 金 distinguishes 銼, a file or the act of filing, from 挫 with the hand. The two share 坐. In explaining 挫, Shirakawa draws attention to the lowered position of someone seated, and to the word’s force of checking or breaking something.\n\nChapter 4 writes 銼其兌. The usual reading takes 兌 here as 鋭, a keen edge. Compare the parallel wording 挫其鋭 in the reading of chapter 56. One can picture the edge being taken down until it can no longer cut.",
+  "explanation": "The same sign 坐 stands beside 金 in 銼 and beside the hand 扌 in 挫. Its force in 挫 is easiest to see when one considers the two movements of rising and sitting down. To sit is to bring oneself low. 挫 is to bring something down, to break the force with which it was pressing forward.\n\nThe parallel wording 挫其鋭 gives a sense to the silk phrase 銼其兌. The point of a blade is 鋭. To blunt it is to deprive it of its power to pierce. In speaking of desire, the same expression suggests checking its keenness.",
   "sources": [
     {
       "title": "字通 · 挫",
       "url": "https://kotobank.jp/word/%E6%8C%AB-506890#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "comparison with 挫"
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "漢字辞典オンライン · 銼",
-      "url": "https://kanji.jitenon.jp/kanjip/7655",
-      "accessed": "2026-12-19",
-      "note": "Japanese reading and lexical reference"
+      "title": "字通 · 同塵",
+      "url": "https://kotobank.jp/word/%E5%90%8C%E5%A1%B5-338952",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "Academia Sinica · 老子甲本, 4",
-      "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
-      "accessed": "2026-12-19"
+      "title": "字通 · 鋭",
+      "url": "https://kotobank.jp/word/%E9%8B%AD-442931#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "source_intro": "The comparison concerns 挫 and the parallel passage quoted under 同塵.",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "comparison",
     "reading_order": 64,
     "occurrences": 1,

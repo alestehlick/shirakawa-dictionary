@@ -10,22 +10,22 @@
   "meanings": [
     "thirty"
   ],
-  "explanation": "Three signs for ten, 十, share a single horizontal stroke. The result can be read at a glance as three tens. The joined form occurs already on oracle bones and bronzes.\n\nShirakawa notes it in another silk work from Mawangdui, the letters and speeches of the Warring States strategists. In chapter 11 here, the thirty things being counted are the spokes of a wheel.",
+  "explanation": "Three signs for ten 十 stand side by side, their cross strokes meeting in a single line. The three uprights remain distinct, and one reads the figure as three tens, ‘thirty.’\n\nThe single character 卅 was already in use in the oracle and bronze inscriptions. It is still in use in the silk manuscripts from Mawangdui.",
   "sources": [
     {
       "title": "字通 · 卅",
       "url": "https://kotobank.jp/word/%E5%8D%85-2788506",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 72,
     "occurrences": 1,

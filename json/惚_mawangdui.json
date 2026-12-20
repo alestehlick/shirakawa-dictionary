@@ -12,22 +12,38 @@
     "indistinct",
     "entranced"
   ],
-  "explanation": "The phonetic 忽 already describes an impression so fleeting that one scarcely knows what one has perceived. With the heart 忄 added, the word can describe the state of the person absorbed in such an impression.\n\nShirakawa cites the pairing of 恍 and 惚 in chapter 21 to convey how hard it is to apprehend the Way. The silk reading here has 望 and 忽. In Japanese the verb *horeru* describes being captivated by someone.",
+  "explanation": "The word 忽 can be used of an impression so fleeting that one scarcely knows what one has perceived. In 惚 it gives the sound, and a further sign for the heart 忄 is placed beside it.\n\nThe *Laozi* brings the two words 恍 and 惚 together in speaking of the Way. There is something there, yet one cannot quite make out its form. The same expression 恍惚 can be used of the person to whom things appear in this way, his mind so absorbed that he is hardly aware of his surroundings. In Japanese 惚れる, *horeru*, is to be captivated by someone.",
   "sources": [
     {
       "title": "字通 · 惚",
       "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 忽",
+      "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 恍惚",
+      "url": "https://kotobank.jp/word/%E3%81%93%E3%81%86%E3%81%93%E3%81%A4-2806414",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 83,
     "occurrences": 1,

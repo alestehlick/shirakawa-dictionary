@@ -10,28 +10,31 @@
   "meanings": [
     "embroidery"
   ],
-  "explanation": "繡, also printed 繍, shows the phonetic 肅 beside the silk thread 糸. Shirakawa sees in 肅 the making of an intricate pattern, the kind of design worked on a shield. Transferred to cloth, the design is made with stitches of coloured thread.\n\nIn chapter 25 繡呵 is paired with 繆呵. The silk B transcription gives a different pair of sounds, 蕭 and 漻. The spelling alone gives little reason to imagine embroidered fabric there.",
+  "explanation": "In 肅, now written 粛, a hand holds a brush 聿 over an intricate design. Among the things on which such fine patterns were worked were the shields of the old clans. In 繡 the design is worked in coloured threads 糸 upon cloth. 肅 gives the sound as well.\n\nCeremonial robes were adorned in this way. In an old account of the crafts the embroiderer’s work is called 繡 when all five colours are present in the pattern. The simpler spelling 綉 uses 秀 for the sound.",
   "sources": [
     {
       "title": "字通 · 繡・綉",
       "url": "https://kotobank.jp/word/%E7%B6%89-3240913",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank",
       "note": "first article, with 肅. Compare the spelling 綉"
     },
     {
-      "title": "漢字ペディア · 繡",
-      "url": "https://www.kanjipedia.jp/kanji/0003153300",
-      "accessed": "2026-12-19"
+      "title": "字通 · 斲",
+      "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%A1%E3%82%88%E3%81%8F%E3%81%8D%E3%82%8B%E3%81%A1%E3%82%8A%E3%81%B0%E3%82%81%E3%82%8B-2788811",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "form in article",
     "reading_order": 105,
     "occurrences": 1,

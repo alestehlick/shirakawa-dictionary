@@ -11,22 +11,38 @@
   "meanings": [
     "potter’s clay"
   ],
-  "explanation": "What distinguishes 埴 among kinds of earth 土 is that it clings together. The potter can press it into a shape and the mass will hold. 直 supplies the sound also heard in 植 and 殖.\n\nThe craftsmen of an early manual who worked this clay made objects for burials and vessels for sacrifice. In chapter 11 the clay holds its shape around an empty space. It is this space that a vessel offers for use.",
+  "explanation": "Of the many kinds of earth 土, the potter wants one whose particles cling to one another. Such earth is called 埴. 直 gives the sound it has in 植 and 殖.\n\nThe old name for the potter was 摶埴之工, ‘the craftsman who gathers clay into a ball.’ What his hands have pressed together he can now knead and draw out, 埏, to form the sides of a vessel. Among the vessels made in this way were those used in sacrifice and those buried with the dead.",
   "sources": [
     {
       "title": "字通 · 埴",
       "url": "https://kotobank.jp/word/%E5%9F%B4-603838#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 摶",
+      "url": "https://kotobank.jp/word/%E6%91%B6-2788872",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 埏",
+      "url": "https://kotobank.jp/word/%E3%81%88%E3%82%93%E3%81%9B%E3%82%93%E3%81%93%E3%81%AD%E3%82%8B-2784769",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 76,
     "occurrences": 2,

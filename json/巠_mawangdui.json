@@ -10,22 +10,31 @@
   "meanings": [
     "warp threads"
   ],
-  "explanation": "The threads have been stretched lengthwise on a loom. What looks like 工 at the foot of the graph is the crosspiece about which they are wound. Shirakawa singles out the tension that keeps them straight from top to bottom. 巠 is the early form of 經, now 経.\n\nChapter 26 makes a different use of the graph. Where A sets 巠 against 重, B gives 輕, now 軽, with 巠 as its phonetic. The opposition is between light and heavy. The threads of the loom explain 巠 itself, while the paired copies establish how to read it here.",
+  "explanation": "The upright lines in 巠 are the threads of the warp stretched on a loom. What looks like 工 at the foot of the character is the crosspiece round which the ends of the threads are wound. It keeps them taut from top to bottom. 巠 was the early form of 經, now written 経.\n\nSometimes it is the upright line that is preserved in the characters to which 巠 gives its sound. The stem of a plant, 莖, now 茎, and the neck 頸 both rise from below to support what is above them. In 勁 one feels the strength of the thread drawn tight.",
   "sources": [
     {
       "title": "字通 · 巠",
       "url": "https://kotobank.jp/word/%E3%81%91%E3%81%84%E3%81%9F%E3%81%A6%E3%81%84%E3%81%A8-2786121",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 軽",
+      "url": "https://gaus.livedoor.biz/archives/9986430.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 108,
     "occurrences": 3,

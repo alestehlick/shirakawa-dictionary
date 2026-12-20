@@ -1,45 +1,43 @@
 {
   "id": "U+7E86",
   "kanji": "纆",
-  "on_readings_romaji": [
-    "boku"
-  ],
+  "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "twisted cord"
+    "cord in 纆約"
   ],
-  "explanation": "Several strands are twisted together to make a single strong cord. The thread 糸 in 纆 tells us the material, while 墨 gives the sound. In 纆約 the cord is named beside what one does with it. Shirakawa explains 約 as passing something around a bundle to bind it.\n\nThis is the force of the example in chapter 27. The skilled person binds without a length of cord, yet no one can undo the binding.",
+  "explanation": "The two characters of 纆約 have 糸 in common. In its old form 糸 is a little bundle of threads. A cord can be passed round a number of things and drawn tight until it holds them together. The act of binding them in this way is 約.\n\nThe words on either side of 纆約 bring the action before us. 結 is to tie the knot and 解 to undo it. The man who knows how to bind, we are told, dispenses with the cord, yet what he has bound cannot be undone.",
   "sources": [
     {
       "title": "字通 · 約",
       "url": "https://kotobank.jp/word/%E7%B4%84-647769#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "comparison with 約"
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
       "title": "字通 · 糸",
       "url": "https://kotobank.jp/word/%E7%B3%B8-31651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "comparison with 糸"
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "漢字辞典オンライン · 纆",
-      "url": "https://kanji.jitenon.jp/kanjis/9148",
-      "accessed": "2026-12-19",
-      "note": "Japanese reading and lexical reference"
+      "title": "字通 · 結",
+      "url": "https://kotobank.jp/word/%E7%B5%90-490234",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "source_intro": "The comparison concerns the cord in 纆約 and the actions expressed by 結 and 約.",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "comparison",
     "reading_order": 114,
     "occurrences": 1,

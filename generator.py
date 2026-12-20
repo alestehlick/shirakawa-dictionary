@@ -38,7 +38,7 @@ TEMPLATE = """<!doctype html>
   <div class="text-col">
 {wide_image_html}
 {category_html}
-    <div class="readings"><b>Kun:</b> {kun} &nbsp;|&nbsp; <b>On:</b> {on}</div>
+    {readings_html}
     <div class="meanings">{meanings}</div>
     <h3>Explanation</h3>
     {explanation_html}{sources_html}
@@ -195,10 +195,22 @@ def render_explanation(raw_text: str, kanji_to_file: dict[str, str], self_kanji:
         for paragraph in paragraphs if paragraph
     )
 
+def render_readings(data: dict, kun: list, on: list) -> str:
+    fields = []
+    for label, values in (("Kun", kun), ("On", on)):
+        if values or "source_intro" not in data:
+            fields.append(f"<b>{label}:</b> " + html.escape(", ".join(values)))
+    if not fields:
+        return ""
+    return '<div class="readings">' + " &nbsp;|&nbsp; ".join(fields) + '</div>'
+
+
 def render_sources(data: dict) -> str:
     sources = data.get("sources") or []
     if not sources:
         return ""
+    intro = data.get("source_intro", "English summary of Shirakawa’s analysis.")
+    paragraph = "<p>" + html.escape(intro) + "</p>" if intro else ""
     items = []
     for source in sources:
         url = source["url"]
@@ -209,7 +221,7 @@ def render_sources(data: dict) -> str:
         suffix = f" — {html.escape(note)}" if note else ""
         items.append(f'<li><a href="{html.escape(url, quote=True)}" rel="noopener noreferrer">{title}</a>{suffix}</li>')
     return ('\n    <aside class="entry-sources" aria-label="Sources">'
-            '<h3>Sources</h3><p>' + html.escape(data.get('source_intro') or 'English summary of Shirakawa’s analysis.') + '</p><ul>'
+            '<h3>Sources</h3>' + paragraph + '<ul>'
             + "".join(items) + '</ul></aside>')
 
 def write_if_changed(path: Path, content: str) -> bool:
@@ -276,7 +288,7 @@ def build() -> None:
             )
         page = TEMPLATE.format(
             kanji=html.escape(kanji), category_html=category_html,
-            kun=html.escape(", ".join(kun)), on=html.escape(", ".join(on)),
+            readings_html=render_readings(data, kun, on),
             meanings=html.escape(meanings),
             explanation_html=render_explanation(data.get("explanation") or "", kanji_to_file, kanji),
             sources_html=render_sources(data), images_html=images_html,

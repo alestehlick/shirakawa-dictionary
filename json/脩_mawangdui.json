@@ -13,22 +13,39 @@
     "strips of dried meat",
     "set in order"
   ],
-  "explanation": "In the purification rite pictured by 攸, branches were gathered into a bundle for washing the body. Shirakawa sees a likeness between those branches and the long, even strips of dried meat 肉 bound together as a ceremonial gift. The gift was called 束脩. The length of the strips accounts for the sense ‘long’.\n\nThe same rite lies behind 修, the state of having been cleansed. 脩 and 修 often exchange places. In 脩除 in chapter 10 it is this sense of cleansing that belongs with the question of a blemish.",
+  "explanation": "In the rite of purification pictured in 攸 the back was washed with water. Long slender branches were gathered into a bundle for the purpose. With 木 the bundle of branches is written 條, now 条. With 肉 in its place we have 脩.\n\nThe likeness is in the way the meat was prepared. It was cut into long even strips, dried and tied together for presentation as a gift. Such a bundle was a 束脩. A vestige of the custom survives in the Japanese *noshi* attached to a formal gift. The length of the strips also accounts for the use of 脩 in the sense ‘long.’\n\n攸 gives the sound. The cleansing accomplished by the rite is expressed in 修, and in the sense of putting oneself or one’s affairs in order the two characters were often used for one another.",
   "sources": [
     {
       "title": "字通 · 脩",
       "url": "https://kotobank.jp/word/%E8%84%A9-526157#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 攸",
+      "url": "https://kotobank.jp/word/%E6%94%B8-2790815",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 修",
+      "url": "https://gaus.livedoor.biz/archives/13024460.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 19,
     "occurrences": 6,

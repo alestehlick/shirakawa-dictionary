@@ -13,22 +13,30 @@
   "meanings": [
     "lean on"
   ],
-  "explanation": "Imagine trying to stand a large curved blade upright on its own. In 奇, the phonetic of 倚, Shirakawa sees just such a blade with a handle. Its shape leaves it unstable. Here the figure at the left is a person 亻 who needs something to lean against.\n\nA bodily inclination becomes dependence on a support. In chapter 58 the support on which good fortune leans is misfortune itself.",
+  "explanation": "奇 shows a large curved blade with a handle. Such a blade will hardly stand upright by itself. The difficulty of keeping its balance enters into the meaning of 倚, where 奇 gives the sound and 亻 is a person leaning against a support.\n\nOne can lean to one side or rest one’s weight on something beside one. The first movement gives the sense of an inclination or bias. In the second it is the support that matters. To rely on another person is to lean on someone who will bear part of the weight.",
   "sources": [
     {
       "title": "字通 · 倚",
       "url": "https://kotobank.jp/word/%E5%80%9A-2784491",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 畸",
+      "url": "https://kotobank.jp/word/%E7%95%B8-2785582",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 31,
     "occurrences": 1,

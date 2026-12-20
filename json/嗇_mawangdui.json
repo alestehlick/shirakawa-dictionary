@@ -11,22 +11,40 @@
   "meanings": [
     "husband one’s resources"
   ],
-  "explanation": "The harvest 來 is being put away in a granary. Shirakawa begins with the storehouse itself. The person responsible for the grain was a 嗇夫, a title once borne by an agricultural officer.\n\nTo put something by is to refrain from using it all at once. That restraint is the virtue commended in chapter 59. Carried to the point of being unwilling to part with anything, the same impulse becomes the miserliness of 吝嗇.",
+  "explanation": "In the old form of 嗇 the grain 來 has been brought in from the fields and placed in a granary. The word first names the storehouse itself. An official charged with the care of the harvest was called a 嗇夫.\n\nThere is a difference between gathering in a crop and keeping it in store. What has been put away must be made to last. 嗇 accordingly takes on the sense of husbanding one’s means, taking out only as much as is needed. When reluctance to part with anything prevails, the same word expresses the meanness of a miser, 吝嗇.",
   "sources": [
     {
       "title": "字通 · 嗇",
       "url": "https://kotobank.jp/word/%E5%97%87-2787938",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 倉",
+      "url": "https://gaus.livedoor.biz/archives/15113576.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
+    },
+    {
+      "title": "常用字解 · 来",
+      "url": "https://gaus.livedoor.biz/archives/27504495.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 35,
     "occurrences": 2,

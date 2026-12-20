@@ -12,22 +12,30 @@
     "avoid saying",
     "a name withheld out of respect"
   ],
-  "explanation": "The old rule on entering a house was to ask which names must go unspoken. Out of respect one avoided using a person’s private name. After death the avoidance could extend even to the characters with which the name was written.\n\n諱, formed with speech 言 and the phonetic 韋, thus came to name both the act of refraining from utterance and the very name withheld. In 忌諱 the range extends to prohibitions generally.",
+  "explanation": "On entering a household a visitor was expected to ask which names he should avoid pronouncing. To call someone by his personal name might be a grave breach of respect. After his death the avoidance could extend even to the written characters of the name.\n\n諱 combines 言, speech, with 韋 as its sound element. It means to refrain from uttering a name and also designates the very name that must go unspoken, the *imina*. The familiar change from 紲 to 絏 in Tang writing avoided 世, a character in the emperor’s personal name 世民.\n\nWhat one is reluctant to speak of can be a painful matter or a fault one wishes to conceal. 諱 extends to this more general reserve about what one says.",
   "sources": [
     {
       "title": "字通 · 諱",
       "url": "https://kotobank.jp/word/%E3%81%8D%E3%81%84%E3%81%BF%E3%81%AA%E3%81%84%E3%82%80-2785625",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 紲",
+      "url": "https://kotobank.jp/word/%E7%B4%B2-2788297",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 27,
     "occurrences": 1,

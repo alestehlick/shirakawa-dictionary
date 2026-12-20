@@ -14,22 +14,30 @@
     "faint",
     "heedless"
   ],
-  "explanation": "Shirakawa places 忽 among words that catch the way something happens. In an instant a thing is there, yet the impression it leaves may be too faint to grasp. He relates this elusive state to the expression 恍惚. The heart 心 accompanies the phonetic 勿.\n\n忽 also describes a failure to attend to something. Shirakawa connects that use with an older related spelling in which a vessel of prayers is opened heedlessly. In chapter 21 it is the fleeting quality of the impression that matters.",
+  "explanation": "One has barely caught sight of something before it is gone. 忽 can express the suddenness with which it appeared, ‘in a flash,’ or the faintness of the impression one has of it. In 恍惚 the impression is so indistinct that one can scarcely say what it was. 勿 above 心 gives the sound.\n\nThere is another use of 忽 in 忽略, to give a matter less attention than it deserves. A clue to this sense of heedlessness lies in an old way of writing the word. It shows a vessel containing a prayer being opened without the care due to a sacred object.",
   "sources": [
     {
       "title": "字通 · 忽",
       "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 惚",
+      "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 82,
     "occurrences": 5,

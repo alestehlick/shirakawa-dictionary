@@ -12,23 +12,31 @@
     "baleful utterance",
     "portent"
   ],
-  "explanation": "The figure in 夭 bends as a woman dances in a rite. In 訞 this phonetic is joined to 言, bringing the words spoken in the rite to the fore. Shirakawa associates them with the power of a curse.\n\nSuch speech could be uncanny or bode harm. 訞 shares this wider sense of the ominous with 妖. In chapter 58 it is what goodness may turn into. The word at this point is a restoration.",
+  "explanation": "In 夭 the head is inclined and the body bent to one side. It is the attitude of a woman dancing in a rite. The same figure gives the sound in 妖 and 訞. With 言 the attention falls on the words she utters as she dances.\n\n訞 is speech believed to have the power to bring harm, a malediction or an uncanny pronouncement of impending evil. The word can name the misfortune itself. It is also used of words skilfully contrived to mislead.",
   "sources": [
     {
       "title": "字通 · 訞",
       "url": "https://kotobank.jp/word/%E3%82%88%E3%81%86%E3%82%8F%E3%81%96%E3%82%8F%E3%81%84%E3%81%BE%E3%81%8C%E3%81%94%E3%81%A8-3240938#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank",
       "note": "second article, 言 and 夭"
+    },
+    {
+      "title": "字通 · 夭",
+      "url": "https://kotobank.jp/word/%E5%A4%AD-652684#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 32,
     "occurrences": 1,

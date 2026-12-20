@@ -10,22 +10,39 @@
   "meanings": [
     "hub"
   ],
-  "explanation": "The phonetic surrounding 車 evokes, for Shirakawa, the husk left when the grain has been removed. The shell remains and the middle is empty. Look at a wheel from the side and the likeness becomes clear.\n\nAll the spokes meet the outer surface of the hub. Through the opening at its centre passes the axle. Shirakawa cites chapter 11 of the Laozi here. The spokes need the solid wood to hold them, and the wheel needs the opening to turn.",
+  "explanation": "When grain has been threshed out, the husk that held the kernel is left empty. This empty casing is 㱿, the element that gives 轂 its sound. With 禾 inside it the character is 穀, the grain still in its husk. In 轂 the place of 禾 is taken by 車.\n\nThe part of the wheel that answers to the husk is its hub. Round the outside of the hub the ends of the spokes are fitted into the wood. It is in this sense that the *Laozi* speaks of thirty spokes sharing a single hub. The hollow at the centre is left free for the axle.",
   "sources": [
     {
       "title": "字通 · 轂",
       "url": "https://kotobank.jp/word/%E8%BD%82-499032#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 穀",
+      "url": "https://gaus.livedoor.biz/archives/11327735.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
+    },
+    {
+      "title": "字通 · 輻",
+      "url": "https://kotobank.jp/word/%E8%BC%BB-617084#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 74,
     "occurrences": 1,

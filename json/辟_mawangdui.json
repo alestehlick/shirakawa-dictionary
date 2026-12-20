@@ -18,22 +18,31 @@
     "law",
     "ruler"
   ],
-  "explanation": "尸 shows a person in profile. Beside the waist is 辛, a slender curved knife with a handle. Shirakawa takes the little round form now written 口 to be the piece of flesh cut away in punishment.\n\nFrom a penalty imposed for an offence, 辟 came to denote the rule under which the sentence was passed, and hence the exercise of government. Bronze inscriptions also use it for a lord and for serving a lord. In 不辟兕虎 in chapter 50 it has the separate force of 避, to avoid.",
+  "explanation": "In the old form of 辟 a person is seen in profile, 尸, with a narrow curved knife 辛 at the waist. The little circle beside the body, now written 口, is the piece of flesh cut away. The injury made it impossible for the victim to stand straight. The twist of the body to one side can still be seen in the meaning of 避, to turn aside and make way.\n\n辟 was the name of the punishment. From the penalty imposed upon an offender the word passed to the law that prescribed it, and the administration of the law was one of the chief concerns of government. Thus 辟 can also mean ‘to govern.’\n\nThe bronze inscriptions use 辟 of the lord to whom a man owes service. Used as a verb of the man himself, it means ‘to serve,’ as in the words of one who had served the former kings.",
   "sources": [
     {
       "title": "字通 · 辟",
       "url": "https://kotobank.jp/word/%E8%BE%9F-624591#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 避",
+      "url": "https://gaus.livedoor.biz/archives/23810206.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 12,
     "occurrences": 1,

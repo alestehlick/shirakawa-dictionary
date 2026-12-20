@@ -13,22 +13,31 @@
     "dusk",
     "dim"
   ],
-  "explanation": "Shirakawa sees in 氏 the little knife with which meat was apportioned at a clan meal. What now looks like the sun 日 may have been the piece of meat itself. Oracle texts already use 昏 for the time of day opposite dawn. Many important rites began at dusk.\n\nA wedding united two clans and was held in the evening. Both circumstances may help explain why 昏 once served for 婚. As light fails, outlines also become indistinct. Applied to the mind, 昏 describes the loss of clarity.",
+  "explanation": "氏 was a small knife with a handle. After a sacrifice the meat was cut up with this knife and distributed to the members of the clan at their common meal. In the early form of 昏 the part below the knife, now written 日, may have been the piece of meat.\n\nThe important ceremonies of the clan often began at nightfall. The oracle inscriptions already use 昏 for the close of day, opposite 旦, the dawn. A wedding was a rite uniting two clans and was held in the evening. 昏 was long the ordinary way of writing the word now distinguished as 婚.\n\nAs daylight fades it becomes hard to make things out. Of the mind, 昏 describes a similar dimness in which the power of discrimination fails.",
   "sources": [
     {
       "title": "字通 · 昏",
       "url": "https://kotobank.jp/word/%E6%98%8F-505780#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 氏",
+      "url": "https://gaus.livedoor.biz/archives/12143947.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 28,
     "occurrences": 4,

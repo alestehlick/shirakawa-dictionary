@@ -8,24 +8,33 @@
     "mezurashii"
   ],
   "meanings": [
-    "irregular"
+    "remnant of a field",
+    "out of the ordinary"
   ],
-  "explanation": "When a field 田 has been divided into equal plots, a strip may remain that will fit none of them. That leftover piece is a 畸. The phonetic 奇 already suggests something that departs from a regular shape.\n\nA person who falls outside the ordinary run is a 畸人. In chapter 57 the contrast is with 正, the regular course of government. Warfare allows for a move the other side would hardly expect.",
+  "explanation": "When a field 田 has been divided into equal plots, there may be a strip left over that cannot be made into another plot of the same size. That remnant is 畸. The sound element 奇 already suggests a departure from a regular shape.\n\nThe word can be transferred almost without change to a person. A 畸人 is someone for whom the ordinary divisions of society seem to have left no fitting place. What distinguishes such a person may be simply that his ways are quite out of the common run.",
   "sources": [
     {
       "title": "字通 · 畸",
       "url": "https://kotobank.jp/word/%E7%95%B8-2785582",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 倚",
+      "url": "https://kotobank.jp/word/%E5%80%9A-2784491",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 26,
     "occurrences": 1,

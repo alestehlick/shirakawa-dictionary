@@ -13,27 +13,38 @@
     "heal",
     "assent"
   ],
-  "explanation": "In 兪, also written 俞, the vessel 舟 is a basin and 余 a surgical blade. In the bronze forms Shirakawa sees fluid being drawn off through an incision and collected in the basin. Once the pressure is relieved, the patient can recover. 兪 is an early spelling of 癒.\n\nTwo moments in the operation recur in related words. Moving the fluid from one place to another gives the idea of transfer in 輸. The relief felt afterwards appears with the heart in 愉. A separate early use of 兪 is the answer ‘yes’. In 動而兪出 in chapter 5 it has the comparative force of 愈, ‘all the more’.",
+  "explanation": "In the bronze forms of 兪 the vessel 舟 is a shallow basin. Beside it is 余, a surgical knife with a handle. An incision is made and the pus from the wound is drawn off into the basin. The operation brings about a cure, and 兪 was the early writing of 癒, ‘to heal.’\n\nThe related characters preserve different moments of the operation. In 輸 the contents of one place are carried over to another, as the fluid passes from the body into the vessel. In 愉 the pain has subsided and the heart is at ease. 兪 gives the sound in both.\n\nThe old books also use 兪 as a word of assent, ‘yes.’",
   "sources": [
     {
       "title": "字通 · 兪",
       "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "異體字字典 · 兪",
-      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=1437&la=0",
-      "accessed": "2026-12-19"
+      "title": "字通 · 愉",
+      "url": "https://kotobank.jp/word/%E6%84%89-650049#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 輸",
+      "url": "https://kotobank.jp/word/%E8%BC%B8-526061#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 66,
     "occurrences": 2,

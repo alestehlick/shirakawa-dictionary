@@ -10,22 +10,30 @@
   "meanings": [
     "cook by boiling"
   ],
-  "explanation": "Shirakawa sees in 亨 the pot in which food was cooked. The addition of fire, written 灬 below the pot, brings the cooking itself into view.\n\nThe image in chapter 60 is domestic and very exact. It asks us to think of a small fish cooking in a pot as we consider how to govern a great state.",
+  "explanation": "The old form of 亨 is the outline of a vessel in which food was cooked. In 烹 the vessel stands over a fire. The four strokes at the foot of the character are the form 火 takes in this position.\n\nWhile 亨 alone could name the act of cooking, the addition of the fire distinguishes this use of the old figure. 烹 means to cook food in the vessel, particularly to boil it.",
   "sources": [
     {
       "title": "字通 · 烹",
       "url": "https://kotobank.jp/word/%E7%83%B9-626923#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 亨",
+      "url": "https://kotobank.jp/word/%E4%BA%A8-493808#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 37,
     "occurrences": 1,

@@ -13,22 +13,31 @@
     "beginning",
     "exclamatory particle"
   ],
-  "explanation": "Shirakawa sees a halberd 戈 bearing a charm and, beside it, the vessel 口 containing a prayer. He suggests that the new weapon was consecrated before it was first put to use. The sense of an inauguration survives in bronze inscriptions that mark the beginning of a phase of the moon.\n\nThose inscriptions also use 哉 for its sound at the end of an utterance. In that position it can let the voice rise in wonder or in a question.",
+  "explanation": "The long oblique stroke belongs to a halberd 戈. The little cross at the top is 才, a charm attached to the weapon, and 口 is the vessel in which a prayer was placed. The occasion was probably the completion of a new weapon. Before it was put to use the charm was attached and the prayer recited to purify it.\n\nThe rite marked the beginning of its use. In the bronze inscriptions 哉 can mark the beginning of something quite different, the time in the month when the moon begins to give light.\n\nInscriptions also use 哉 for its sound at the end of an utterance. In this position it can give voice to wonder or turn a statement into a question.",
   "sources": [
     {
       "title": "字通 · 哉",
       "url": "https://kotobank.jp/word/%E5%93%89-464995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字統 · 口",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+      "work": "字統",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "p. 284, quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 92,
     "occurrences": 1,

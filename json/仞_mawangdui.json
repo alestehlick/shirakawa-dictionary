@@ -11,22 +11,22 @@
   "meanings": [
     "an armspan"
   ],
-  "explanation": "Stretch both arms out to the sides. The distance between the hands gives a measure called a *hiro* in Japanese. The older graph 尋 shows the arms, one above the other. Shirakawa regards 仞, with the person 亻 and the phonetic 刃, as a way of writing a closely related word.\n\nThe precise value of the measure varied. What matters for 百仞 in chapter 64 is that the great height is reckoned in spans of the human body. The spelling 仞 in chapter 76 occurs in quite another setting. B has 信 there, and a unit of measure would make little sense.",
+  "explanation": "The length of a person’s outstretched arms, from the fingertips of one hand to those of the other, served as a measure. In 尋 the two arms are drawn one above the other. In 仞 the person is represented by 亻 and the sound by 刃. The two words for the span were once close in sound as well as meaning.\n\nThe precise length assigned to a 仞 varied. The span could be used to reckon a height above the ground or to sound the depth of water. Used as a verb, 仞 means to measure such a distance.",
   "sources": [
     {
       "title": "字通 · 仞",
       "url": "https://kotobank.jp/word/%E4%BB%9E-536582#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 46,
     "occurrences": 2,

@@ -11,24 +11,41 @@
   ],
   "meanings": [
     "ritual cleansing",
-    "place"
+    "where"
   ],
-  "explanation": "A person stands with drops of water falling down the back. A hand at the right washes the body. Shirakawa reads the whole as a rite of purification, *misogi*. The branches used in washing appear in 條, now 条, and the state of being cleansed in 修.\n\nWith the heart added, 悠 expresses the ease of a mind refreshed. The common grammatical use of 攸 in the sense of 所, ‘the place where’ or ‘that which’, rests on a borrowing of the sound.",
+  "explanation": "The short stroke beside the figure of a person in 攸 was once a drop of water. Water is poured over the back and the hand on the right washes it. The washing is a rite of purification, in Japanese *misogi*.\n\nSeveral characters distinguish what takes place in the course of the rite. The washing itself is 滌. When the last trace of impurity has been removed, the person is 修. With 心 beneath the same figure, 悠 expresses the ease of heart that comes of being clean.\n\nWhen 攸 means ‘the place where’ or serves in the sense of 以, ‘by means of,’ the character has been borrowed for its sound.",
   "sources": [
     {
       "title": "字通 · 攸",
       "url": "https://kotobank.jp/word/%E6%94%B8-2790815",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 修",
+      "url": "https://gaus.livedoor.biz/archives/13024460.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
+    },
+    {
+      "title": "字通 · 脩",
+      "url": "https://kotobank.jp/word/%E8%84%A9-526157#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 81,
     "occurrences": 1,

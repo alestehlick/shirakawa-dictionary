@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "scope": "The 81 chapters of the Japanese study text. Editorial matter and witness copies excluded.",
+  "date": "2026-12-20",
+  "scope": "The 81 chapter bodies of the Japanese study reading, excluding the witness transcriptions and apparatus.",
   "base_index_sha256": "4441c86ce3f01b4e88c62ea556e44013ac3628c26af6aad42cd3ccaba410aec5",
   "old_count": 2255,
   "new_count": 124,
@@ -10,8 +10,8 @@
     {
       "kanji": "扔",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 1,
       "occurrences": 1,
@@ -24,17 +24,25 @@
           "url": "https://kotobank.jp/word/%E3%81%98%E3%82%88%E3%81%86%E3%81%A4%E3%81%8F%E3%82%88%E3%82%8B%E3%81%B2%E3%81%8F-2787881",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 乃",
+          "url": "https://kotobank.jp/word/%E4%B9%83-556269",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "9c6b82f41058355139f486441dd58a0ce53c1a0a2b17e1164ba190e5aba3fb86"
+      "sha256": "0ec2e8bd96f794393b711b282d3022de325ece4e549168e1a3d0e92efc31365a"
     },
     {
       "kanji": "竭",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 2,
       "occurrences": 1,
@@ -47,17 +55,33 @@
           "url": "https://kotobank.jp/word/%E7%AB%AD-2786280",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 立",
+          "url": "https://kotobank.jp/word/%E7%AB%8B-561147#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 歇",
+          "url": "https://kotobank.jp/word/%E6%AD%87-2786276",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "8ac45cbc594a0ca65ba0d1ed92e5c1bf8628a7b07d69d4e5558d6e4293a11e0e"
+      "sha256": "ffa6e4ca109f33ada6e6d45cdd138b2e51d3f8ebf279cadaef60bc59538a6070"
     },
     {
       "kanji": "蹶",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 3,
       "occurrences": 1,
@@ -70,17 +94,17 @@
           "url": "https://kotobank.jp/word/%E8%B9%B6-490295#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "b823b88c6bb76268e392fb8c4fa7f528c9e8cd2e277c32e5dc3c1aa359ba7b33"
+      "sha256": "9cabd04b783eff74123897fba8a1df19a9b97836e1be53cb10865014415b7a07"
     },
     {
       "kanji": "禄",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 4,
       "occurrences": 2,
@@ -93,22 +117,17 @@
           "url": "https://kotobank.jp/word/%E7%A6%84-663263#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
-        },
-        {
-          "title": "漢字ペディア · 禄",
-          "url": "https://www.kanjipedia.jp/kanji/0007387900",
-          "accessed": "2026-12-19"
         }
       ],
-      "sha256": "cccf49e01f8b6e7f6b96934fb145abb9dc85d7552fdcedfc540f0844544c7d7c"
+      "sha256": "cb7d92e031505ce476cba9204ef98ad37efd2487c46866b98b24d1b9a64a2153"
     },
     {
       "kanji": "偸",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 5,
       "occurrences": 1,
@@ -121,22 +140,33 @@
           "url": "https://kotobank.jp/word/%E5%81%B8-579384#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字ペディア · 偸",
-          "url": "https://www.kanjipedia.jp/kanji/0005187200",
-          "accessed": "2026-12-19"
+          "title": "字通 · 兪",
+          "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 愉",
+          "url": "https://kotobank.jp/word/%E6%84%89-650049#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "8182d480d5ff995df37909d82a8696683417232622c92ff77e02896fc801a4cc"
+      "sha256": "ce4161d68226dd800dcad21a29608074a2cd140062090791ea0cfc40c3cbc5cd"
     },
     {
       "kanji": "渝",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 6,
       "occurrences": 1,
@@ -149,17 +179,33 @@
           "url": "https://kotobank.jp/word/%E6%B8%9D-1430595#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 兪",
+          "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 輸",
+          "url": "https://kotobank.jp/word/%E8%BC%B8-526061#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "233ef7fa71e627d3217c5544e95fa6d3eaffdece260379324b4f02508c9d689c"
+      "sha256": "95cfc947e2a765db5d87196c0f49eeeb9ad96cc93945d0c3ef456f62e640bf37"
     },
     {
       "kanji": "馳",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 7,
       "occurrences": 2,
@@ -173,17 +219,17 @@
           "url": "https://kotobank.jp/word/%E9%A6%B3-564910#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "dc690384a094fc35d3a36cfb651c3f563beed2ba1c4d5331a5accfac3b7bc9de"
+      "sha256": "b0144da044c4c95b2defe6a2652d11a43f222e56aac51dcf1e8bf0d140865846"
     },
     {
       "kanji": "敝",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 8,
       "occurrences": 3,
@@ -198,17 +244,17 @@
           "url": "https://kotobank.jp/word/%E6%95%9D-2790290",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "296c7cbf7ae92696a3b669659ea0c148b4a9238f81f8687f21d2b914a8d06485"
+      "sha256": "0dfd0433233fead1217a778d93939a747abb2f41829b43ee94f26cc0b02e0b37"
     },
     {
       "kanji": "躁",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 9,
       "occurrences": 3,
@@ -222,17 +268,26 @@
           "url": "https://kotobank.jp/word/%E8%BA%81-551748#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
         }
       ],
-      "sha256": "e0c47f58c76210361d021a06ce73c7fc06334d1aaa03854f773e43d67ecf44fe"
+      "sha256": "9db1b109ec86548eb537e7a3e770f7afa7074da8056fa4a1e5494f37b9a98e09"
     },
     {
       "kanji": "窺",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 10,
       "occurrences": 1,
@@ -245,17 +300,17 @@
           "url": "https://kotobank.jp/word/%E7%AA%BA-472028#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "bc91109cacf5346b8a0fb91556c3f801a5f9328ab12a9715e25a56e879455345"
+      "sha256": "1f3fa827e8ad55978d94118151c7c803a52f308e68699e2e671ea604d1aedaec"
     },
     {
       "kanji": "孩",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 11,
       "occurrences": 1,
@@ -268,17 +323,25 @@
           "url": "https://kotobank.jp/word/%E3%81%8C%E3%81%84%E3%81%82%E3%81%8B%E3%81%94-2785135",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 子",
+          "url": "https://kotobank.jp/word/%E5%AD%90-3235#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "978c9feb68ede806223a8b0227f60c1a3d1564ae3563c9f2aa0d6b72f102c3db"
+      "sha256": "f696bcd843c01ff099742a2f4f1e80f853ff76d10c8cf2056eba1fbb0c38aa17"
     },
     {
       "kanji": "辟",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 12,
       "occurrences": 1,
@@ -291,17 +354,26 @@
           "url": "https://kotobank.jp/word/%E8%BE%9F-624591#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 避",
+          "url": "https://gaus.livedoor.biz/archives/23810206.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "d7c44f29bd300f85f4cebaf8db3ae9a57757ee1a3aca2afd475ae6affdd6cca2"
+      "sha256": "0197c09e91932970c7bb923f12b1e5a1aa7cf330f7f52c4d9497c6f654245e1e"
     },
     {
       "kanji": "兕",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 13,
       "occurrences": 2,
@@ -310,33 +382,21 @@
       ],
       "sources": [
         {
-          "title": "字通 · 犀",
-          "url": "https://kotobank.jp/word/%E7%8A%80-67680#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "title": "字通 · 角",
+          "url": "https://kotobank.jp/word/%E8%A7%92-43512#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 犀"
-        },
-        {
-          "title": "漢字辞典オンライン · 兕",
-          "url": "https://kanji.jitenon.jp/kanjiy/12680",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
-        },
-        {
-          "title": "CUHK · 兕",
-          "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%85%95",
-          "accessed": "2026-12-19"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "94001474fda6d8ec00a60c996e329e8c6816291ae61e79ffdd47fdf449de1f13"
+      "sha256": "72b2a36b792fc56efbc356aff78026a449a4e78b8630ad907d1fe9ba4628155e"
     },
     {
       "kanji": "棘",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 14,
       "occurrences": 2,
@@ -350,17 +410,17 @@
           "url": "https://kotobank.jp/word/%E6%A3%98-453570#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "65cb63b799d2539fb840293450b6486e5f0d0d2ce592a07e9ed1d685be4af50f"
+      "sha256": "1c16679ce3b29a300cdcf50cff9fe9ce9442902fe32a0b247fbf824163747fbd"
     },
     {
       "kanji": "殃",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 15,
       "occurrences": 1,
@@ -373,17 +433,26 @@
           "url": "https://kotobank.jp/word/%E6%AE%83-2784857",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 央",
+          "url": "https://gaus.livedoor.biz/archives/5653900.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "0795138e17b9fd5c4aa3b0056c3ed475409f3cf40c3f2ad3d8cb8036edbcd2c4"
+      "sha256": "67f8e3260475b8215c30f5b437b293f6c4328ff491725f90040648a084382397"
     },
     {
       "kanji": "厭",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 16,
       "occurrences": 1,
@@ -396,17 +465,17 @@
           "url": "https://kotobank.jp/word/%E5%8E%AD-447282#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "443c3667d75f41bb7d920e8d45ae5d680889a21b786545a3467ebf186c52e991"
+      "sha256": "b6274d234b1092d2fa71a5dca11a444149915c8c06c52c3a7c1b86af38888012"
     },
     {
       "kanji": "齎",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 17,
       "occurrences": 3,
@@ -420,17 +489,17 @@
           "url": "https://kotobank.jp/word/%E9%BD%8E-2788216",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "a39e768cef9cd82faec17277016f49a46dc54ac03a9cd0b1fb976a264860ad4a"
+      "sha256": "f9dd58d937cf5cee453316632718b25a1bad9e2b2f0f68e48db1872f7761cfe0"
     },
     {
       "kanji": "竽",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 18,
       "occurrences": 1,
@@ -443,17 +512,17 @@
           "url": "https://kotobank.jp/word/%E3%81%86%E3%81%B5%E3%81%88-2784638",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "059550a3ce8f7028e066b3681b8dd698e5dbc264d974450feb26c81bbc4fe439"
+      "sha256": "24a3ef5176824353305ed201f5b7a011ae43c80e09788512717a67322c48b343"
     },
     {
       "kanji": "脩",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 19,
       "occurrences": 6,
@@ -467,17 +536,34 @@
           "url": "https://kotobank.jp/word/%E8%84%A9-526157#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 攸",
+          "url": "https://kotobank.jp/word/%E6%94%B8-2790815",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 修",
+          "url": "https://gaus.livedoor.biz/archives/13024460.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "8a807c7031dc42518a7ba8894be590b1749e158ac92a9fb8080cdceef3aef0de"
+      "sha256": "5f432f3550d521be8998782abb6293ac811eb7e39c46ef3833e210285bd4e37f"
     },
     {
       "kanji": "茲",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 20,
       "occurrences": 8,
@@ -493,7 +579,7 @@
           "url": "https://kotobank.jp/word/%E3%81%98%E3%81%97%E3%81%93%E3%81%AE%E3%81%93%E3%82%8C%E3%81%BE%E3%81%99%E3%81%97%E3%81%92%E3%82%8B-2787324",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
@@ -501,7 +587,7 @@
           "url": "https://kotobank.jp/word/%E6%85%88-71676#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
@@ -509,17 +595,25 @@
           "url": "https://kotobank.jp/word/%E6%BB%8B-515324#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 糸",
+          "url": "https://kotobank.jp/word/%E7%B3%B8-31651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "0d42f87d38230fa7680b7c3826ff5bf61c468802a579631f9270dffde0c04e19"
+      "sha256": "228257d56a082b666ec8755e5ffe17f37eafe361085b97201cc4c2d0f7f53a57"
     },
     {
       "kanji": "蠆",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 21,
       "occurrences": 1,
@@ -532,17 +626,26 @@
           "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%84%E3%81%95%E3%81%9D%E3%82%8A-2788780",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 万",
+          "url": "https://gaus.livedoor.biz/archives/25906582.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "dd16ee4ef33056bd7c95164d8d2eba92124d984a896a39780f2b7efb2f0195c6"
+      "sha256": "723bd92100f281da5b30081bac448d20c65393b1f7625852fec81794fc709bf4"
     },
     {
       "kanji": "牡",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 22,
       "occurrences": 2,
@@ -556,17 +659,25 @@
           "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 牝",
+          "url": "https://kotobank.jp/word/%E7%89%9D-614493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "d6c7ee743ff836dbef347ef83127b50e9e9237aadb02752c2673cee27eef76e4"
+      "sha256": "841b2cb1b957966f5636461582d5f054fd100c84d07e8228d1d28ce71a735142"
     },
     {
       "kanji": "朘",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 23,
       "occurrences": 1,
@@ -579,39 +690,33 @@
           "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 牡"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字辞典オンライン · 朘",
-          "url": "https://kanji.jitenon.jp/kanjiy/15138",
-          "accessed": "2026-12-19",
-          "note": "distinguishes the two character codes"
+          "title": "字通 · 牝",
+          "url": "https://kotobank.jp/word/%E7%89%9D-614493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "老子道德經校釋 · 55",
-          "url": "https://ctext.org/wiki.pl?chapter=521392&if=gb&remap=gb",
-          "accessed": "2026-12-19"
-        },
-        {
-          "title": "漢字辞典オンライン · 脧",
-          "url": "https://kanji.jitenon.jp/kanjix/11822",
-          "accessed": "2026-12-19"
-        },
-        {
-          "title": "Mawangdui B · 55",
-          "url": "https://ctext.org/text.pl?if=gb&node=83090&show=parallel",
-          "accessed": "2026-12-19"
+          "title": "字通 · 牝牡",
+          "url": "https://kotobank.jp/word/%E7%89%9D%E7%89%A1-614804",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "95bea8f592f72d64ae0732518bfa79fc0a345080f224b38846bbacf0793e4ef8"
+      "sha256": "84bc82f7f7747802f6ed400312eb2cfd0a6d0a9f1bbd566e44036889febda401"
     },
     {
       "kanji": "嚘",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 24,
       "occurrences": 1,
@@ -624,34 +729,26 @@
           "url": "https://kotobank.jp/word/%E5%97%84-2786924",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 嗄"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字辞典オンライン · 嚘",
-          "url": "https://kanji.jitenon.jp/kanjiy/13570",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
-        },
-        {
-          "title": "Mawangdui B · 55",
-          "url": "https://ctext.org/text.pl?if=gb&node=83090&show=parallel",
-          "accessed": "2026-12-19"
-        },
-        {
-          "title": "老子道德經校釋 · 55",
-          "url": "https://ctext.org/wiki.pl?chapter=521392&if=gb&remap=gb",
-          "accessed": "2026-12-19"
+          "title": "字訓 · こゑ",
+          "url": "https://mercuredesarts.com/2024/12/14/sounded_voice_voiced_sound-dead_aliving_aliving_death-kuwabara/",
+          "work": "字訓",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 309, quoted excerpt"
         }
       ],
-      "sha256": "f6751a9c5f01553fc67df9194c6714d929e0d3fa82bc1171be10c2f044638c32"
+      "sha256": "9d0e9b3447fbcdf7f879a71f2dafbcaf7569de427b7958d0f0412e110ba7a958"
     },
     {
       "kanji": "疏",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "form in article",
       "reading_order": 25,
       "occurrences": 2,
@@ -665,18 +762,18 @@
           "url": "https://kotobank.jp/word/%E7%96%8E-455544#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "first article, on 疏 and 疎"
         }
       ],
-      "sha256": "d36cc005fb5ee9c869b8ecb5712e94ff491a6598cfbcdeea70ee71cb6552be5e"
+      "sha256": "6d26fe9319b090477f066952073cc42a5feac5f030f7c194c985691218f34cd1"
     },
     {
       "kanji": "畸",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 26,
       "occurrences": 1,
@@ -689,17 +786,25 @@
           "url": "https://kotobank.jp/word/%E7%95%B8-2785582",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 倚",
+          "url": "https://kotobank.jp/word/%E5%80%9A-2784491",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "fc15939983d6ab594d9ef07f470e71b9f6b9e96bfcdba3d7ec4264dc977134d4"
+      "sha256": "ebb4a7abbe1d29e642e177bc550a01a62e5427d3e0ea122a638e966597c3298b"
     },
     {
       "kanji": "諱",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 27,
       "occurrences": 1,
@@ -712,17 +817,25 @@
           "url": "https://kotobank.jp/word/%E3%81%8D%E3%81%84%E3%81%BF%E3%81%AA%E3%81%84%E3%82%80-2785625",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 紲",
+          "url": "https://kotobank.jp/word/%E7%B4%B2-2788297",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ed20ac09bb7224d7ee4726caa2b6195abfd2fb7cd9b5d7acf355b4d546d9e6e3"
+      "sha256": "67b574e7ed7493957ae03fa187aed9239fbfd953a132acfd8fa250ff8c12f9e8"
     },
     {
       "kanji": "昏",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 28,
       "occurrences": 4,
@@ -738,17 +851,26 @@
           "url": "https://kotobank.jp/word/%E6%98%8F-505780#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 氏",
+          "url": "https://gaus.livedoor.biz/archives/12143947.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "f0d44736559a6ed54c9d78c558a7f6d289a6841588e24513fb10e54ae46dbdcd"
+      "sha256": "b8f6ce814def56db7af19a200e74aa4f96a6843b86c7b3ec804813c27743402d"
     },
     {
       "kanji": "樸",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 29,
       "occurrences": 8,
@@ -766,17 +888,34 @@
           "url": "https://kotobank.jp/word/%E6%A8%B8-629369#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 朴",
+          "url": "https://kotobank.jp/word/%E6%9C%B4-628821#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 素",
+          "url": "https://gaus.livedoor.biz/archives/14944979.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "10235ba7d35f2f4b40cdf7327b4e48b2b4d66a972f6451995b8244f8145d6370"
+      "sha256": "1ed5f895c0c7c80e63d020fd2b8e863942e0f44510536bff69b3c5b0431ea5ba"
     },
     {
       "kanji": "閔",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 30,
       "occurrences": 2,
@@ -789,17 +928,17 @@
           "url": "https://kotobank.jp/word/%E9%96%94-2790092",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "44207edd6c2115deb72902f90ceaded1789a1c6d8bceb0314dcbd8db44525e10"
+      "sha256": "ed9fbaae5149e774a7cfa0d788e06104dafb4a0145974de4830207690aee3f64"
     },
     {
       "kanji": "倚",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 31,
       "occurrences": 1,
@@ -812,17 +951,25 @@
           "url": "https://kotobank.jp/word/%E5%80%9A-2784491",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 畸",
+          "url": "https://kotobank.jp/word/%E7%95%B8-2785582",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "2fe4841248eb3b21498f08233b7049252d77e3855cb616c9f631a1013b91c497"
+      "sha256": "b8f3f255ecc08262cf8565a2e88176c66e3546b6bc64b1cbd908678202d6c54e"
     },
     {
       "kanji": "訞",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 32,
       "occurrences": 1,
@@ -835,18 +982,26 @@
           "url": "https://kotobank.jp/word/%E3%82%88%E3%81%86%E3%82%8F%E3%81%96%E3%82%8F%E3%81%84%E3%81%BE%E3%81%8C%E3%81%94%E3%81%A8-3240938#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "second article, 言 and 夭"
+        },
+        {
+          "title": "字通 · 夭",
+          "url": "https://kotobank.jp/word/%E5%A4%AD-652684#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "c85d7b77150883ba82dc960bfdee1b422697a7529253a52a953ff5c385633787"
+      "sha256": "4de78ed4a8d6dc6d2c361d31a46b5470d7ecaad8e873928e6c3b3228c1dc2c16"
     },
     {
       "kanji": "紲",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 33,
       "occurrences": 1,
@@ -859,17 +1014,17 @@
           "url": "https://kotobank.jp/word/%E7%B4%B2-2788297",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "c1d249840b6554ffe84c6344e8074fef81c5ac6d3c7ef226f90ee9519b96b886"
+      "sha256": "c8da1948fbad085345b4ec0eac9f3c249575fb4860251f23477cd3ffa05dcd39"
     },
     {
       "kanji": "耀",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 34,
       "occurrences": 1,
@@ -882,17 +1037,26 @@
           "url": "https://kotobank.jp/word/%E8%80%80-652721#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 光",
+          "url": "https://gaus.livedoor.biz/archives/10817676.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "065b369789ddaac8c855e26c2bb36bbde00a970fa5f09883e946ce1c1625b5fa"
+      "sha256": "7781549b759ef550b1a5563a97e54655c907ce9b5e102d2d815a0a045d48c84b"
     },
     {
       "kanji": "嗇",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 35,
       "occurrences": 2,
@@ -905,17 +1069,35 @@
           "url": "https://kotobank.jp/word/%E5%97%87-2787938",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 倉",
+          "url": "https://gaus.livedoor.biz/archives/15113576.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
+        },
+        {
+          "title": "常用字解 · 来",
+          "url": "https://gaus.livedoor.biz/archives/27504495.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "fc0d326494edfac7a38c37fc69684fc45ae7dd5202f970cfcba56c45780e1e11"
+      "sha256": "10d48c3ee18c86e2a556daf42bb59c793368b751bf715c8bcf46d226d443c808"
     },
     {
       "kanji": "柢",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 36,
       "occurrences": 1,
@@ -928,17 +1110,17 @@
           "url": "https://kotobank.jp/word/%E6%9F%A2-2789166",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "7dbcfd09af6b618e240747afc170e22072405cc307d878046571dd2c016e385e"
+      "sha256": "e8b5d3bf1f315f2550eabd202d26f66c99a6b57ecfa8fb57ac4ee4cfb7399b8d"
     },
     {
       "kanji": "烹",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 37,
       "occurrences": 1,
@@ -951,17 +1133,25 @@
           "url": "https://kotobank.jp/word/%E7%83%B9-626923#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 亨",
+          "url": "https://kotobank.jp/word/%E4%BA%A8-493808#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ca29590fb72a6eecc56c99f712f08d7adaca941878466e68283cba956a002232"
+      "sha256": "f57eff1f09906c2471359d9d0c24c86771eafe2a9d151f05545972459ac3afe3"
     },
     {
       "kanji": "卿",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 38,
       "occurrences": 1,
@@ -974,17 +1164,26 @@
           "url": "https://kotobank.jp/word/%E3%81%91%E3%81%84%E3%81%8D%E3%82%88%E3%81%86-2810532#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 郷",
+          "url": "https://gaus.livedoor.biz/archives/9420301.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "782c28ddbacf399aa78b1880319911254537489742b0c88f4c34564f59bcf764"
+      "sha256": "6f5b62786a725f77415031e7ec9bc42249ac38590db2b06c14d6b0dd8751268e"
     },
     {
       "kanji": "雖",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 39,
       "occurrences": 1,
@@ -997,17 +1196,26 @@
           "url": "https://kotobank.jp/word/%E9%9B%96-2004944#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
         }
       ],
-      "sha256": "72c79ba90afbf02c45a2df6976d98f119e2aae32d85e36b693161fc9c6c06a2f"
+      "sha256": "e51c581b81a3a77af88f3f6abf05ee05a68a4963927f2808d8d92977a4a9c225"
     },
     {
       "kanji": "拱",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 40,
       "occurrences": 1,
@@ -1020,17 +1228,17 @@
           "url": "https://kotobank.jp/word/%E6%8B%B1-477612#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "86211dd9bc89350d8bde374bee1c1f18db1be06b4bc9123adfc57eb4c760321a"
+      "sha256": "be0edfdb79309ede60a6268295fad4c4ac97e75f0104051f7702968146e5692c"
     },
     {
       "kanji": "坐",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 41,
       "occurrences": 2,
@@ -1044,17 +1252,25 @@
           "url": "https://kotobank.jp/word/%E5%9D%90-506888#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 土",
+          "url": "https://kotobank.jp/word/%E5%9C%9F-99264#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "02587e003e86df353be236f46d583d2d74a2292f249926ceed55d4951fa33395"
+      "sha256": "e59613f66cd198286cb23e4cdc66b641c5b66faf622dbb4a0f14175cc7f43f9d"
     },
     {
       "kanji": "輿",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 42,
       "occurrences": 1,
@@ -1067,17 +1283,17 @@
           "url": "https://kotobank.jp/word/%E8%BC%BF-500981#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ecf166b4c24eb755ba609a5e321c68d8f8e04fcc212f5d3df6f29788a0b8fc04"
+      "sha256": "e824fa17efc2d3d36a5eede6fcc79c4cf7568229dbcb0f7bfccfac436eb4b366"
     },
     {
       "kanji": "脆",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 43,
       "occurrences": 2,
@@ -1091,17 +1307,25 @@
           "url": "https://kotobank.jp/word/%E3%81%9C%E3%81%84%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%81%84%E3%82%82%E3%82%8D%E3%81%84%E3%82%88%E3%82%8F%E3%81%84-2788225",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 色",
+          "url": "https://kotobank.jp/word/%E8%89%B2-32548#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "444245e5d727bdeae7f5e7a26e98ac5fd0897b07129680124649940ae14236dd"
+      "sha256": "47170188a7f5ec359834edb4fcaed5074fd8e8b061c48ab31169dd7edd89662e"
     },
     {
       "kanji": "毫",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 44,
       "occurrences": 1,
@@ -1114,17 +1338,17 @@
           "url": "https://kotobank.jp/word/%E6%AF%AB-493899#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "77256e2e309ca7ff169e98308504355b99d51623042d667cc010d7d7a207c566"
+      "sha256": "9a9d3ef38900d3fb6b06d077c17f16234edad7f6a8c173a34598f7d2f42bf3f8"
     },
     {
       "kanji": "羸",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 45,
       "occurrences": 1,
@@ -1137,17 +1361,17 @@
           "url": "https://kotobank.jp/word/%E3%82%8B%E3%81%84%E3%82%84%E3%81%9B%E3%82%8B%E3%82%88%E3%82%8F%E3%81%84%E3%81%A4%E3%81%8B%E3%82%8C%E3%82%8B%E3%81%8F%E3%82%8B%E3%81%97%E3%82%80-2791243",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "f68fc1ca3ad74d6b50f16ea5f26abb567821dc618f978067b4b14ac3e6085551"
+      "sha256": "1acb0c2ea2639aab2c542c7aba6f876a8fd70ea05c1864824b583322dfdfd109"
     },
     {
       "kanji": "仞",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 46,
       "occurrences": 2,
@@ -1161,17 +1385,17 @@
           "url": "https://kotobank.jp/word/%E4%BB%9E-536582#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "23ca29919b5967ca571b2104956dc9aeea4a9f53f3a6ed40132856073b953108"
+      "sha256": "7cac138e86cea38e38332f5feffbf09f363a3346bdc47f76dcfe81493926b7a5"
     },
     {
       "kanji": "輔",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 47,
       "occurrences": 1,
@@ -1184,17 +1408,17 @@
           "url": "https://kotobank.jp/word/%E8%BC%94-572750#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ccdd54db2ed6d0295e2f733d7f8ba5e926fd0a987d8c560e1b9f7026f46b3026"
+      "sha256": "f6f282c4a1f0a196bc265745b24fd03fc35c99c74683ed5d5539ab33661d2b1f"
     },
     {
       "kanji": "猒",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "form in article",
       "reading_order": 48,
       "occurrences": 4,
@@ -1208,18 +1432,18 @@
           "url": "https://kotobank.jp/word/%E5%8E%AD-447282#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "the earlier graph discussed under 厭"
         }
       ],
-      "sha256": "869c1debefef3c1a3c5a8989478e1bd2717cf1f091e90350524b0c64c4ef7826"
+      "sha256": "22983d28a6f363e0d1168afc7bd967c42b52f25c4765c585320d23916f348fad"
     },
     {
       "kanji": "諍",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 49,
       "occurrences": 2,
@@ -1232,17 +1456,26 @@
           "url": "https://kotobank.jp/word/%E8%AB%8D-2788594",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 争",
+          "url": "https://gaus.livedoor.biz/archives/15049909.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "c32d58750df0cabf7dcd064b57eaab90537a3e955b3b697ec367f4b44c9f88b4"
+      "sha256": "4ac9e1d05170481054daed0d0b3f600ed2a99d8c6d7fb9c5fce273999f52a705"
     },
     {
       "kanji": "徙",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 50,
       "occurrences": 1,
@@ -1255,17 +1488,17 @@
           "url": "https://kotobank.jp/word/%E5%BE%99-2787209",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "7d5c19d9417f02d9506fb1c2c80031d3a7a352202f06134d3109bbc2d4a97026"
+      "sha256": "812cf589c376ce91634995b076a06c7b69359f2b79cfefd6666f1cc6175e3fbd"
     },
     {
       "kanji": "芮",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 51,
       "occurrences": 3,
@@ -1280,17 +1513,17 @@
           "url": "https://kotobank.jp/word/%E3%81%9C%E3%81%84%E3%82%81%E3%81%B0%E3%81%88-2788223",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "3d4a54c6dbadb4f3627b1b4960005c5ea33905cf9ff9228b8f464367bf4179e3"
+      "sha256": "3b64bfb49e8799965e6401809bcdb77840b5a64bbd80be4abb11f9e1df3ea793"
     },
     {
       "kanji": "閘",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 52,
       "occurrences": 1,
@@ -1303,17 +1536,17 @@
           "url": "https://kotobank.jp/word/%E9%96%98-1312574#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "af81e672006e895ba2d96b7de4a782ffe3930dc87b80eaeaac539df1cf063807"
+      "sha256": "65ebf4704957b3508ee7ea6629716062dce7820013e2499de64010249c5d91cb"
     },
     {
       "kanji": "栝",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 53,
       "occurrences": 2,
@@ -1327,17 +1560,17 @@
           "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%A4%E3%81%A6%E3%82%93%E3%81%8B%E3%81%84%E3%82%86%E3%81%AF%E3%81%9A%E3%81%9F%E3%81%8D%E3%81%8E-2785261",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "5473068685052e8e2016ae41dd7d0e66e692f31c5fd24a0ceb70abfca12047ec"
+      "sha256": "8b05e4f1e84d8188072e0b6ab38138b5c3c5a4b29fcc96f6c18b05a7f2d79c5c"
     },
     {
       "kanji": "恢",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 54,
       "occurrences": 2,
@@ -1350,17 +1583,17 @@
           "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%84%E3%81%8A%E3%81%8A%E3%81%8D%E3%81%84-2785049",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "2d37521dc3f9970861122be02dbd2b2e230d73de113397cf123130e157956f82"
+      "sha256": "6e74192f9896bba5cd555e260d7003a8d40994e830bf455504bbc51d57e1ca50"
     },
     {
       "kanji": "懼",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 55,
       "occurrences": 1,
@@ -1373,17 +1606,17 @@
           "url": "https://kotobank.jp/word/%E6%87%BC-482054#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ec4047fba3b6161395bf730ac4f7f206c2464d3f64a3269da0bbf40b03454009"
+      "sha256": "bd3f4de58349c0b72a6139143f269ef22f222d29422713e51bbbd3bb298d19c5"
     },
     {
       "kanji": "斲",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 56,
       "occurrences": 2,
@@ -1396,17 +1629,17 @@
           "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%A1%E3%82%88%E3%81%8F%E3%81%8D%E3%82%8B%E3%81%A1%E3%82%8A%E3%81%B0%E3%82%81%E3%82%8B-2788811",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "e123359043c3cb9df9dc79333419ce30a477ef3ff69f1bb1709d09d6b2977abb"
+      "sha256": "e1d4d9b21985ba6672a4f5d8abb65c90f945e05fa5e330190c78721367833a64"
     },
     {
       "kanji": "槁",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 57,
       "occurrences": 1,
@@ -1419,17 +1652,17 @@
           "url": "https://kotobank.jp/word/%E6%A7%81-2786730",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "618bd33747bd3f947c44dfe333e9dca7f686dceadccfe3e1b968334ad8d9cb38"
+      "sha256": "c160f579a9e01877663ca48f806f927442985e186c833bd98413f57f8ceae801"
     },
     {
       "kanji": "云",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 58,
       "occurrences": 1,
@@ -1442,17 +1675,25 @@
           "url": "https://kotobank.jp/word/%E4%BA%91-442497#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 雲",
+          "url": "https://kotobank.jp/word/%E9%9B%B2-56087#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "00edaa9f603aef24bde4912efd5184085e8789be43a745cd081ce8323fb5a565"
+      "sha256": "ea13fb0a9b6ad52a59583fa6aa5e58eccd8e5471f246e43b9ec4caa580d6b8c1"
     },
     {
       "kanji": "詬",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 59,
       "occurrences": 1,
@@ -1465,17 +1706,17 @@
           "url": "https://kotobank.jp/word/%E8%A9%AC-2786716",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "f8303b81fc0088a9b9c467a53ae8dc4baf1fab3a014b2a7257e29558d76bca40"
+      "sha256": "99d34e21a7d7cbf0fd1b295ebd7d5fee97f1b7700f162e289974798bff754ea1"
     },
     {
       "kanji": "稷",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 60,
       "occurrences": 1,
@@ -1488,17 +1729,26 @@
           "url": "https://kotobank.jp/word/%E7%A8%B7-1175357#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 来",
+          "url": "https://gaus.livedoor.biz/archives/27504495.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "bfe2705a251c5e44f3029905dcf482a122a4dbfe0e68bb7ee51e4dbeae6fb9fc"
+      "sha256": "5e08e545c63b6d699cfe73057927bb311752549c56b431e9afd53f92b14f01ea"
     },
     {
       "kanji": "眇",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 61,
       "occurrences": 4,
@@ -1513,17 +1763,17 @@
           "url": "https://kotobank.jp/word/%E7%9C%87-540855#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "7936622a1ff77f037841bea493ca76902793f401f7acfc81d385a8808de17575"
+      "sha256": "aea963b8afd53f4e70930ff61cc4f5b3f6d691d62c5285ff62076bc865bda5cc"
     },
     {
       "kanji": "潚",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 62,
       "occurrences": 1,
@@ -1536,29 +1786,25 @@
           "url": "https://kotobank.jp/word/%E6%B7%B5-447269#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 淵"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字辞典オンライン · 潚",
-          "url": "https://kanji.jitenon.jp/kanjiy/15837",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
-        },
-        {
-          "title": "Academia Sinica · 老子甲本, 4",
-          "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
-          "accessed": "2026-12-19"
+          "title": "字通 · 淵乎",
+          "url": "https://kotobank.jp/word/%E6%B7%B5%E4%B9%8E-2794691",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "e34a7f6ba16eab498648fbcfc6cad44c32f8475a1d6ab29f44937332a7ff0903"
+      "sha256": "e19edd195561778422a2ac427c3a0464f6f693bf5b8a2c65c7269d6f2a89946c"
     },
     {
       "kanji": "呵",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 63,
       "occurrences": 32,
@@ -1580,17 +1826,43 @@
           "url": "https://kotobank.jp/word/%E5%91%B5-456309#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 可",
+          "url": "https://gaus.livedoor.biz/archives/5864296.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
+        },
+        {
+          "title": "字通 · 訶",
+          "url": "https://kotobank.jp/word/%E8%A8%B6-2784956",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "29be52eacbd5069f6d425b2475c4e0fcdfdab144c2f76da4036494c7325d1eac"
+      "sha256": "170c39df118352aa888666dbc38c3743dc32b0d9794edae9543783626af200d8"
     },
     {
       "kanji": "銼",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 64,
       "occurrences": 1,
@@ -1603,29 +1875,33 @@
           "url": "https://kotobank.jp/word/%E6%8C%AB-506890#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 挫"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字辞典オンライン · 銼",
-          "url": "https://kanji.jitenon.jp/kanjip/7655",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
+          "title": "字通 · 同塵",
+          "url": "https://kotobank.jp/word/%E5%90%8C%E5%A1%B5-338952",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "Academia Sinica · 老子甲本, 4",
-          "url": "https://w9.ihp.sinica.edu.tw/wenwu/posts/309",
-          "accessed": "2026-12-19"
+          "title": "字通 · 鋭",
+          "url": "https://kotobank.jp/word/%E9%8B%AD-442931#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "35ee1f10e0bee395c6805d996f655681d22287283a203056b34d86acac4f77a1"
+      "sha256": "38fb882347502dfd8a0780fdb0ad76bf16e9bf2cfc19ef64ced3833026d98256"
     },
     {
       "kanji": "淈",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 65,
       "occurrences": 1,
@@ -1638,17 +1914,17 @@
           "url": "https://kotobank.jp/word/%E3%81%93%E3%81%A4%E3%81%AB%E3%81%94%E3%82%8B%E3%81%BF%E3%81%A0%E3%82%8C%E3%82%8B-2786850",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "577a1c4981ad743fb986de997c1d0df5680b73c6caef9c8ef756f9ef94ec2a6a"
+      "sha256": "f84d40f60416af5a6510653bd60a8c2e78e78a10d7e650c6f7cdbb721f838fce"
     },
     {
       "kanji": "兪",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 66,
       "occurrences": 2,
@@ -1662,22 +1938,33 @@
           "url": "https://kotobank.jp/word/%E5%85%AA-2790781",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "異體字字典 · 兪",
-          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=1437&la=0",
-          "accessed": "2026-12-19"
+          "title": "字通 · 愉",
+          "url": "https://kotobank.jp/word/%E6%84%89-650049#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 輸",
+          "url": "https://kotobank.jp/word/%E8%BC%B8-526061#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "3711464c8f8c4703a555354f11602c81a4b0fac87f07e9e6be629edfc24d5ee1"
+      "sha256": "595bf707bd4fba031a944f3f0b9298eafd98c0d870a01d3908f50c8babbe3939"
     },
     {
       "kanji": "葆",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 67,
       "occurrences": 2,
@@ -1691,17 +1978,26 @@
           "url": "https://kotobank.jp/word/%E3%81%BB%E3%81%BB%E3%81%86%E3%81%AF%E3%81%AD%E3%81%8B%E3%81%96%E3%82%8A%E3%81%BE%E3%82%82%E3%82%8B%E3%82%84%E3%81%99%E3%82%93%E3%81%9A%E3%82%8B%E3%81%97%E3%81%92%E3%82%8B-2790409",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 保",
+          "url": "https://gaus.livedoor.biz/archives/24970477.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "09000c788ec40cdba19c0794036f3a3afef1c1785d110df61c8fd8539ebf8d21"
+      "sha256": "db261e0010c1b3015472297b744ee53ec4d2f7ea930bdd6c67139734892a9538"
     },
     {
       "kanji": "摶",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 68,
       "occurrences": 1,
@@ -1714,17 +2010,17 @@
           "url": "https://kotobank.jp/word/%E6%91%B6-2788872",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "7c0b52f77c32b574b3183f56962033278c383c1d7e32288a6247b138368e0d0b"
+      "sha256": "21ef8c90551ae6b74723a28ffe3a3a41efdd09bdb2c22be224d8c9157c34bf02"
     },
     {
       "kanji": "嬰",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 69,
       "occurrences": 3,
@@ -1739,17 +2035,17 @@
           "url": "https://kotobank.jp/word/%E5%AC%B0-171169#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "04bc74dbee434fbaf66433058e76809b7c208b27d08ab8c8b2dd74fa3511f84e"
+      "sha256": "d2d67e60d5630c7ae3f648eba48b3b1607020a48f634a851d39b7ebb8138a88c"
     },
     {
       "kanji": "疵",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 70,
       "occurrences": 1,
@@ -1762,17 +2058,17 @@
           "url": "https://kotobank.jp/word/%E7%96%B5-515251#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "186fc0798eaee65171222b33305f0df959f712ea23080b3366591e8f99a477d7"
+      "sha256": "8e3c13012c8e27ae9e85768d63eeeab471e1795c39625631267880a084be3f9d"
     },
     {
       "kanji": "闔",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 71,
       "occurrences": 1,
@@ -1785,17 +2081,17 @@
           "url": "https://kotobank.jp/word/%E9%97%94-2786784",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "10e284e5d613a696a055174d6b3a73195fadaf99a00125085358f68b61be7a49"
+      "sha256": "7b88c8f510efec7352267a85c0313b334a435370595da72e2636c640477a746b"
     },
     {
       "kanji": "卅",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 72,
       "occurrences": 1,
@@ -1808,17 +2104,17 @@
           "url": "https://kotobank.jp/word/%E5%8D%85-2788506",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "d73bc2ba1957e25d602ef1854dc732446cd40d5066190cf6d7ea38787aa2b3c5"
+      "sha256": "dbe46f5f3f7f14db23f367f68de71ddcec040d6a7e85731ce18696b4c7a8bc8f"
     },
     {
       "kanji": "輻",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 73,
       "occurrences": 1,
@@ -1831,17 +2127,25 @@
           "url": "https://kotobank.jp/word/%E8%BC%BB-617084#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 轂",
+          "url": "https://kotobank.jp/word/%E8%BD%82-499032#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "b2cc9ca395866f58c7396728c2dc7e901dbee8a9dd5bcb21063ee97f45a912f0"
+      "sha256": "4f663a554781bcdfa686589b5333c4c9f01907557f95054d9795def1efeab80f"
     },
     {
       "kanji": "轂",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 74,
       "occurrences": 1,
@@ -1854,17 +2158,34 @@
           "url": "https://kotobank.jp/word/%E8%BD%82-499032#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 穀",
+          "url": "https://gaus.livedoor.biz/archives/11327735.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
+        },
+        {
+          "title": "字通 · 輻",
+          "url": "https://kotobank.jp/word/%E8%BC%BB-617084#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "15805174cb16b68d8fd33745f882d4544bb5b602f6884dfd4c0ef890d17f26f8"
+      "sha256": "03a909eb17346c93807ee17357adc85e697714149e101a99ead90c9d611c9fd8"
     },
     {
       "kanji": "埏",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 75,
       "occurrences": 1,
@@ -1877,17 +2198,25 @@
           "url": "https://kotobank.jp/word/%E3%81%88%E3%82%93%E3%81%9B%E3%82%93%E3%81%93%E3%81%AD%E3%82%8B-2784769",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 埴",
+          "url": "https://kotobank.jp/word/%E5%9F%B4-603838#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "e28267d6655c8dda6a68af5afa4964e640f30f962d397920addde353de1b0911"
+      "sha256": "919a8f543224b990041158324e23b9b96ee64a2f55f698c0b75bad5abbbe024b"
     },
     {
       "kanji": "埴",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 76,
       "occurrences": 2,
@@ -1900,17 +2229,33 @@
           "url": "https://kotobank.jp/word/%E5%9F%B4-603838#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 摶",
+          "url": "https://kotobank.jp/word/%E6%91%B6-2788872",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 埏",
+          "url": "https://kotobank.jp/word/%E3%81%88%E3%82%93%E3%81%9B%E3%82%93%E3%81%93%E3%81%AD%E3%82%8B-2784769",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "b150ad7c33ecabf4ccd230dd3947aef31fe3b331b3f4030c7c8408e731a93092"
+      "sha256": "84a8146ea2cdebde095465736a1f07120fe5bfe0f213f880f79da1d04d8fd12f"
     },
     {
       "kanji": "鑿",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 77,
       "occurrences": 1,
@@ -1923,17 +2268,17 @@
           "url": "https://kotobank.jp/word/%E9%91%BF-112468#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "a5557f67480b7476741d075b8b173057b7b73be8f3cdcc48c0f03ce322e4a663"
+      "sha256": "08c2b35c766eebcb6c34e657ff65a056865d63726046ae0765f1fa5c885a74da"
     },
     {
       "kanji": "臘",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 78,
       "occurrences": 1,
@@ -1946,17 +2291,17 @@
           "url": "https://kotobank.jp/word/%E8%87%98-662440#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "56676c69b6769aa690751acaf136bf6da56dc0bd267f98d5d5a305b79c3c222b"
+      "sha256": "6bad201daf4e70a0bc3a6443883ca70f12f06723edb53ef842874c5d858730ff"
     },
     {
       "kanji": "聾",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 79,
       "occurrences": 1,
@@ -1969,17 +2314,17 @@
           "url": "https://kotobank.jp/word/%E3%82%8D%E3%81%86%E3%81%BF%E3%81%BF%E3%81%97%E3%81%84-2791418",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "625bea67017f184311f749948ec28695c887a9bcadd8e10f937367a9e2ed8e4d"
+      "sha256": "6d9b85147786dad7f4d954455d250c0a0bf742c0189608d27184587947683aa2"
     },
     {
       "kanji": "寵",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 80,
       "occurrences": 4,
@@ -1992,17 +2337,17 @@
           "url": "https://kotobank.jp/word/%E3%81%A1%E3%82%88%E3%81%86%E3%82%8D%E3%81%86%E3%81%84%E3%81%A4%E3%81%8F%E3%81%97%E3%82%80%E3%82%81%E3%81%90%E3%82%80-2789107",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "64f0e0b25cfdf693fdb29b6dbb506b1ee8434b60a48791e04a59e77a1b108c17"
+      "sha256": "ea2f2c150633be0e941e412cc2f581a5f899acaa684786e34580cc00b3e24f04"
     },
     {
       "kanji": "攸",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 81,
       "occurrences": 1,
@@ -2015,17 +2360,34 @@
           "url": "https://kotobank.jp/word/%E6%94%B8-2790815",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 修",
+          "url": "https://gaus.livedoor.biz/archives/13024460.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
+        },
+        {
+          "title": "字通 · 脩",
+          "url": "https://kotobank.jp/word/%E8%84%A9-526157#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "1a4f9b34d8ecc50e4c554935a97afdc5d8b5d7049e4ad201e04d7bffe93eb449"
+      "sha256": "e6c0dc0da41ea041e59e812982f03ec6f4cb57bb21d694afb0414e8e54b04fc2"
     },
     {
       "kanji": "忽",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 82,
       "occurrences": 5,
@@ -2040,17 +2402,25 @@
           "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 惚",
+          "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "a51f245d34d5e534d2c4099306ce30f793f1e995c6f437f2883c19183b77a23b"
+      "sha256": "87218dc7194b71fa3adc87c83252be99382753d045cb109303c25e04d3337388"
     },
     {
       "kanji": "惚",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 83,
       "occurrences": 1,
@@ -2063,17 +2433,33 @@
           "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 忽",
+          "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 恍惚",
+          "url": "https://kotobank.jp/word/%E3%81%93%E3%81%86%E3%81%93%E3%81%A4-2806414",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "82853f131ce778a9b29c6988915eb17912b81fe155aa35309048d007935bc58e"
+      "sha256": "f6f599efd66d85a3c757de7eb07bfe0e0a5d362d7372ffbbf3739d37f4d76daa"
     },
     {
       "kanji": "恍",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 84,
       "occurrences": 1,
@@ -2086,7 +2472,7 @@
           "work": "普及版 字通",
           "url": "https://kotobank.jp/word/%E3%81%93%E3%81%86%E3%81%93%E3%81%A4-2806414",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
@@ -2094,32 +2480,33 @@
           "url": "https://kotobank.jp/word/%E6%83%9A-502314#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "the paired expression as used in chapter 21"
-        },
-        {
-          "title": "字通 · 忽",
-          "url": "https://kotobank.jp/word/%E5%BF%BD-502307#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-          "work": "普及版 字通",
-          "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字ペディア · 恍",
-          "url": "https://www.kanjipedia.jp/kanji/0002212900",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
+          "title": "字通 · 怳",
+          "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%88%E3%81%86%E3%81%93%E3%81%86%E3%81%86%E3%81%A4%E3%81%A8%E3%82%8A%E3%81%99%E3%82%8B-2785858",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 惚恍",
+          "url": "https://kotobank.jp/word/%E6%83%9A%E6%81%8D-2819605",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "2b48d9e2a2eb8e573090dd1a2c33661e827a99a9bc57fd0c76a7e6a3d7a67b20"
+      "sha256": "648717b95dd75f546125485d3300251e996f1faf768aa41455644333c7805009"
     },
     {
       "kanji": "儼",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 85,
       "occurrences": 1,
@@ -2132,17 +2519,17 @@
           "url": "https://kotobank.jp/word/%E5%84%BC-2786446",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "f73cd56433459f218c7eaaf32db2dbbdcbcd425f0a9dbed749a75317525876bf"
+      "sha256": "056c79f56f9117dad564774eaa3ae7b652131e4e08a35e07744d98fa6167acb1"
     },
     {
       "kanji": "渙",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 86,
       "occurrences": 1,
@@ -2155,17 +2542,17 @@
           "url": "https://kotobank.jp/word/%E6%B8%99-469071#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "5d8d8e170e169b248499e927d40829431e8504bba4053db3d3e9718582604875"
+      "sha256": "2768693d572d3a06ffb99365fbe51bd1f5d706d477cc10b3f78e513433915fe5"
     },
     {
       "kanji": "淩",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "form in article",
       "reading_order": 87,
       "occurrences": 1,
@@ -2178,18 +2565,18 @@
           "url": "https://kotobank.jp/word/%E5%87%8C-659042#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "first article, water form. Compare the separate ice form below it"
         }
       ],
-      "sha256": "f0974deb05fcd8f214620c13c9315cdb36bb5db1d95fd9e79c1cc6d6e3b0380a"
+      "sha256": "fc986e848d8d2cc38c1da57db981f0f4a6083491ffc41ecfa2fcd7ff1bf4af59"
     },
     {
       "kanji": "沌",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 88,
       "occurrences": 1,
@@ -2202,17 +2589,17 @@
           "url": "https://kotobank.jp/word/%E6%B2%8C-2789579",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "9ba59df89ae4f474bcc1883f60e2fa3be6286bab8c60a694a403f5ea7aacb407"
+      "sha256": "93779efecc91138c05feb80f40bcd3f5a7b7695c710a0d70dbad86088409df52"
     },
     {
       "kanji": "旁",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 89,
       "occurrences": 1,
@@ -2225,17 +2612,17 @@
           "url": "https://kotobank.jp/word/%E6%97%81-571407#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "0ce7cc79c33f82e190891d2ce0bed08c7c01ae59cfdc628bf3f16d309a55c946"
+      "sha256": "cb566a5aed9111eb7cde7da6d146a9230d09f53fa2606913f72e34c41150d645"
     },
     {
       "kanji": "慧",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 90,
       "occurrences": 1,
@@ -2248,17 +2635,17 @@
           "url": "https://kotobank.jp/word/%E6%85%A7-488102#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "c0f1a45ed0ad24ea2fe13e4cf462240dc5cf91c27ac70c0ff289ba396122d3a2"
+      "sha256": "551c5acd995fe6cadde0464847825c5364ad02b3f4f5459877367b6ac7c75d06"
     },
     {
       "kanji": "訶",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 91,
       "occurrences": 1,
@@ -2271,17 +2658,43 @@
           "url": "https://kotobank.jp/word/%E8%A8%B6-2784956",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 呵",
+          "url": "https://kotobank.jp/word/%E5%91%B5-456309#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 可",
+          "url": "https://gaus.livedoor.biz/archives/5864296.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
         }
       ],
-      "sha256": "d60bfd91ac5602f31c28567caba18178f4b50684730a0634bcff7c1c5de60778"
+      "sha256": "5de6f8eda764a484d701231b51bf812a17414e456750435c7cf77447b6fd93e0"
     },
     {
       "kanji": "哉",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 92,
       "occurrences": 1,
@@ -2294,17 +2707,26 @@
           "url": "https://kotobank.jp/word/%E5%93%89-464995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
         }
       ],
-      "sha256": "366d1d15a42da616383d2302ce1bcb79073a4e02a6c054b5d286faf4b8aebadd"
+      "sha256": "53d294800d62e41bed2203bdc19e9965efac59cd3b0d66c5463d4784abca5d0d"
     },
     {
       "kanji": "熙",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 93,
       "occurrences": 2,
@@ -2317,17 +2739,17 @@
           "url": "https://kotobank.jp/word/%E7%86%99-472018#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "6fb396a01c9fe79bfa4e6d93858a24db95c2343264b0daf01a98f191431d37f6"
+      "sha256": "59dd325d611732b3dc6763caa5ca55be74f2b6d069f8fd65c3ee1fd2f38a42c5"
     },
     {
       "kanji": "牢",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 94,
       "occurrences": 1,
@@ -2340,17 +2762,17 @@
           "url": "https://kotobank.jp/word/%E7%89%A2-152356#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "b1edf3adc325573fecbf32fa7dadf9caeb5218eebe082e6e0e16058844ce0676"
+      "sha256": "6f4145efd7ea2f3b91e9a185ada5b939c001c98451fceeb78132a04b1b0c2b6e"
     },
     {
       "kanji": "纍",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 95,
       "occurrences": 1,
@@ -2363,17 +2785,17 @@
           "url": "https://kotobank.jp/word/%E3%82%8B%E3%81%84%E3%81%A8%E3%82%89%E3%81%88%E3%82%8B%E3%81%A4%E3%81%AA%E3%81%90%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B-2791245",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "810e6009bab6afc28130996bb6f90910e8327c8bdcdbef444517cc713333fff4"
+      "sha256": "0a6fffeb6aa843663e8d7ff254fac6bc61417f8c35d5f8e26a56e9a929783592"
     },
     {
       "kanji": "蠢",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 96,
       "occurrences": 2,
@@ -2386,17 +2808,17 @@
           "url": "https://kotobank.jp/word/%E8%A0%A2-529628#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "13a0a55385d49ea779fe01fbf0715933bda56a179adddd5bc00330f2f93e196c"
+      "sha256": "0df9c9076d2810553078079c2ff423054e224d78b30821b1eb20896e6b604475"
     },
     {
       "kanji": "鬻",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 97,
       "occurrences": 2,
@@ -2409,17 +2831,17 @@
           "url": "https://kotobank.jp/word/%E9%AC%BB-2784559",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "73cee8e8a3b946a6e6a0acf10e9c67589b9409526f7eaeb36190c9836abba20e"
+      "sha256": "1a24d7564903809c065543dec995e47342e9516212bd99031b15117703ac08a4"
     },
     {
       "kanji": "蔡",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 98,
       "occurrences": 2,
@@ -2432,17 +2854,17 @@
           "url": "https://kotobank.jp/word/%E3%81%95%E3%81%84%E3%81%95%E3%81%A4%E3%81%8F%E3%81%95%E3%82%80%E3%82%89%E3%81%93%E3%82%8D%E3%81%99-2786990",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "49727ec00971397304e1415431c8add97832286cac4b82f1e2d9847f75743b77"
+      "sha256": "c941528085b7ee735aebb7dfd4623c6ac12254ccea4ff14c5106468385cc817e"
     },
     {
       "kanji": "悝",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 99,
       "occurrences": 1,
@@ -2455,17 +2877,17 @@
           "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%84%E3%82%8A%E3%81%86%E3%82%8C%E3%81%88%E3%82%8B%E3%81%9F%E3%82%8F%E3%82%80%E3%82%8C%E3%82%8B-2785058",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "07e10c5bf54b2b65ff31902db724b2058ba07303fcecd2638b829fc0d7b02663"
+      "sha256": "b5201764f08e76ad9b242c01d973aa779c231e878bd34718dfa25a62c9f5da0d"
     },
     {
       "kanji": "矜",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 100,
       "occurrences": 3,
@@ -2480,17 +2902,17 @@
           "url": "https://kotobank.jp/word/%E7%9F%9C-477614#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "8fb432265d4525a19f631e34ddba84da086d8ce4041be88823d53e8e42b4c31f"
+      "sha256": "4b856a1f0ccb83cf9a6013c1641457ccaf5d92a03a50924c78fc700ee3099674"
     },
     {
       "kanji": "贅",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 101,
       "occurrences": 1,
@@ -2503,17 +2925,17 @@
           "url": "https://kotobank.jp/word/%E8%B4%85-544440#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "277d32549b3a1993ccb7f95a6122db40f804d5cb57b078708b3321fc4d8a7c3c"
+      "sha256": "b1c988d2f4f36ce9bb3f54a7512a28c62e5d05966080a1e3a743ca59cc009852"
     },
     {
       "kanji": "枉",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 102,
       "occurrences": 1,
@@ -2526,17 +2948,17 @@
           "url": "https://kotobank.jp/word/%E6%9E%89-448699#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "1d8509b51bbd0c9048c508348811f563626e27e367e470868b04a750e9e961aa"
+      "sha256": "4a5e4bc7565864bcb259775db74aa66d499308c10602d3485ef1e29e72ad13f7"
     },
     {
       "kanji": "窪",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 103,
       "occurrences": 1,
@@ -2549,17 +2971,17 @@
           "url": "https://kotobank.jp/word/%E7%AA%AA-2791441",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "558367749e8bc1bc8b3a4ac889a3d0e69494e88ebe8d5c07856784219e8f367c"
+      "sha256": "b18c632f1cbe054a36cc51cb3e6f32ff7734beaeff9501052b2205bf67eda4ec"
     },
     {
       "kanji": "飄",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 104,
       "occurrences": 1,
@@ -2572,17 +2994,17 @@
           "url": "https://kotobank.jp/word/%E9%A3%84-613064#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "e722a8461d3299831d08ac06e4727f8784dbdaab658910a5eb71c60fad374ee2"
+      "sha256": "eb81df35c436b2d50716a8ed12a2dac1704b8329cfde88d8d9efb8978a3a6a9a"
     },
     {
       "kanji": "繡",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "form in article",
       "reading_order": 105,
       "occurrences": 1,
@@ -2595,23 +3017,26 @@
           "url": "https://kotobank.jp/word/%E7%B6%89-3240913",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "first article, with 肅. Compare the spelling 綉"
         },
         {
-          "title": "漢字ペディア · 繡",
-          "url": "https://www.kanjipedia.jp/kanji/0003153300",
-          "accessed": "2026-12-19"
+          "title": "字通 · 斲",
+          "url": "https://kotobank.jp/word/%E3%81%9F%E3%81%8F%E3%81%A1%E3%82%88%E3%81%8F%E3%81%8D%E3%82%8B%E3%81%A1%E3%82%8A%E3%81%B0%E3%82%81%E3%82%8B-2788811",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "27121c9085c3d943821518c1be1daeff7891197f377b2ec4ddf45971d342e27b"
+      "sha256": "2d3fc35a480bf0c5b4c2f34ef93743adf23b22ec3341f6c74ee80aea4b300a5c"
     },
     {
       "kanji": "繆",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 106,
       "occurrences": 1,
@@ -2624,17 +3049,17 @@
           "url": "https://kotobank.jp/word/%E7%B9%86-2790018",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "510f5b46b376fbef7c6369f0c4edd619c7229352a62a1047b095ac48980b1056"
+      "sha256": "fca4b193f2eb90d01b67936ab009f970ce8df21f28b9b12051595239b33c1139"
     },
     {
       "kanji": "筮",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 107,
       "occurrences": 2,
@@ -2647,17 +3072,17 @@
           "url": "https://kotobank.jp/word/%E7%AD%AE-85470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "3a3f8b871537568915722460494e7e194eb8a7470ad27eb1d33ddd7127a8bede"
+      "sha256": "30955afd67c0450a0425a18f61d2115929c48ca902ef9692b0ad45522436841a"
     },
     {
       "kanji": "巠",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 108,
       "occurrences": 3,
@@ -2670,17 +3095,26 @@
           "url": "https://kotobank.jp/word/%E3%81%91%E3%81%84%E3%81%9F%E3%81%A6%E3%81%84%E3%81%A8-2786121",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 軽",
+          "url": "https://gaus.livedoor.biz/archives/9986430.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "quoted excerpt"
         }
       ],
-      "sha256": "7052a89d35d1e3c686ca4358d66ed594337717e2236bf2664a54e53c734428f2"
+      "sha256": "6df0d7061eb94cea87148088c6b159aefaa1e296dd5df706d34230a1d7913536"
     },
     {
       "kanji": "甾",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 109,
       "occurrences": 1,
@@ -2693,24 +3127,17 @@
           "url": "https://kotobank.jp/word/%E8%BC%9C-515277#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 輜"
-        },
-        {
-          "title": "漢字辞典オンライン · 甾",
-          "url": "https://kanji.jitenon.jp/kanjiu/10301",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "400a899da18522db4bb45c6303be3f61c6ac780bf05b4c5ee1aa0a08995f43c0"
+      "sha256": "31b7c86176eee2bcd5545b295d883e58cd174130e17059fb70cea3dcff7b0191"
     },
     {
       "kanji": "燕",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 110,
       "occurrences": 1,
@@ -2723,17 +3150,17 @@
           "url": "https://kotobank.jp/word/%E7%87%95-37938#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "9d69c92046d98acd0a16c200831882948c49f59bcc42038c6df004397fc68a54"
+      "sha256": "ae841ddff9539b96ad7dc4ae037428b481a71a3a3b01f1bca00f862396ff9732"
     },
     {
       "kanji": "轍",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 111,
       "occurrences": 1,
@@ -2746,17 +3173,25 @@
           "url": "https://kotobank.jp/word/%E8%BD%8D-576026#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 瑕",
+          "url": "https://kotobank.jp/word/%E7%91%95-456327#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "cca1c140f7f51b4208424ba1d344e1060730a5224d1085c586e28d09322a6aeb"
+      "sha256": "d599519cade4a8274a0758eab03f3ae1105b94dcf60ee27ef86140d868afa606"
     },
     {
       "kanji": "瑕",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 112,
       "occurrences": 1,
@@ -2769,17 +3204,25 @@
           "url": "https://kotobank.jp/word/%E7%91%95-456327#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 轍",
+          "url": "https://kotobank.jp/word/%E8%BD%8D-576026#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "5340f232b19dc4273c114d9c87e94f76adeda902a7c39fb8a3be0755d918ebac"
+      "sha256": "ce07f1fa94c1accae753f70cb8253a4d044d22d3e6753a9edbe03702ea2dfa6b"
     },
     {
       "kanji": "檮",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "form in article",
       "reading_order": 113,
       "occurrences": 1,
@@ -2792,23 +3235,18 @@
           "url": "https://kotobank.jp/word/%E6%AA%AE-2789493",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank",
           "note": "also written 梼"
-        },
-        {
-          "title": "漢字ペディア · 檮",
-          "url": "https://www.kanjipedia.jp/kanji/0005240400",
-          "accessed": "2026-12-19"
         }
       ],
-      "sha256": "d205c4ad9a963c2016cdad9b93e8e7992a77d4fbff201c1b47193cc209421dec"
+      "sha256": "d27d46c89b7de5215f7d23dd277f0ac648a7d2919ff15fa7fddbb07e47138e7a"
     },
     {
       "kanji": "纆",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 114,
       "occurrences": 1,
@@ -2821,33 +3259,33 @@
           "url": "https://kotobank.jp/word/%E7%B4%84-647769#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 約"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
           "title": "字通 · 糸",
           "url": "https://kotobank.jp/word/%E7%B3%B8-31651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 糸"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
-          "title": "漢字辞典オンライン · 纆",
-          "url": "https://kanji.jitenon.jp/kanjis/9148",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
+          "title": "字通 · 結",
+          "url": "https://kotobank.jp/word/%E7%B5%90-490234",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "e1f8fc5c81cd20c7abeadbc3dce1acd8a333dd2540cef922e9c67895692423ea"
+      "sha256": "04c9fc6f9ae09d10f157d27c8357b8bcb3f64779d4b3c5ffd1d5cf79bbe3f17f"
     },
     {
       "kanji": "曳",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 115,
       "occurrences": 1,
@@ -2860,17 +3298,17 @@
           "url": "https://kotobank.jp/word/%E6%9B%B3-442934#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "3bbf6a8100a72ee36bb538c2c3ac2523e07334945ea4a581a8b759830e543103"
+      "sha256": "a9e6ca9771d85d3d95dd93643ea23216391e6ec17cf0a447ff07ea4b86957beb"
     },
     {
       "kanji": "眯",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 116,
       "occurrences": 1,
@@ -2883,17 +3321,17 @@
           "url": "https://kotobank.jp/word/%E3%81%B9%E3%81%84%E3%81%8F%E3%82%89%E3%82%80%E3%82%84%E3%81%99%E3%82%89%E3%81%8B-2790313",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "d8e64be36817c2f49873af928162edda3545d15507d87d22556ac1414d713343"
+      "sha256": "1f361d19bcacb04f9e8f3ae2a77880978af4641934f11186ffe748e9239d8861"
     },
     {
       "kanji": "忒",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 117,
       "occurrences": 2,
@@ -2906,17 +3344,17 @@
           "url": "https://kotobank.jp/word/%E3%81%A8%E3%81%8F%E3%81%8B%E3%82%8F%E3%82%8B%E3%81%9F%E3%81%8C%E3%81%86%E3%81%86%E3%81%9F%E3%81%8C%E3%81%86-2789546",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "864c44ec3b7b56c7252c3de18ce651c4c35ee10d7468bc6b88fa470af80ea15e"
+      "sha256": "7b548cc7b48aff3da1f70eaf232c15add7d661a53f3c606fef3b005807cb48bc"
     },
     {
       "kanji": "楮",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 118,
       "occurrences": 1,
@@ -2929,17 +3367,17 @@
           "url": "https://kotobank.jp/word/%E6%A5%AE-463060#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "ba1d199181f43c5ac0da7729562566ea6daf2276889f5a25769304de4bc28d01"
+      "sha256": "194cdbb961291b2f62eaba2434a64af21ca0428ca3f52ff1c0bfe3671667ac4e"
     },
     {
       "kanji": "楚",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 119,
       "occurrences": 1,
@@ -2952,17 +3390,17 @@
           "url": "https://kotobank.jp/word/%E6%A5%9A-89056#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "9813873ff5e1416a60122347b7cee91ee5a210050c7878c96e9a1e5ab0a66070"
+      "sha256": "95e77d76635647bb2aecbe314667a83cf286dc3c156a714fde244a0b95ef02f0"
     },
     {
       "kanji": "銛",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 120,
       "occurrences": 1,
@@ -2975,17 +3413,34 @@
           "url": "https://kotobank.jp/word/%E9%8A%9B-142829#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 栝",
+          "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%A4%E3%81%A6%E3%82%93%E3%81%8B%E3%81%84%E3%82%86%E3%81%AF%E3%81%9A%E3%81%9F%E3%81%8D%E3%81%8E-2785261",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字統 · 口",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha",
+          "note": "p. 284, quoted excerpt"
         }
       ],
-      "sha256": "624df5fd409422f8e55d944f17c9caab027bfa852b10d8f963d1fbb732d9d04e"
+      "sha256": "0babd63df67160cdfc601dada66cae0a51e48ce3cbbcacfc2bf24c82581f7d87"
     },
     {
       "kanji": "洛",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 121,
       "occurrences": 1,
@@ -2998,22 +3453,17 @@
           "url": "https://kotobank.jp/word/%E6%B4%9B-655827#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
-        },
-        {
-          "title": "Notes on chapter 32",
-          "url": "https://irlib.pccu.edu.tw/retrieve/58136/gsweb.pdf#page=51",
-          "accessed": "2026-12-19"
         }
       ],
-      "sha256": "1a801dd03e3cca62b69cccbdba5587fd11b4da584cd230e0050721c7f7054146"
+      "sha256": "e76a26cbae2fc3f027729876f1cce9f315608130e8d5bb166f8b38eea4ed11d0"
     },
     {
       "kanji": "俾",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 122,
       "occurrences": 1,
@@ -3026,17 +3476,17 @@
           "url": "https://kotobank.jp/word/%E4%BF%BE-2789906",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "b02ca159c04c36859b402d3016423038aa2def568569ed1936b39ec8b7ee0d0a"
+      "sha256": "8d44c9be2cbc689e594d08bccd66272b2d1d9114b83a26b8c89496ff709ee57d"
     },
     {
       "kanji": "渢",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "comparison",
       "reading_order": 123,
       "occurrences": 1,
@@ -3049,38 +3499,25 @@
           "url": "https://kotobank.jp/word/%E6%B1%8E-605957#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 汎"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         },
         {
           "title": "字通 · 氾",
           "url": "https://kotobank.jp/word/%E6%B0%BE-605964#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
-          "publisher": "Heibonsha / Kotobank",
-          "note": "comparison with 氾"
-        },
-        {
-          "title": "漢字辞典オンライン · 渢",
-          "url": "https://kanji.jitenon.jp/kanjiy/15664",
-          "accessed": "2026-12-19",
-          "note": "Japanese reading and lexical reference"
-        },
-        {
-          "title": "《老子》的哲學 · 34",
-          "url": "https://chinese.nccu.edu.tw/upload/35/doc/4592/1.%E3%80%8A%E8%80%81%E5%AD%90%E3%80%8B%E7%9A%84%E5%93%B2%E5%AD%B8.pdf#page=55",
-          "accessed": "2026-12-19"
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "544724b8b7e75ed47d83468f1ea6d30df198f56c40762fc2ef9aa5b83def24cf"
+      "sha256": "6e5be9ccfad89572a90a69397c78c2f540f0a6ab032f8c004b90848e6815485b"
     },
     {
       "kanji": "翕",
       "batch": "mawangdui-reading-2026",
-      "date": "2026-12-19",
-      "decision": "created",
+      "date": "2026-12-20",
+      "decision": "revised",
       "evidence": "headword",
       "reading_order": 124,
       "occurrences": 1,
@@ -3093,11 +3530,19 @@
           "url": "https://kotobank.jp/word/%E7%BF%95-2785768",
           "work": "普及版 字通",
           "author": "白川静",
-          "accessed": "2026-12-19",
+          "accessed": "2026-12-20",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 闔",
+          "url": "https://kotobank.jp/word/%E9%97%94-2786784",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-20",
           "publisher": "Heibonsha / Kotobank"
         }
       ],
-      "sha256": "5f68a5ab11585e4b17ff283bc40e4bd1a497f146de5b9ed39e30980a1d616a4b"
+      "sha256": "970ce131cf3ed95d101fff6e59a1ab897603131cf2fe23d64075f9d326b5edce"
     }
   ]
 }

@@ -11,22 +11,30 @@
   "meanings": [
     "male animal"
   ],
-  "explanation": "The mark now written 土 beside 牛 represents the male organ. Oracle scribes could add the same mark to a sheep, a pig or a deer. The corresponding sign for a female, still visible in 牝, was 匕. The animal could change while the distinction remained.\n\nThe projecting part of a lock that fits into its counterpart could also be called 牡.",
+  "explanation": "In the oracle inscriptions the sex of an animal could be indicated by adding a small figure of its sexual organ. The two signs have come down to us as 土 in 牡 and 匕 in 牝. Here each is placed beside 牛, cattle. The same pair of signs could be put beside the figures of a sheep, a pig or a deer.\n\n牡 thus names the male of the species. The old distinction was also applied to two pieces made to fit one another. In a lock, the projecting piece that enters the other is the 牡.",
   "sources": [
     {
       "title": "字通 · 牡",
       "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 牝",
+      "url": "https://kotobank.jp/word/%E7%89%9D-614493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 22,
     "occurrences": 2,

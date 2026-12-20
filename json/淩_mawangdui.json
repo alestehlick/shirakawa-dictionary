@@ -12,23 +12,23 @@
     "ride over a wave",
     "surmount"
   ],
-  "explanation": "Shirakawa sets two kinds of rising ground beside one another. On land there is the height of a 陵. On water 氵 there is the swell of a wave. The two words share the phonetic 夌. To 淩 is to take advantage of the swell and ride over it.\n\nThe sense of surmounting an obstacle survives in 凌. The comparison 淩沢 in chapter 15 presents a separate difficulty, since 凌 also has a history as a word for ice. Both silk transcriptions keep the water form.",
+  "explanation": "A rise in the ground has its counterpart on water. On land one goes up and over a hill. On water one rides up with the wave and passes over its crest. The two movements are expressed by 陵 and 淩.\n\n夌 gives the sound in both. Where 陵 has 阝, the sign of a height, 淩 has the three strokes of 水. It is the passage over the wave that gives 淩 its sense of surmounting something.",
   "sources": [
     {
       "title": "字通 · 淩・凌",
       "url": "https://kotobank.jp/word/%E5%87%8C-659042#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank",
       "note": "first article, water form. Compare the separate ice form below it"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "form in article",
     "reading_order": 87,
     "occurrences": 1,

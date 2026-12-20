@@ -12,22 +12,30 @@
     "sit",
     "be held answerable"
   ],
-  "explanation": "Two people sit facing each other on opposite sides of 土. Shirakawa takes the central sign to be the earthen seat prepared to receive a deity. This is where the parties to a dispute sat to have their case heard.\n\nThat scene accounts for an otherwise puzzling use. To be seated as a party to a case is to be implicated in it, and one can be held answerable for an offence. In ordinary use the posture alone remains, as in 坐而進此, presenting something while seated.",
+  "explanation": "Two people sit facing one another on either side of 土, the little mound of earth prepared as a seat for a god. The two figures are the parties to a dispute. Each took his place beside the sacred spot to have his case heard.\n\nTo 坐 was originally to take one’s seat in court as a party to the proceedings. A person could thus be said to 坐 in a matter in which he was implicated, and to 坐 for an offence for which he was held answerable.\n\nIn ordinary speech the posture alone is enough. 坐 means to sit or to remain seated. What one can accomplish without even rising from one’s seat is done with little effort.",
   "sources": [
     {
       "title": "字通 · 坐",
       "url": "https://kotobank.jp/word/%E5%9D%90-506888#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 土",
+      "url": "https://kotobank.jp/word/%E5%9C%9F-99264#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 41,
     "occurrences": 2,

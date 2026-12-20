@@ -10,22 +10,30 @@
   "meanings": [
     "flaw"
   ],
-  "explanation": "The phonetic 叚 shows the cutting out of rough jade. Beside 玉 it brings us close enough to the stone to notice a little reddish mark or a fine crack. Such a slight defect in the jade is a 瑕.\n\nA flaw in conduct or a fault in speech can be just as revealing. In chapter 27 the perfect speaker leaves no such mark for another person to detect.",
+  "explanation": "叚, which gives the sound, shows the cutting out of a rough piece of jade. In 瑕 the material is named by 玉 at the left. A little reddish spot in the stone, or a fine crack running through it, is a 瑕.\n\nThe fault may be very small. In what a person says or does, the slightest thing amiss can be called a 瑕. In the *Laozi* the accomplished speaker leaves as little fault to be found in his words as the accomplished traveller leaves trace of his passage.",
   "sources": [
     {
       "title": "字通 · 瑕",
       "url": "https://kotobank.jp/word/%E7%91%95-456327#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 轍",
+      "url": "https://kotobank.jp/word/%E8%BD%8D-576026#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 112,
     "occurrences": 1,

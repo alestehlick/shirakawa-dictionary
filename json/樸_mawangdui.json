@@ -15,22 +15,39 @@
     "plain timber",
     "unadorned nature"
   ],
-  "explanation": "The timber has already been stripped of bark and brought roughly to shape. What the craftsman has before him is still simply wood. Shirakawa hears the sound of stripping the surface in both phonetics, 菐 in 樸 and 卜 in 朴. The corresponding word for jade in the rough is 璞.\n\nThe wood still has its own character before it is worked into a particular utensil. Hence 樸 can describe the original simplicity of a person. Chapter 28 lets us watch the distinction emerge as the timber is divided and vessels take shape.",
+  "explanation": "The bark has been stripped from the tree and the wood brought roughly to shape. The craftsman has yet to make anything in particular of it. Wood in this condition is 樸. The sound of stripping the bark is preserved in 菐, the sound element of 樸, and in 卜 in the simpler spelling 朴.\n\nThe old term for this material was 木素. 素 is the part of a skein of silk that keeps its own colour when the rest is dyed. The wood too is still plain, free of any design worked upon it. What 樸 expresses in a person is this same quality of remaining true to one’s own nature, without affectation.",
   "sources": [
     {
       "title": "字通 · 樸",
       "url": "https://kotobank.jp/word/%E6%A8%B8-629369#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 朴",
+      "url": "https://kotobank.jp/word/%E6%9C%B4-628821#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 素",
+      "url": "https://gaus.livedoor.biz/archives/14944979.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 29,
     "occurrences": 8,

@@ -12,22 +12,31 @@
   "meanings": [
     "restless haste"
   ],
-  "explanation": "Shirakawa sees in 喿 a tree hung with vessels containing prayers. The petitions rise in a clamour. As the phonetic of 躁, 喿 brings this commotion to the movement of the feet 足.\n\nThe early gloss ‘swift’ catches the pace. What distinguishes 躁 is the agitation that sets one hurrying about. In chapter 26 it is precisely this impulse to be on the move that stillness must govern.",
+  "explanation": "The three little enclosures in 喿 are vessels containing written prayers. They hang together from the branches of a tree. 喿 conveys the clamour of many voices raised in supplication. It supplies the sound of 躁 and gives a particular character to the movement of the feet 足.\n\nThe older spelling 趮 has 走, to run. Both forms describe the restless haste of someone who cannot keep still. When the agitation is felt in the disposition of a person, 躁 suggests the impatience that makes one act precipitately.",
   "sources": [
     {
       "title": "字通 · 躁",
       "url": "https://kotobank.jp/word/%E8%BA%81-551748#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字統 · 口",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?research/shirakawa/file/6-08.pdf=#page=1",
+      "work": "字統",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha",
+      "note": "p. 284, quoted excerpt"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 9,
     "occurrences": 3,

@@ -13,22 +13,22 @@
   "meanings": [
     "bow notch"
   ],
-  "explanation": "At the tip of the wooden bow a little hollow is cut to take the string. 木 is the wood. In an early shape of the phonetic 舌, Shirakawa recognizes a curved knife and the action of scraping familiar from 刮. The small notch is the result of that work.\n\nThe two difficult occurrences in the silk text need to be considered separately. In chapter 73 栝 stands opposite 殺, where the sense required is to live. The phrase 愛民栝国 in chapter 10 concerns the conduct of a state.",
+  "explanation": "At either end of a bow a little of the wood is cut away to make a seat for the string. The hollow in which the loop of the string comes to rest is the 栝, in Japanese *yuhazu*.\n\nThe element now written 舌 gives the sound. Its earlier form included the curved blade 氏, with which one scraped away the surface of a thing. The same action is expressed in 刮, ‘to scrape.’ 木 is the wood into which the notch is cut.",
   "sources": [
     {
       "title": "字通 · 栝",
       "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%A4%E3%81%A6%E3%82%93%E3%81%8B%E3%81%84%E3%82%86%E3%81%AF%E3%81%9A%E3%81%9F%E3%81%8D%E3%81%8E-2785261",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa’s account of the character. Comparisons between silk readings are editorial.",
+  "source_intro": "",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "headword",
     "reading_order": 53,
     "occurrences": 2,

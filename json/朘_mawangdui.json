@@ -1,51 +1,43 @@
 {
   "id": "U+6718",
   "kanji": "朘",
-  "on_readings_romaji": [
-    "sen"
-  ],
+  "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "infant boy’s genitals"
+    "the infant’s member in 朘怒"
   ],
-  "explanation": "Chapter 55 observes that a response of the body can precede any knowledge of what brings it about. The infant knows nothing of the union of female and male, yet an erection occurs spontaneously. 朘 names the organ and 怒 describes its rising.\n\nThe distinction between 朘 and the flesh spelling 脧 is easy to miss in print. The gloss belongs to the old readings of this particular line. The separate word written 朘 for dwindling would give a misleading sense here.",
+  "explanation": "In the expression 牝牡 the two signs 匕 and 土 beside 牛 distinguish the female from the male. The *Laozi* speaks of an infant who as yet knows nothing of the union of the two. Yet the boy’s member rises of itself. This is the force of 朘怒 in the silk text.\n\nThe observation belongs with the one just before it. The bones are weak and the sinews soft, yet the little hand closes in a firm grasp. The strength with which the hand closes and the spontaneous response of the body are alike signs of the fullness of the child’s vitality.",
   "sources": [
     {
       "title": "字通 · 牡",
       "url": "https://kotobank.jp/word/%E7%89%A1-626728#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-19",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "comparison with 牡"
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "漢字辞典オンライン · 朘",
-      "url": "https://kanji.jitenon.jp/kanjiy/15138",
-      "accessed": "2026-12-19",
-      "note": "distinguishes the two character codes"
+      "title": "字通 · 牝",
+      "url": "https://kotobank.jp/word/%E7%89%9D-614493#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
-      "title": "老子道德經校釋 · 55",
-      "url": "https://ctext.org/wiki.pl?chapter=521392&if=gb&remap=gb",
-      "accessed": "2026-12-19"
-    },
-    {
-      "title": "漢字辞典オンライン · 脧",
-      "url": "https://kanji.jitenon.jp/kanjix/11822",
-      "accessed": "2026-12-19"
-    },
-    {
-      "title": "Mawangdui B · 55",
-      "url": "https://ctext.org/text.pl?if=gb&node=83090&show=parallel",
-      "accessed": "2026-12-19"
+      "title": "字通 · 牝牡",
+      "url": "https://kotobank.jp/word/%E7%89%9D%E7%89%A1-614804",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-20",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
-  "source_intro": "Shirakawa on the related forms cited below. The reading of the passage is an editorial note.",
+  "source_intro": "The entry for 牝牡 glosses the corresponding passage. Its reading of the parallel word does not establish the pronunciation of the silk graph.",
   "editorial_revision": {
     "batch": "mawangdui-reading-2026",
-    "date": "2026-12-19",
-    "decision": "created",
+    "date": "2026-12-20",
+    "decision": "revised",
     "evidence": "comparison",
     "reading_order": 23,
     "occurrences": 1,
