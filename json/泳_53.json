@@ -12,5 +12,29 @@
     "to swim",
     "swimming"
   ],
-  "explanation": "A phono-semantic character with 永 as its phonetic core. 永 evokes a place where waters meet and rush together—a long, swift current—and it supplies the on reading ei. Building on that image, 泳 depicts moving across water as if carried along by the flow, and so comes to mean “to swim.”"
+  "explanation": "In 永 two streams meet. Where the waters run together the current quickens, and it is this stretch of fast water that one has to cross. In 泳 the sign for water 氵 is added to 永, which also gives the sound.\n\nAn old distinction between 泳 and 游 concerns the swimmer’s position in the water. In 游 one floats along on the surface. In 泳 one goes under and makes one’s way through the water. The latter word has come to serve for swimming in general.",
+  "sources": [
+    {
+      "title": "字通 · 泳",
+      "url": "https://kotobank.jp/word/%E6%B3%B3-442935#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 永",
+      "url": "https://kotobank.jp/word/%E6%B0%B8-442915#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

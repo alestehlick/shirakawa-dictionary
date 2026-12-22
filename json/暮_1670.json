@@ -16,5 +16,28 @@
     "to get dark",
     "to live"
   ],
-  "explanation": "This is a phono-semantic character formed on 莫, which supplies the on-yomi bo and depicts the sun sinking between blades of grass—a vivid image of day giving way to night. From that picture arose meanings such as “to grow dark,” “dusk,” and “late.” Although 莫 later came to be used as a negator (“not”), the addition of the sun element 日 made the twilight scene explicit and yielded the graph 暮. In Japanese it also developed the reading kurasu, extending the idea from the close of day to the way one conducts one’s life and makes a living."
+  "explanation": "The curious thing about 暮 is that one can take the lower 日 away and still be left with a picture of sunset. In the earlier writing, 莫, the sun is already sinking between clumps of grass. It has come so low that the grass stands out against it.\n\nAs 莫 came to be used more and more often as a word of negation, another 日 was placed below it to make clear when the old word for evening was intended. The whole of 莫 now gives the sound of 暮 and still holds the original scene.\n\nIn 日暮れ it is the day that draws to a close, in 年の暮れ the year. The word can also be used of the closing years of a life. In ordinary Japanese 暮らす is to pass one’s days, to live.",
+  "sources": [
+    {
+      "title": "字通 · 暮",
+      "url": "https://kotobank.jp/word/%E6%9A%AE-626733#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 暮 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25024882.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

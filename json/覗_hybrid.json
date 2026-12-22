@@ -1,0 +1,50 @@
+{
+  "id": "U+8997",
+  "kanji": "覗",
+  "on_readings_romaji": [
+    "shi"
+  ],
+  "kun_readings_romaji": [
+    "nozoku",
+    "ukagau",
+    "miru"
+  ],
+  "meanings": [
+    "to peep",
+    "to look closely",
+    "to watch for a chance"
+  ],
+  "explanation": "The vessel in 司 has been opened. It contained the words of a prayer, and the person who opens it looks for some indication of the will of the god. What distinguishes this kind of looking is that one is waiting to discern a sign.\n\n司 gives the sound in both 伺 and 覗. The first places a person beside the vessel. The second adds 見, to see, and brings the watchful gaze itself to the fore.\n\nOne can watch another person for an unguarded moment or look in secretly to find out what is going on. In 覗機 it is an opportunity one is watching for. In the familiar Japanese 覗く, *nozoku*, it is often a glimpse that one steals.",
+  "sources": [
+    {
+      "title": "字通 · 覗",
+      "url": "https://kotobank.jp/word/%E8%A6%97-2072910#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 司",
+      "url": "https://kotobank.jp/word/%E5%8F%B8-71664#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 伺",
+      "url": "https://kotobank.jp/word/%E4%BC%BA-439040#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
+}

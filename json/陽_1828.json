@@ -15,5 +15,37 @@
     "yang",
     "warmth"
   ],
-  "explanation": "A phono-semantic graph: the right-hand element, 易, supplies the reading yo and depicts a sacred jewel—written with the graph 日—set upon a stand, its sparkles streaming downward. Contact with that radiance was believed to quicken human vitality and make the waves of spirit flourish. The left element, 阜, originally shows the divine ladder by which gods ascended and descended. Thus 陽 portrays a jewel placed before that ladder, a scene of divine authority. In later usage it came to denote the sun and its light and warmth, and by extension the sunny side of terrain—the south face of a mountain and the north bank of a river. It is also used as a loan for 佯, “to feign, to deceive,” as seen in compounds like 陽狂 (feigned madness) and 陽言 (lying words)."
+  "explanation": "What looks like 日 in the upper part of 昜 is a piece of jade resting on a stand. The slanting strokes below it show the light that streams down from the stone. There was thought to be a power in the radiance of jade to rouse the spirit and renew its strength.\n\n昜 gives the sound of 陽. At the left is 阜, the ladder by which a god came down to earth. The jade was set before it so that the splendour of the god might shine abroad. 陰 shows the corresponding rite in which the divine power was enclosed.\n\nThe light of the stone was an image of sunlight. In one of the old songs dew waits for the 陽 to dry it. In another, a day in spring is 陽, warm with sunshine. The southern slope of a mountain and the northern bank of a river, both open to the sun, are its 陽.",
+  "sources": [
+    {
+      "title": "字通 · 陽",
+      "url": "https://kotobank.jp/word/%E9%99%BD-652674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 陰",
+      "url": "https://kotobank.jp/word/%E9%99%B0-437082#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 昜",
+      "url": "https://kotobank.jp/word/%E6%98%9C-2790893#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

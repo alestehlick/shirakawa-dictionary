@@ -14,5 +14,37 @@
     "to excavate",
     "to bore"
   ],
-  "explanation": "掘 is a picto-phonetic character formed with the hand element on the left and 屈 on the right as the phonetic. In ancient script, 屈 shows a crouching animal with its tail bent, and characters built on it often point to that animal’s dwelling: 窟 names the cave or lair, while 掘 depicts the hand scattering earth to open a 堀, a pit or hole, for living. From this scene, the character takes the sense of digging into the ground—opening or boring a hole—hence compounds like 盗掘 for illicit digging."
+  "explanation": "The animal in 屈 has its tail bent under it. What now looks like 出 at the bottom of the character was once the curve of the tail. The same animal is easier to place when we see 屈 beneath 穴 in 窟. This is the hole in the ground where it lives concealed.\n\n掘 gives us the making of that hollow. A hand, 扌, breaks away the earth and scoops it out. 屈 gives the sound shared by 掘 and 窟. Where one word names the den, the other names the work of digging it out.\n\nWe can speak in the same way of digging a well or a grave. The word may even be used of the hollow that is left when the digging is done.",
+  "sources": [
+    {
+      "title": "字通 · 掘",
+      "url": "https://kotobank.jp/word/%E6%8E%98-484251#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 屈",
+      "url": "https://kotobank.jp/word/%E5%B1%88-484250#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 窟",
+      "url": "https://kotobank.jp/word/%E7%AA%9F-484252#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

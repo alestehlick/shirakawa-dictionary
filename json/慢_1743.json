@@ -10,10 +10,41 @@
   ],
   "category": "",
   "meanings": [
-    "slow",
+    "to slight",
     "arrogant",
-    "to despise",
-    "to neglect"
+    "negligent",
+    "slow"
   ],
-  "explanation": "A phono-semantic graph: its phonetic is 曼 (man), which combines 冒—a head covering drawn low over the eyes—with 又, a hand, picturing a hand pulling the kerchief down and casting a sidelong glance. With the heart radical, this becomes an emotion-laden look askance, the air of contempt. The Shuowen glosses it as “to neglect,” and at root “to despise and not fear.” Hence 慢 expresses looking down on or being arrogant, and by extension carelessness or negligence, as in compounds for idle, inattentive behavior. A related form, 嫚, shows the same disdainful sideways glance applied to a woman."
+  "explanation": "In 曼 a hand draws on the covering worn low over the head. From beneath its edge the wearer casts a sideways glance. There is a particular slight in looking at someone in this way, scarcely deigning to turn one’s face towards them.\n\n曼 gives the sound of 慢. With the sign of the heart, 忄, the passing gesture reveals a disposition. To look down on a person is to hold them of little account. Where it is a duty that one takes so lightly, the result is the neglect expressed in 怠慢.\n\n慢 can also describe a leisurely pace. A 慢火 is a slow fire.",
+  "sources": [
+    {
+      "title": "字通 · 慢",
+      "url": "https://kotobank.jp/word/%E6%85%A2-636521#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 慢 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/25935111.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 曼",
+      "url": "https://kotobank.jp/word/%E6%9B%BC-2790659#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

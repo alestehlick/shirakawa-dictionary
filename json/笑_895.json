@@ -13,5 +13,44 @@
     "to laugh",
     "to smile"
   ],
-  "explanation": "Shirakawa sees 笑 as a pictograph of a miko—a female shaman—raising both hands, twisting her body, and dancing in ecstasy. It captures the posture used to appeal to and delight the gods, and from this ritual performance the character came to mean to laugh and to smile. The lower element is 夭 (yō), depicting a dancer with head inclined and body sinuously bent, while the upper part was later standardized as the bamboo crown 竹. He contrasts it with 若, which likewise portrays a shaman waving her hands to seek divine revelation in combination with a covenant vessel; in 若 those waving hands settled into the grass radical 艹, whereas in 笑 they became the bamboo crown. Early on the word was also written with the mouth radical as 咲, a form that later specialized to mean “to bloom.”"
+  "explanation": "A woman serving at a shrine raises both hands, inclines her head and sways as she dances. The bending of the body is still visible in 夭. The two groups of strokes above it, now written like 竹, are her uplifted hands.\n\nThe dance accompanies an appeal to a god. The woman laughs as she dances, seeking to give the god pleasure and dispose him kindly towards the prayer. It is this expression of delight that 笑 preserves in the senses ‘to laugh’ and ‘to smile.’\n\n咲 was once a way of writing the same word. The two characters are particularly close when one speaks of a flower opening, a sense that 笑 too could bear.",
+  "sources": [
+    {
+      "title": "字通 · 笑",
+      "url": "https://kotobank.jp/word/%E7%AC%91-530397#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 笑 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13522164.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "新訂 字統 · 笑",
+      "url": "https://www.pref.fukui.lg.jp/doc/syoubun/11kara20made_d/fil/kotoba20.pdf#page=1",
+      "work": "新訂 字統",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "note": "Excerpt in the Fukui Prefectural Library series, no. 20."
+    },
+    {
+      "title": "字通 · 咲",
+      "url": "https://kotobank.jp/word/%E5%92%B2-2041995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

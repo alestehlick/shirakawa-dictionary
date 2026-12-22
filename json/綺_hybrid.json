@@ -1,0 +1,48 @@
+{
+  "id": "U+7DBA",
+  "kanji": "綺",
+  "on_readings_romaji": [
+    "ki"
+  ],
+  "kun_readings_romaji": [
+    "ayaginu"
+  ],
+  "meanings": [
+    "figured silk",
+    "beautiful",
+    "splendid"
+  ],
+  "explanation": "Follow the pattern across a piece of figured silk. It runs obliquely, and where the slanting lines cross, a design emerges that a plain weave cannot give. This is the fabric called 綺, *ayaginu*.\n\n糸 tells us that the material is silk. 奇 gives the sound and has here the sense of running at an angle. In a plain weave the crossings of warp and weft pass almost unnoticed. Here they are the very thing one admires.\n\nIt is this beauty of the weave that the word carries into 綺麗, *kirei*. A building, too, could be called a 綺楼 for the splendour of its ornament.",
+  "sources": [
+    {
+      "title": "字通 · 綺",
+      "url": "https://kotobank.jp/word/%E7%B6%BA-471241#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 奇",
+      "url": "https://kotobank.jp/word/%E5%A5%87-471962#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 羅",
+      "url": "https://kotobank.jp/word/%E7%BE%85-146657#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
+}

@@ -10,8 +10,40 @@
   ],
   "category": "",
   "meanings": [
+    "flour",
     "powder",
-    "flour"
+    "face powder"
   ],
-  "explanation": "A phono-semantic character, with 分 functioning as the phonetic element that gives the on reading fun and also evokes its sense of cutting or dividing. The character as a whole refers to grain or similar substances broken into tiny pieces, which naturally yields the meanings “powder” and “flour.” Classical sources already link it to cosmetics: the Shuowen glosses it as something used to make up the face, that is, white face powder (oshiroi). In antiquity this was rice powder; later, white lead pigments were also used. Cosmetics and masking played a role in ritual settings, and this sense lives on in compounds like funshoku, the adornment of outward appearance."
+  "explanation": "A grain of rice keeps its shape until it is ground. Once reduced to powder, its innumerable particles scatter at a touch. 米 gives us the grain, and 分, in which a blade divides a thing in two, supplies both the sound and the suggestion of division carried to this extreme.\n\nOne early use of finely ground rice was to whiten the face. A lustrous powder was especially prized, and cloves were added to perfume it. In a religious ceremony the painted face could serve the same purpose as a mask.\n\nIn 粉飾 it is still the surface that receives this fine covering. The expression comes to mean putting a good face on something so as to conceal its true condition.",
+  "sources": [
+    {
+      "title": "字通 · 粉",
+      "url": "https://kotobank.jp/word/%E7%B2%89-493385#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 粉 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/24603932.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 分",
+      "url": "https://kotobank.jp/word/%E5%88%86-122190#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

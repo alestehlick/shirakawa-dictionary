@@ -4,25 +4,26 @@
   "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "日 and 火 (component study)"
+    "日 and 火",
+    "heat in contrast with 寒",
+    "component study"
   ],
-  "explanation": "In 炅 the sun stands above a flame. 日 draws the sun, with a small mark inside its outline to indicate the body of the sun itself. The strokes of 火 below it draw the upward movement of a flame.\n\nCompare 晃, ‘the brilliance of sunlight.’ Both characters have 日 at the top. Below it, 晃 has the whole character 光, ‘light.’ In 炅 one sees only the flame. The comparison helps in recognizing the form of 炅. Its earliest use remains uncertain.",
+  "explanation": "In 日 the small mark within the outline indicates the body of the sun. Beneath it in 炅 the strokes of 火 rise like the tongues of a flame. Compare 晃, the brilliance of sunlight. There the lower half is 光, in which a person bears a flame overhead. In 炅 the fire stands alone beneath the sun.\n\nRead 躁勝寒　静勝炅 with the two clauses in balance. As restlessness is set against stillness, so 寒, cold, is set against 炅. In that place the word has the force of heat.\n\nElsewhere we read 或炅或吹. The contrast there is with blowing, 吹. It is tempting to carry the heat of the first passage straight into the second. The contrast with 吹 alone leaves the precise action open.",
   "sources": [
     {
       "title": "字通 · 日 (comparison)",
       "url": "https://kotobank.jp/word/%E6%97%A5-109713#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "Comparison of forms only. No separate article by Shirakawa on 炅 could be verified."
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
       "title": "字通 · 火 (comparison)",
       "url": "https://kotobank.jp/word/%E7%81%AB-118747#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     },
     {
@@ -30,7 +31,7 @@
       "url": "https://kotobank.jp/word/%E6%99%83-493847#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     },
     {
@@ -38,7 +39,23 @@
       "url": "https://kotobank.jp/word/%E5%85%89-119206#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 寒 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%AF%92-468994#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 吹 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%90%B9-539443#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
@@ -48,5 +65,11 @@
     "order": 520,
     "decision": "created",
     "evidence": "comparison only"
+  },
+  "source_intro": "The examples come from chapters 45 and 29 of the Japanese reading text of the Mawangdui Laozi. Heat is a contextual reading in chapter 45. Only the component comparisons are documented in the articles below.",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "comparison only",
+    "date": "2026-12-22"
   }
 }

@@ -17,5 +17,36 @@
     "calm",
     "peaceful"
   ],
-  "explanation": "Originally written 靜, this character unites 青, the sacred blue‑green pigment used to consecrate ritual vessels, with 爭, a figure of hands gripping a plough‑like implement. It depicts the rite of purifying and exorcising the plough with that blue pigment to ward off pests and other harm from the grain, securing a rich harvest. From the cleansing of tools and the prayer for ease in tilling and reaping, the sense broadened to a state of ease and stillness—quiet, calm, and at peace."
+  "explanation": "In the older 靜 the hands on the right grasp a ploughing implement, one from above and one from below. The resemblance to 爭, two hands contending for possession, is misleading here. The implement is being held while it is purified.\n\n青 is the blue pigment used to consecrate it. The rite was intended to keep insects from the crop so that the work of the fields could go on undisturbed. This freedom from disturbance is the quiet of 靜.\n\nAn early bronze inscription speaks of bringing the eastern lands to peace. The verb has the same range in Japanese. 静める is to bring a disturbance to rest, 静か the stillness that prevails when it has subsided.",
+  "sources": [
+    {
+      "title": "字通 · 静",
+      "url": "https://kotobank.jp/word/%E9%9D%99-519629#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 静 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14408708.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 青",
+      "url": "https://kotobank.jp/word/%E9%9D%92-192607#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

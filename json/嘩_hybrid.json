@@ -1,0 +1,49 @@
+{
+  "id": "U+5629",
+  "kanji": "嘩",
+  "on_readings_romaji": [
+    "ka"
+  ],
+  "kun_readings_romaji": [
+    "kamabisushii"
+  ],
+  "meanings": [
+    "clamour",
+    "an uproar",
+    "to talk loudly"
+  ],
+  "explanation": "The older 譁 puts 言, speech, beside 華, which gives the sound *ka*. In 嘩 the place of speech is taken by the mouth, 口. The word describes people talking loudly and excitedly, until their voices make an uproar.\n\nThe two characters of 喧嘩 are unusually close in meaning. In an old account of a group of princes protesting a decree, a variant spelling of the word describes the outcry they raised together. Their anger was directed at the same man. In Japanese *kenka*, a quarrel, the raised voices usually belong to people at odds with one another.",
+  "sources": [
+    {
+      "title": "字通 · 譁（嘩）",
+      "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%8B%E3%81%BE%E3%81%B3%E3%81%99%E3%81%97%E3%81%84-2784996#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "Listed under カ・かまびすしい, with the 15-stroke variant beside the 19-stroke form."
+    },
+    {
+      "title": "字通 · 喧嘩",
+      "url": "https://kotobank.jp/word/%E3%81%91%E3%82%93%E3%81%8B-1530817",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "note": "The discussion of raised voices in けんか."
+    },
+    {
+      "title": "字通 · 喧",
+      "url": "https://kotobank.jp/word/%E5%96%A7-491297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "variant",
+    "date": "2026-12-22"
+  }
+}

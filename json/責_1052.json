@@ -15,5 +15,52 @@
     "responsibility",
     "duty"
   ],
-  "explanation": "責 is a phono-semantic character: the 貝 element signals valuables and tribute, while the component represented by 束 functions as the phonetic and evokes a sharpened stake set up as a marker or used to tag goods. The graph originally pictured valuables that had been taken in as levies and tribute being marked, and thus meant property collected as tax. From this concrete scene it came to mean to exact and collect, then to press or assail, and finally to blame and find fault. Within the same phonetic family, 積 refers to assessed agricultural produce and 績 to textiles, while 債 expresses the duty arising from such levies, hence debt. In compounds such as 責務 and 責任, the character retains this core sense of an obligation to bear and discharge one’s assigned dues—the responsibility originally tied to paying levies."
+  "explanation": "A pointed stake, 朿, could be planted to mark a sacred claim to a place. In 責 the same mark appears over 貝, the valuables to which a claim was laid. These were the goods a subject territory was required to deliver in tribute. The old 朿 also gives the sound.\n\nThe family of characters preserves something of the arrangement. With 糸 the tribute is cloth, 績. With 禾 it is the produce of the fields, 積. Put the person who owes the tribute beside 責 and we have 債, a debt.\n\nFrom the side of the one entitled to receive it, 責 means to demand what is due. From the other side it is the obligation to make good the claim. To demand an account of someone who has failed in that obligation is to call them to task, the sense of 責める.",
+  "sources": [
+    {
+      "title": "字通 · 責",
+      "url": "https://kotobank.jp/word/%E8%B2%AC-546979#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 責 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14495801.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 朿",
+      "url": "https://kotobank.jp/word/%E6%9C%BF-2787144#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 債",
+      "url": "https://kotobank.jp/word/%E5%82%B5-507091#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 積",
+      "url": "https://kotobank.jp/word/%E7%A9%8D-546986#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

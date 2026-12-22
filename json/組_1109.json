@@ -10,12 +10,33 @@
   ],
   "category": "",
   "meanings": [
+    "braid",
     "to assemble",
-    "to organize",
     "to combine",
-    "set",
-    "group",
-    "braided cord"
+    "a group"
   ],
-  "explanation": "組 is a phono-semantic character: the silk element points to threadwork, and the phonetic 且 gives the on reading so. Early lexica define it as a kind of braided cord (kumihimo), classed among the 綬; a small one served as a crown cord. A slender, tightly plaited cord was called 纓, while 綬 named the larger type. Because a braid is formed by bringing many threads together, the character naturally extended to the ideas of assembling and combining—hence compounds like 組織, originally the interlacing of threads to make a whole and by extension an organized body, and 組繡, embroidered work. From the concrete image of a braid arose the general senses “to construct, to put together,” and “a pair or set.”"
+  "explanation": "A 組 was a braid. Several silk threads were worked together to make a single cord, sometimes flat and fine enough to tie a ceremonial cap beneath the chin. 糸 gives the material and 且 the sound.\n\nThe choice of braid was a matter of rank. A black cap with ties of vermilion braid belonged to the sovereign. Cords of this kind could also be worn for protection against harm.\n\nIn 組む the attention has passed from the finished cord to what the fingers do in making it. Separate strands are fitted together so that they hold as one. The word serves equally well for assembling the parts of a structure and for bringing people together into a group.",
+  "sources": [
+    {
+      "title": "字通 · 組",
+      "url": "https://kotobank.jp/word/%E7%B5%84-56006#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 組 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/14992042.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

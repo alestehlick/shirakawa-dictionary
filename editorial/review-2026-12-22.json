@@ -1,0 +1,2378 @@
+{
+  "date": "2026-12-22",
+  "requested": 73,
+  "decisions": {
+    "revised": 64,
+    "added": 7,
+    "retained": 2
+  },
+  "basis": "字通, including the entries under the older forms of 嘘 and 嘩. Where indicated the notes also draw on quotations from 常用字解, 字統 and 字訓. The citations on quotation pages concern only the named books. The Mawangdui examples illustrate usage in the study text.",
+  "entries": [
+    {
+      "headword": "忠",
+      "file": "json/忠_1264.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "4d16bc68baf8f0c134166107dcb0f36364eef632c72c4b0defdd77765834ac55",
+      "revised_sha256": "00d57b0228f325dfb499d7f0004c4066a88897d8309847ceb959225ac253769f",
+      "sources": [
+        {
+          "title": "字通 · 忠",
+          "url": "https://kotobank.jp/word/%E5%BF%A0-96995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 忠 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/18479504.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 中",
+          "url": "https://kotobank.jp/word/%E4%B8%AD-96994#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "識",
+      "file": "json/識_745.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "91bdb535cd0a754e3d818f39fc17e3547bca4727b8c0282a0b4024d58099c627",
+      "revised_sha256": "904f1de55c811503b226aa057b5cbc3f2ec0ed1c573f7665c3d66c7c67827b62",
+      "sources": [
+        {
+          "title": "字通 · 識",
+          "url": "https://kotobank.jp/word/%E8%AD%98-72541#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 識 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/12585226.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "彼",
+      "file": "json/彼_1535.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "7929429519cb40f03b366a7216ca463fd762c493b7e1b480e2711b7c7bc7af30",
+      "revised_sha256": "45bea5f9372c9bd7f2c24768f3f6cf9a1e3e6de658e6a39564f654f60030a616",
+      "sources": [
+        {
+          "title": "字通 · 彼",
+          "url": "https://kotobank.jp/word/%E5%BD%BC-420496#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 皮",
+          "url": "https://kotobank.jp/word/%E7%9A%AE-48152#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "裂",
+      "file": "json/裂_1921.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "59f1ea749d9171f992f8fd0cf0e2d6dfbbfd8f486ab12fe9449435322483e9b4",
+      "revised_sha256": "6ca94be493e1ddc1e28d9f74ac5c7bfba8b70f9a870fe1577e4277761489d981",
+      "sources": [
+        {
+          "title": "字通 · 裂",
+          "url": "https://kotobank.jp/word/%E8%A3%82-661681#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 裂 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/28720142.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 列",
+          "url": "https://kotobank.jp/word/%E5%88%97-9957#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "石",
+      "file": "json/石_1045.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "56163095ff0683179ffd768e935ff7e6c94404d22c117bf167704303c38a6940",
+      "revised_sha256": "abcce015194a6f4d34617158230f626b84a74943ee4aeeefc8dfbe4d93d91bfd",
+      "sources": [
+        {
+          "title": "字通 · 石",
+          "url": "https://kotobank.jp/word/%E7%9F%B3-11420#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 石 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/14443613.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字統 · 石",
+          "url": "https://www.konan-wu.ac.jp/~nichibun/kokubun/33/takahashi1986.pdf#page=4",
+          "work": "字統",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "Quoted entry."
+        }
+      ]
+    },
+    {
+      "headword": "笑",
+      "file": "json/笑_895.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "9fb5dd49dde689cba8f55f63ea997df3f73ba5090e3222fa99c0f0f5e138380b",
+      "revised_sha256": "4da2ad6198be471bfebbc86458b8fb26dc1ae26bdfdb491368b6f2078a150de4",
+      "sources": [
+        {
+          "title": "字通 · 笑",
+          "url": "https://kotobank.jp/word/%E7%AC%91-530397#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 笑 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/13522164.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "新訂 字統 · 笑",
+          "url": "https://www.pref.fukui.lg.jp/doc/syoubun/11kara20made_d/fil/kotoba20.pdf#page=1",
+          "work": "新訂 字統",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "Excerpt in the Fukui Prefectural Library series, no. 20."
+        },
+        {
+          "title": "字通 · 咲",
+          "url": "https://kotobank.jp/word/%E5%92%B2-2041995#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "進",
+      "file": "json/進_972.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "5fd0b96f077132e0f560dd6a03cb6c1c5fecb98c0008b1e95bdb68b1364138b7",
+      "revised_sha256": "b4174720eddd8a198ec674bb33ff14c04fa452aef666b0bbdbc9dc41f105a25c",
+      "sources": [
+        {
+          "title": "字通 · 進",
+          "url": "https://kotobank.jp/word/%E9%80%B2-536558#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 進 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/13936329.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "広",
+      "file": "json/広_531.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "dfadd9b3c3b293fd1befe559143ddc380a8a83abbeaf56e1215a6f6489f8e7ce",
+      "revised_sha256": "9d4f4c2ac6be985477948ebd265bfedf2d4145f7ec1363a14b769252dcf2fe0c",
+      "sources": [
+        {
+          "title": "字通 · 広",
+          "url": "https://kotobank.jp/word/%E5%BA%83-121920#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 広 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/10810942.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 黄",
+          "url": "https://kotobank.jp/word/%E9%BB%84-471940#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "隅",
+      "file": "json/隅_407.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "d5959e49d8231b37f65d58c5e76daaffd233ab6b8a6c09c915d7505d084b3b0b",
+      "revised_sha256": "7fbebc32457cd275805fb66515fa34ead7945696bbe25f6cc2e4ee89ff9cfb6f",
+      "sources": [
+        {
+          "title": "字通 · 隅",
+          "url": "https://kotobank.jp/word/%E9%9A%85-482280#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 隅 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/9764397.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 禺",
+          "url": "https://kotobank.jp/word/%E7%A6%BA-2786069#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "免",
+      "file": "json/免_17660001.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "de1311f1ff11fcb0368587041f065278029f634a568569ea7122bec4417a9ebb",
+      "revised_sha256": "8370cb0ac8e55c40c44bba0b423c0117a0e1bcbb038e7ef1d182f8f3af25d3cb",
+      "sources": [
+        {
+          "title": "字通 · 免",
+          "url": "https://kotobank.jp/word/%E5%85%8D-644470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 免 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/26244490.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "褒",
+      "file": "json/褒_1693.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "00ab00d5b3aba749d9c8fc902834858c72c22fbb90f218a7cc176fa04fde600a",
+      "revised_sha256": "4e093f6ca584f5003a5b86ca1b06dced8de8a41921de7849b6857e20c2f82031",
+      "sources": [
+        {
+          "title": "字通 · 褒",
+          "url": "https://kotobank.jp/word/%E8%A4%92-626937#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "負",
+      "file": "json/負_1588.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "82d1699d67d13d110ea27451b19487abcfc7995e76c56dd5de42f01e1673dcc9",
+      "revised_sha256": "7da86a030f581d04a6df5f0bad9eeafff4b4f6baf93c387aa5b94f4e505a3327",
+      "sources": [
+        {
+          "title": "字通 · 負",
+          "url": "https://kotobank.jp/word/%E8%B2%A0-614874#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 負 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/24229536.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 貝",
+          "url": "https://kotobank.jp/word/%E8%B2%9D-456615#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "陰",
+      "file": "json/陰_42.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "2f35ca18548177fcd1e5c74f400b71d246c9e6ea0f4e13a65a56a5c7ffefe4b2",
+      "revised_sha256": "2d96d6588edad8d43f9064d2a596aa33b880c43b9fcc7412b30e1f0ff61a434c",
+      "sources": [
+        {
+          "title": "字通 · 陰",
+          "url": "https://kotobank.jp/word/%E9%99%B0-437082#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 陰 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/4957024.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 陽",
+          "url": "https://kotobank.jp/word/%E9%99%BD-652674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 今",
+          "url": "https://kotobank.jp/word/%E4%BB%8A-435769#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "陽",
+      "file": "json/陽_1828.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "0f7d7990fb65508fc9093d5b0bbaf9b2d02d2f9b5f93b0bfb4249be137193b03",
+      "revised_sha256": "5b146a630bc930803300539cc4191fe7e05c0052ce65cfa517c5868d92a531f1",
+      "sources": [
+        {
+          "title": "字通 · 陽",
+          "url": "https://kotobank.jp/word/%E9%99%BD-652674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 陰",
+          "url": "https://kotobank.jp/word/%E9%99%B0-437082#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 昜",
+          "url": "https://kotobank.jp/word/%E6%98%9C-2790893#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "貸",
+      "file": "json/貸_1197.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "19ddc34ff4562b528dbcddc14890a9cdba41299373527926fcb18a63b553aabd",
+      "revised_sha256": "b5f4e0b6ce9d11823836095e4dfaf85f18ebd13a688440ce53c6bcb10a9b19ae",
+      "sources": [
+        {
+          "title": "字通 · 貸",
+          "url": "https://kotobank.jp/word/%E8%B2%B8-556248#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 貸 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/15800532.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 代",
+          "url": "https://kotobank.jp/word/%E4%BB%A3-81136#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "待",
+      "file": "json/待_1188.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "7e497ec24fb36fdc8ddb6fbdf5e7806e90a5af693b3dde21e4858af89af67958",
+      "revised_sha256": "10898699e2e708415faa95022b50e55d8a5aba8d6492cc9afa3033c1b496a085",
+      "sources": [
+        {
+          "title": "字通 · 待",
+          "url": "https://kotobank.jp/word/%E5%BE%85-556236#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 待 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/15580868.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 寺",
+          "url": "https://kotobank.jp/word/%E5%AF%BA-515287#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "速",
+      "file": "json/速_1162.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "9b38aa10247c89e9a6f17415f3bfaecb575b79167f369b3d021367d7733b32c3",
+      "revised_sha256": "9ffdac53adc11f1830808a6d26c18ec43254a73e0ef3461cd508b1e5686daf2e",
+      "sources": [
+        {
+          "title": "字通 · 速",
+          "url": "https://kotobank.jp/word/%E9%80%9F-553724#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 速 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/15338750.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 束",
+          "url": "https://kotobank.jp/word/%E6%9D%9F-89831#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "漁",
+      "file": "json/漁_348.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "7d34ae443028e716b34066ba1f40b40365f53a70896b9a5bf7549fc8dbf5d96f",
+      "revised_sha256": "f3835f92a174fd3513cb3ebc944ddec6b1d7efaecaa5b577c7f9bb110cf680eb",
+      "sources": [
+        {
+          "title": "字通 · 漁",
+          "url": "https://kotobank.jp/word/%E6%BC%81-477547#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "考",
+      "file": "json/考_539.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "5c2ac97dcd25db37c9eedb9fd668473de1f134845f8356aa57d29324f0f11dcd",
+      "revised_sha256": "8c5d1f2d3686cbc3e3f86801e0060d6d9726e2a0f0eebbf70c64cb40855a4d4b",
+      "sources": [
+        {
+          "title": "字通 · 考",
+          "url": "https://kotobank.jp/word/%E8%80%83-493742#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 考 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/10852890.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 老",
+          "url": "https://kotobank.jp/word/%E8%80%81-662427#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 校",
+          "url": "https://kotobank.jp/word/%E6%A0%A1-493763#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "獲",
+      "file": "json/獲_190.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "81481ca02be03213cd7bdae878b94060b13b6d593ecabef9fa6ee12d0d1eff80",
+      "revised_sha256": "64d1ee503a8ad7c9189460f87662d9bbc56f1ed649a14498dfe990ddbccdd847",
+      "sources": [
+        {
+          "title": "字通 · 獲",
+          "url": "https://kotobank.jp/word/%E7%8D%B2-460023#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 獲 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/8251841.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 隻",
+          "url": "https://kotobank.jp/word/%E9%9A%BB-546991#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "供",
+      "file": "json/供_355.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "c5571a9bb51b79390147a2473d4714e09c55512f07d6c0e51f6fe628aa470e35",
+      "revised_sha256": "55aadad41647b6804b5c5336551cbe5c7746380fd6e69c6cb6e218a2964fb8d3",
+      "sources": [
+        {
+          "title": "字通 · 供",
+          "url": "https://kotobank.jp/word/%E4%BE%9B-477606#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "吉",
+      "file": "json/吉_306.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "d3943afd59f5c16a683723011c31db579a11705c00adcd4447a5661a59f044c1",
+      "revised_sha256": "6b97697b7fece4619e15b1d62274864687032f681aa2a05473bae0af9b99bad0",
+      "sources": [
+        {
+          "title": "字通 · 吉",
+          "url": "https://kotobank.jp/word/%E5%90%89-474532#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 吉 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/8902949.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "泳",
+      "file": "json/泳_53.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "7381557b2decab84d68d7c7a7a864c274f0bc9675d1e50c73a1d6cc95e0eabd4",
+      "revised_sha256": "05e2472abfebee551d07234e187eb704810a29b83fb0b357f745e51c25a08d2b",
+      "sources": [
+        {
+          "title": "字通 · 泳",
+          "url": "https://kotobank.jp/word/%E6%B3%B3-442935#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 永",
+          "url": "https://kotobank.jp/word/%E6%B0%B8-442915#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "向",
+      "file": "json/向_535.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "dfad2665985576bac77fac197b95c03a5daa3d92852077521562c689275d5810",
+      "revised_sha256": "2f81d7f46771359fd951444938468385c617bd3e7172955d24073887726aa4bb",
+      "sources": [
+        {
+          "title": "字通 · 向",
+          "url": "https://kotobank.jp/word/%E5%90%91-477599#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 向 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/10823079.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "蔵",
+      "file": "json/蔵_1153.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "b9a59a95300621b2630f4221aa59eeda923b5f029ae1b4cdec0168e9aecb656a",
+      "revised_sha256": "9d8134ae5a84490b22c3fcc5518616b95405c9693af0c58495e219d3c8023065",
+      "sources": [
+        {
+          "title": "字通 · 蔵",
+          "url": "https://kotobank.jp/word/%E8%94%B5-485321#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 蔵 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/15264508.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 臧",
+          "url": "https://kotobank.jp/word/%E8%87%A7-2788639#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "胴",
+      "file": "json/胴_1407.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "883c40ef10d045ee8c115065175f8f7af1340b7e52fd53263a0bc37cbebafd71",
+      "revised_sha256": "01d85e9aa4807397dc1d88fa368f47fe9071dcf78cd88f61f1b85b434fa24f1d",
+      "sources": [
+        {
+          "title": "字通 · 胴",
+          "url": "https://kotobank.jp/word/%E8%83%B4-579417#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 胴 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/21991395.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 同",
+          "url": "https://kotobank.jp/word/%E5%90%8C-579416#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "往",
+      "file": "json/往_92.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "6a6dbb1104c7f18cfe5999b668b142d0ac20d71cee0824ce36daf82ce55041ee",
+      "revised_sha256": "8816da12ea4ed0c2c380991530ada676bd88978cc3c28768efba9c8609f5f4ad",
+      "sources": [
+        {
+          "title": "字通 · 往",
+          "url": "https://kotobank.jp/word/%E5%BE%80-448696#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 往 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/5702839.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 王",
+          "url": "https://kotobank.jp/word/%E7%8E%8B-448674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "粉",
+      "file": "json/粉_1619.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "6624fb55875b5e4e85b8cab84ad4f77a90ab72abe7e95581f731ce2f361258b3",
+      "revised_sha256": "e899a6340161d277eef643a5a2b23745995d7185f8b12bad93dc9ca5e3566c8e",
+      "sources": [
+        {
+          "title": "字通 · 粉",
+          "url": "https://kotobank.jp/word/%E7%B2%89-493385#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 粉 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/24603932.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 分",
+          "url": "https://kotobank.jp/word/%E5%88%86-122190#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "黒",
+      "file": "json/黒_596.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "51c61730a3af46e1907ce37a888bac31693e2ec70abf9492158c8d55bdabed45",
+      "revised_sha256": "898530d9cfdcfd13809bcdc2789eb2e787c63bdf80ac225b137d5282cd3f3ada",
+      "sources": [
+        {
+          "title": "字通 · 黒",
+          "url": "https://kotobank.jp/word/%E9%BB%92-192740#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 黒 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/11298235.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 墨",
+          "url": "https://kotobank.jp/word/%E5%A2%A8-84934#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "髪",
+      "file": "json/髪_1501.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "11567ba3d9e4d8f983c58537e09af2b2ad10c0cabbc97ec59437bb95c0e57965",
+      "revised_sha256": "bf8a0c35d3ef51f3169fda7f026b28f3d581b90160724e6151a20995b04e0f65",
+      "sources": [
+        {
+          "title": "字通 · 髪",
+          "url": "https://kotobank.jp/word/%E9%AB%AA-466313#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 髪 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/23228133.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 毛",
+          "url": "https://kotobank.jp/word/%E6%AF%9B-58506#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "呂",
+      "file": "json/呂_supplement.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "b72abe6969928fa800fb67160d42462306a3dfaee5acfda635fe9d069146fdce",
+      "revised_sha256": "3bfe3e4bac4971c99b09f72ab439510b5c2a6f7b2bfc0eb5e9f7e2fa36964f76",
+      "sources": [
+        {
+          "title": "字通 · 呂",
+          "url": "https://kotobank.jp/word/%E5%91%82-149890#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "冷",
+      "file": "json/冷_1906.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "d3ad27426ba5f94546ea68417eefaab3ed393362b76d1e800cf11d1844ebd493",
+      "revised_sha256": "5f709ef834a48d0ac563cfda767cb69d47e607b3e06263636cb1a468c715936e",
+      "sources": [
+        {
+          "title": "字通 · 冷",
+          "url": "https://kotobank.jp/word/%E5%86%B7-660814#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 氷",
+          "url": "https://kotobank.jp/word/%E6%B0%B7-63492#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 涼",
+          "url": "https://kotobank.jp/word/%E6%B6%BC-149896#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 凜",
+          "url": "https://kotobank.jp/word/%E5%87%9C-659857#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "血",
+      "file": "json/血_452.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "6ca475920bd8ce95a2f232a244997560a044191a554c2f2afcd2c61abe0bc637",
+      "revised_sha256": "39ecb50bec92a3804cad6ae5405fe97443533f0ed07cbc62e146047ab5afa11a",
+      "sources": [
+        {
+          "title": "字通 · 血",
+          "url": "https://kotobank.jp/word/%E8%A1%80-490239#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 血 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/10158987.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 皿",
+          "url": "https://kotobank.jp/word/%E7%9A%BF-512205#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "泥",
+      "file": "json/泥_1333.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "9f0404a5fcced3c6a24a3de519a0fca7569e97ac881a3952404b79166467aa17",
+      "revised_sha256": "a96f3f2fc4522198d9430268009fd8a8a5a2a9effff8f940315cdfbca852ef9f",
+      "sources": [
+        {
+          "title": "字通 · 泥",
+          "url": "https://kotobank.jp/word/%E6%B3%A5-439111#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 泥 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/20577028.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 尼",
+          "url": "https://kotobank.jp/word/%E5%B0%BC-27098#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "毛",
+      "file": "json/毛_1771.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "dbccbdc6af3eb7f1cb87910814e4cce6880bed9b52ae392dd60a0cc6986dbee8",
+      "revised_sha256": "348a5a2ff11a67a6ce6b9f65772e59f82cf73b3584ac704cd47bf8f5836c2e16",
+      "sources": [
+        {
+          "title": "字通 · 毛",
+          "url": "https://kotobank.jp/word/%E6%AF%9B-58506#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "慢",
+      "file": "json/慢_1743.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "3b9a33a080c2e80572da11c7df4d8dcf1e602b9d261921589453f7b0bc5498eb",
+      "revised_sha256": "2e987a874220f3dd43401656bd3a8e00d426330c0fbff01491de0319b67f8487",
+      "sources": [
+        {
+          "title": "字通 · 慢",
+          "url": "https://kotobank.jp/word/%E6%85%A2-636521#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 慢 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/25935111.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 曼",
+          "url": "https://kotobank.jp/word/%E6%9B%BC-2790659#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "暮",
+      "file": "json/暮_1670.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "027b48b72daac9cdba0a6bbb71ed8dcf4c3ab68f9bce1fc9f7e5b28ba6571238",
+      "revised_sha256": "ad945ab246ecc60796fa2e82b119fbc0bd206b02e002b0d45bf52cd6be54ce6d",
+      "sources": [
+        {
+          "title": "字通 · 暮",
+          "url": "https://kotobank.jp/word/%E6%9A%AE-626733#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 暮 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/25024882.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "放",
+      "file": "json/放_1679.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "e1660e2ed030a765c730da7888c88d9e9206438d192d609de47cad47968726dc",
+      "revised_sha256": "5ee84a3336e3aaa4e60e374fb5c4c7867ecd915a9af0af9b88fcf77b0565428c",
+      "sources": [
+        {
+          "title": "字通 · 放",
+          "url": "https://kotobank.jp/word/%E6%94%BE-626908#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 放 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/25139296.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 方",
+          "url": "https://kotobank.jp/word/%E6%96%B9-442815#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "災",
+      "file": "json/災_624.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "79179c51197cb63840383d62e8619ffcdc369457c43eb7104572ece93167a1a7",
+      "revised_sha256": "67fb638509473a5946df993fe7cf904616d92f81506eeeb8b5f1d710fff09010",
+      "sources": [
+        {
+          "title": "字通 · 災",
+          "url": "https://kotobank.jp/word/%E7%81%BD-507104#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 災 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/11536109.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "責",
+      "file": "json/責_1052.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "c0547b28cd69fec5a12432c8e624087f306ad7e3a9633432d436381ebd47de45",
+      "revised_sha256": "fed293bbad38404eaaf255bbdc5de419aa4dec8329b99b85e156c8419a6d25c6",
+      "sources": [
+        {
+          "title": "字通 · 責",
+          "url": "https://kotobank.jp/word/%E8%B2%AC-546979#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 責 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/14495801.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 朿",
+          "url": "https://kotobank.jp/word/%E6%9C%BF-2787144#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 債",
+          "url": "https://kotobank.jp/word/%E5%82%B5-507091#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 積",
+          "url": "https://kotobank.jp/word/%E7%A9%8D-546986#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "任",
+      "file": "json/任_1443.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "a8462254905781f1ea617076f72b8220eee07711f56ca709d92bb5aa1ec5e8c1",
+      "revised_sha256": "8a5ef3e9d242b92a35ec9fbba8ce64116cb10529c09013aeca2cf37f5055096a",
+      "sources": [
+        {
+          "title": "字通 · 任",
+          "url": "https://kotobank.jp/word/%E4%BB%BB-593610#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 任 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/22452308.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 壬",
+          "url": "https://kotobank.jp/word/%E5%A3%AC-536581#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 責",
+          "url": "https://kotobank.jp/word/%E8%B2%AC-546979#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "極",
+      "file": "json/極_381.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "dc75012e3f0971c11b5637a0fc22f5f84834f9265c0baea6cd0d60c86e947078",
+      "revised_sha256": "47555c0c1007daf2c8e6d3571f24b3931cef1b2c686eb3292261e61e54f9179a",
+      "sources": [
+        {
+          "title": "字通 · 極",
+          "url": "https://kotobank.jp/word/%E6%A5%B5-53196#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 極 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/9509696.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 亟",
+          "url": "https://kotobank.jp/word/%E4%BA%9F-2785961#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "組",
+      "file": "json/組_1109.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "4746fb84a88ab0a6f0000c372f838cb9aa23795029096ac33b34121596ec9f99",
+      "revised_sha256": "999e0ec82ad890ce11f5aa51e6f056f73848d906d0cc9b8277123d615c0a5449",
+      "sources": [
+        {
+          "title": "字通 · 組",
+          "url": "https://kotobank.jp/word/%E7%B5%84-56006#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 組 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/14992042.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "裸",
+      "file": "json/裸_1843.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "aa2847dc6fe48fb223ead6080a55eb4e8a6195dcce5eecd1f31c80d3fd44f697",
+      "revised_sha256": "37ba3bf9da3bf88c90f83dfb80c23457f22865cd71831cc4eb9a1f2362b73e21",
+      "sources": [
+        {
+          "title": "字通 · 裸",
+          "url": "https://kotobank.jp/word/%E8%A3%B8-601669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 果",
+          "url": "https://kotobank.jp/word/%E6%9E%9C-456261#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "置",
+      "file": "json/置_1248.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "eb9dcaf653ab04530a6f187d13e041d85c2a2d9031a6d93e73f3a24a946524c3",
+      "revised_sha256": "fa05289b6c945a6e09d88152192291383173a2e8abc1605fa9fceaee0084b49d",
+      "sources": [
+        {
+          "title": "字通 · 置",
+          "url": "https://kotobank.jp/word/%E7%BD%AE-39859#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 置 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/17713276.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 直",
+          "url": "https://kotobank.jp/word/%E7%9B%B4-25740#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 羅",
+          "url": "https://kotobank.jp/word/%E7%BE%85-146657#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "浮",
+      "file": "json/浮_1590.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "c04a73aef920fd1fa34a687439a2b18c6756c735c59a4cf6f9a369b664929e0f",
+      "revised_sha256": "661302e7d818c7f1ab08e3b5fffe65a4f6ccebff8788fb40e52242db19a899c5",
+      "sources": [
+        {
+          "title": "字通 · 浮",
+          "url": "https://kotobank.jp/word/%E6%B5%AE-614915#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 浮 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/24253676.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 孚",
+          "url": "https://kotobank.jp/word/%E5%AD%9A-2790106#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "籠",
+      "file": "json/籠_supplement.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "099e25b4c9945a7bb8e3338f2a77e9c108c0e69915296f561fa6ede62fd9d8e8",
+      "revised_sha256": "57fbd8f5c7e428e30127ced93bba7eedd171880f6e3c963f98e08bb772fffc65",
+      "sources": [
+        {
+          "title": "字通 · 籠",
+          "url": "https://kotobank.jp/word/%E7%B1%A0-461351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "羅",
+      "file": "json/羅_1844.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "2d6bfd854cafcb0f3b240d830299e9b334450f37357ffe639ad231965a47e849",
+      "revised_sha256": "ea63d08e8ba2ead723adb1a27609ad8bbebda91a0ff06ffd35132cd6d766ce55",
+      "sources": [
+        {
+          "title": "字通 · 羅",
+          "url": "https://kotobank.jp/word/%E7%BE%85-146657#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 維",
+          "url": "https://kotobank.jp/word/%E7%B6%AD-429932#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 置",
+          "url": "https://kotobank.jp/word/%E7%BD%AE-39859#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "返",
+      "file": "json/返_1649.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "05f3a3ca5bf7e20f0e751472b59f6155005fbc2ed3677251bd74564eacbbf023",
+      "revised_sha256": "b1dd9550eb24d9933701f89302c0df003cda6a104d69473c74b3f4eb60633301",
+      "sources": [
+        {
+          "title": "字通 · 返",
+          "url": "https://kotobank.jp/word/%E8%BF%94-626027#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 反",
+          "url": "https://kotobank.jp/word/%E5%8F%8D-563548#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "答",
+      "file": "json/答_1395.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "5e1d77287cdbdf598113fe0a9cc4b76524e963f0a256108594f3ccb8a0d5f62f",
+      "revised_sha256": "8d7db3145091cfd98b3a490e302e238e96609ae6b48dcab5b6cf68ff00f6c75b",
+      "sources": [
+        {
+          "title": "字通 · 答",
+          "url": "https://kotobank.jp/word/%E7%AD%94-502116#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 答 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/21780216.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 合",
+          "url": "https://kotobank.jp/word/%E5%90%88-61351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "更",
+      "file": "json/更_545.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "1ecec7d9486741ca8c4422d8f549ee44f644779f227ebc150752efda58508f49",
+      "revised_sha256": "9a600684482fcb62b735e9f6be5e339eaacb0c94db6df249c9489178d3cf001c",
+      "sources": [
+        {
+          "title": "字通 · 更",
+          "url": "https://kotobank.jp/word/%E6%9B%B4-493749#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 改",
+          "url": "https://kotobank.jp/word/%E6%94%B9-456646#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "悠",
+      "file": "json/悠_1803.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "3c9adf9e64572903321b57ff7db9b38fe6037227c27de2a975c37039c104bbb2",
+      "revised_sha256": "9d504cb2675e2bc78ecb4d977f9bb4aa6f5a2c25b453251faa918efad8f1fdf3",
+      "sources": [
+        {
+          "title": "字通 · 悠",
+          "url": "https://kotobank.jp/word/%E6%82%A0-650181#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 攸",
+          "url": "https://kotobank.jp/word/%E6%94%B8-2790815#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "色",
+      "file": "json/色_944.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "1c40b3ecad7ef06164b6999a4564d7cd7a0f63eb6ff2661d70f23ad13f7cd296",
+      "revised_sha256": "6787b2ba5d3d4abeb181ee6804c3c8b7a7243e6d9fd7667da3ae9b07f699f08d",
+      "sources": [
+        {
+          "title": "字通 · 色",
+          "url": "https://kotobank.jp/word/%E8%89%B2-32548#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 色 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/13774440.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 尼",
+          "url": "https://kotobank.jp/word/%E5%B0%BC-27098#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "眼",
+      "file": "json/眼_253.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "0b6d12364c9bdd0d633b6ba02d729690827587540b34871c5d0c9c8cfbeebf83",
+      "revised_sha256": "0f4f9af4317e9ebc2f0db2cc6b7ddf2d8c8cd90ca2c76afcebe60f9d5e6b4096",
+      "sources": [
+        {
+          "title": "字通 · 眼",
+          "url": "https://kotobank.jp/word/%E7%9C%BC-141030#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 眼 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/8619012.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 艮",
+          "url": "https://kotobank.jp/word/%E8%89%AE-505794#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 限",
+          "url": "https://kotobank.jp/word/%E9%99%90-491351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "静",
+      "file": "json/静_1039.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "04b94b319290b8d482053615c68e8ef710c8c584826c8b311d2e05e95e5d283f",
+      "revised_sha256": "4be964a0e83ea16da9836a3af4a02be2766cefdcaeb23d6a4a2048c5630bcfcf",
+      "sources": [
+        {
+          "title": "字通 · 静",
+          "url": "https://kotobank.jp/word/%E9%9D%99-519629#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 静 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/14408708.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 青",
+          "url": "https://kotobank.jp/word/%E9%9D%92-192607#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "底",
+      "file": "json/底_1317.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "e111679524591a1493954b71838f2e0b339f429fdba56d4c48bf0e8510ee7ef0",
+      "revised_sha256": "a96150a0fb0486c64200a0c6b29da7285e91921ef32d1a7c4f0a82c25a615758",
+      "sources": [
+        {
+          "title": "字通 · 底",
+          "url": "https://kotobank.jp/word/%E5%BA%95-99708#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 底 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/20239202.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 低",
+          "url": "https://kotobank.jp/word/%E4%BD%8E-573297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "埋",
+      "file": "json/埋_1736.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "efe7009baa6addc74135ee25d574af3be8a67bf33211b6de84eac48310e5510e",
+      "revised_sha256": "0f43b323253414cd63b2251852327b7b7cae5c984a44e7e5569d3cc770ce3665",
+      "sources": [
+        {
+          "title": "字通 · 埋",
+          "url": "https://kotobank.jp/word/%E5%9F%8B-632819#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 埋 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/25849206.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 貍",
+          "url": "https://kotobank.jp/word/%E8%B2%8D-2791076#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "掘",
+      "file": "json/掘_410.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "707bf9142663dce1b8a3475fe6cece7b382cc40249cd67a1baf387df866f15cb",
+      "revised_sha256": "ec5b0d8a75dd783bf38ae764adc42579f1d62720dd61093d2a9cfea605feb977",
+      "sources": [
+        {
+          "title": "字通 · 掘",
+          "url": "https://kotobank.jp/word/%E6%8E%98-484251#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 屈",
+          "url": "https://kotobank.jp/word/%E5%B1%88-484250#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 窟",
+          "url": "https://kotobank.jp/word/%E7%AA%9F-484252#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "詰",
+      "file": "json/詰_308.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "bc087f48a2bb6ac2d9241354116e5d15b0d934dc3a4aba50451eaddd51283b24",
+      "revised_sha256": "9e291386bc5aa7b343776b5954bdc3f6cdd9a163ae2b2dc9b9be1907b558a1d2",
+      "sources": [
+        {
+          "title": "字通 · 詰",
+          "url": "https://kotobank.jp/word/%E8%A9%B0-474634#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 詰 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/8906522.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 吉",
+          "url": "https://kotobank.jp/word/%E5%90%89-474532#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "却",
+      "file": "json/却_309.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "ec7a953cad91546034999e18328f64a7a5a51c6541ff7aa70644dd5e5ed71c3a",
+      "revised_sha256": "60f26fc26be0c97d98b68c3e39eab90049a048f41d0299e727b3b8b5a0a3f04d",
+      "sources": [
+        {
+          "title": "字通 · 却",
+          "url": "https://kotobank.jp/word/%E5%8D%B4-475954#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 去",
+          "url": "https://kotobank.jp/word/%E5%8E%BB-477522#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "滅",
+      "file": "json/滅_1765.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "8b5f2471e85d28235689a37ec4e4feea14d64cc4ac8e7fb0acd455c4d9744982",
+      "revised_sha256": "b899c942648d65262d30a1777724310433df2fde01aa1b2c8b6abec126f57656",
+      "sources": [
+        {
+          "title": "字通 · 滅",
+          "url": "https://kotobank.jp/word/%E6%BB%85-643971#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 滅 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/26217449.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "headword": "嘘",
+      "file": "json/嘘_hybrid.json",
+      "decision": "added",
+      "evidence": "variant",
+      "original_sha256": null,
+      "revised_sha256": "3e018f110d4590c25cc2c4b0e2d643fa6014809699329b2568ab02a942e1f471",
+      "sources": [
+        {
+          "title": "字通 · 噓（嘘）",
+          "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%88%E3%81%93%E3%81%AA%E3%81%92%E3%81%8F%E3%81%86%E3%81%9D%E3%81%B6%E3%81%8F%E3%81%86%E3%81%9D-2785818#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank",
+          "note": "Listed under キョ・コ・なげく・うそぶく・うそ, 15 strokes."
+        },
+        {
+          "title": "字通 · 吹",
+          "url": "https://kotobank.jp/word/%E5%90%B9-539443#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 虚",
+          "url": "https://kotobank.jp/word/%E8%99%9A-442312#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "喧",
+      "file": "json/喧_hybrid.json",
+      "decision": "added",
+      "evidence": "headword",
+      "original_sha256": null,
+      "revised_sha256": "4102d8998f5fbaeca58685b8ec78625cd655e1523dc5623a9cb853d58a0c2b1e",
+      "sources": [
+        {
+          "title": "字通 · 喧",
+          "url": "https://kotobank.jp/word/%E5%96%A7-491297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 諠",
+          "url": "https://kotobank.jp/word/%E8%AB%A0-491313#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 喧嘩",
+          "url": "https://kotobank.jp/word/%E3%81%91%E3%82%93%E3%81%8B-1530817",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "The discussion of raised voices in けんか."
+        },
+        {
+          "title": "字訓 · こゑ, p. 309",
+          "url": "https://mercuredesarts.com/2024/12/14/sounded_voice_voiced_sound-dead_aliving_aliving_death-kuwabara/",
+          "work": "字訓",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "Quoted passage on the Japanese word for voice."
+        }
+      ]
+    },
+    {
+      "headword": "嘩",
+      "file": "json/嘩_hybrid.json",
+      "decision": "added",
+      "evidence": "variant",
+      "original_sha256": null,
+      "revised_sha256": "396a32fe077c68ecae07c61e015074063f17d535859f06da477ca438ca25004d",
+      "sources": [
+        {
+          "title": "字通 · 譁（嘩）",
+          "url": "https://kotobank.jp/word/%E3%81%8B%E3%81%8B%E3%81%BE%E3%81%B3%E3%81%99%E3%81%97%E3%81%84-2784996#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank",
+          "note": "Listed under カ・かまびすしい, with the 15-stroke variant beside the 19-stroke form."
+        },
+        {
+          "title": "字通 · 喧嘩",
+          "url": "https://kotobank.jp/word/%E3%81%91%E3%82%93%E3%81%8B-1530817",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "The discussion of raised voices in けんか."
+        },
+        {
+          "title": "字通 · 喧",
+          "url": "https://kotobank.jp/word/%E5%96%A7-491297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "喰",
+      "file": "json/喰_hybrid.json",
+      "decision": "added",
+      "evidence": "comparison only",
+      "original_sha256": null,
+      "revised_sha256": "3a6d1c35870e0dca756da0b169c5e1dc27be0ddde682e9b2c7b0f44273a6dc5b",
+      "sources": [
+        {
+          "title": "字通 · 食 (comparison)",
+          "url": "https://kotobank.jp/word/%E9%A3%9F-161022#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 口 (comparison)",
+          "url": "https://kotobank.jp/word/%E5%8F%A3-55470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "覗",
+      "file": "json/覗_hybrid.json",
+      "decision": "added",
+      "evidence": "headword",
+      "original_sha256": null,
+      "revised_sha256": "ec4915f123556b054368c785120ff7da2034e5aafc9939f5a850c7ecd1e64d07",
+      "sources": [
+        {
+          "title": "字通 · 覗",
+          "url": "https://kotobank.jp/word/%E8%A6%97-2072910#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 司",
+          "url": "https://kotobank.jp/word/%E5%8F%B8-71664#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 伺",
+          "url": "https://kotobank.jp/word/%E4%BC%BA-439040#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "叶",
+      "file": "json/叶_hybrid.json",
+      "decision": "added",
+      "evidence": "headword",
+      "original_sha256": null,
+      "revised_sha256": "d4e18ca880bcd6eab48bc6f4304c4f4ec0fffa1a9644ee0243e74d61ba177508",
+      "sources": [
+        {
+          "title": "字通 · 叶",
+          "url": "https://kotobank.jp/word/%E5%8F%B6-2785839#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 協",
+          "url": "https://kotobank.jp/word/%E5%8D%94-477607#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 合",
+          "url": "https://kotobank.jp/word/%E5%90%88-61351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "綺",
+      "file": "json/綺_hybrid.json",
+      "decision": "added",
+      "evidence": "headword",
+      "original_sha256": null,
+      "revised_sha256": "96f780ac37327bd2458e3b09d552128a026901145ac6181885559f2c528a1212",
+      "sources": [
+        {
+          "title": "字通 · 綺",
+          "url": "https://kotobank.jp/word/%E7%B6%BA-471241#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 奇",
+          "url": "https://kotobank.jp/word/%E5%A5%87-471962#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 羅",
+          "url": "https://kotobank.jp/word/%E7%BE%85-146657#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "戻",
+      "file": "json/戻_1908.json",
+      "decision": "revised",
+      "evidence": "headword",
+      "original_sha256": "d20c068900b7db7b288958fe81d78ddd4c9a45c670735cc72bd1ca11156ad676",
+      "revised_sha256": "d5e0f9a8584f2289809b69c5b351b7a0aa7f01c3149c634bccb911069095990d",
+      "sources": [
+        {
+          "title": "字通 · 戻",
+          "url": "https://kotobank.jp/word/%E6%88%BB-660816#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 戻 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/28540203.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 犬",
+          "url": "https://kotobank.jp/word/%E7%8A%AC-435259#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "仲",
+      "file": "json/仲_1260.json",
+      "decision": "retained",
+      "evidence": "headword",
+      "original_sha256": "13745dd2a6273058a1ed42a41f499b59945d422c516ead15cd6864e498b2c7fd",
+      "revised_sha256": "7f0eb4a2f2f53e43b734f80eff8cc5c78810ff8872a2453383a1203a7852caa7",
+      "sources": [
+        {
+          "title": "字通 · 仲",
+          "url": "https://kotobank.jp/word/%E4%BB%B2-567083#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 仲 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/18253645.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 中",
+          "url": "https://kotobank.jp/word/%E4%B8%AD-96994#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "容",
+      "file": "json/容_1823.json",
+      "decision": "retained",
+      "evidence": "headword",
+      "original_sha256": "fd260b3c1eaa0f1f1a13ca722506e1588dea1ee16d4c5f5d2064dbcf2e1e6399",
+      "revised_sha256": "3a51cd5e764a0e7bf375f33c10e708c838c3401aab62bf466d8828296175f511",
+      "sources": [
+        {
+          "title": "字通 · 容",
+          "url": "https://kotobank.jp/word/%E5%AE%B9-652695#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "常用字解 · 容 (opening quotation)",
+          "url": "https://gaus.livedoor.biz/archives/27149592.html",
+          "work": "常用字解",
+          "author": "白川静",
+          "accessed": "2026-12-22"
+        },
+        {
+          "title": "字通 · 谷",
+          "url": "https://kotobank.jp/word/%E8%B0%B7-93905#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 浴",
+          "url": "https://kotobank.jp/word/%E6%B5%B4-653669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 欲",
+          "url": "https://kotobank.jp/word/%E6%AC%B2-653651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "硌",
+      "file": "json/硌_hybrid.json",
+      "decision": "revised",
+      "evidence": "comparison only",
+      "original_sha256": "a3308e303b15f71e462ee736e23c4736f89f43f3a95fe7a32e209f4db9870324",
+      "revised_sha256": "5dbadd4dec4e6ed661084ec7c66e5dce4691faf09c2cde8654d21a20c7d286a2",
+      "sources": [
+        {
+          "title": "字通 · 石 (comparison)",
+          "url": "https://kotobank.jp/word/%E7%9F%B3-11420#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 各 (comparison)",
+          "url": "https://kotobank.jp/word/%E5%90%84-453793#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 珞 (comparison)",
+          "url": "https://kotobank.jp/word/%E7%8F%9E-2791017#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 珞珞",
+          "url": "https://kotobank.jp/word/%E7%8F%9E%E7%8F%9E-2871046",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "note": "The repeated word written with 玉."
+        },
+        {
+          "title": "字通 · 玉 (comparison)",
+          "url": "https://kotobank.jp/word/%E7%8E%89-53197#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    },
+    {
+      "headword": "炅",
+      "file": "json/炅_hybrid.json",
+      "decision": "revised",
+      "evidence": "comparison only",
+      "original_sha256": "eaada479e2fcae0beaa74b493a77ed44ef036964c4bdec59387fbf913f99fc32",
+      "revised_sha256": "ad0df15efcd68d6976b5cf5d3ceb9eb3d1eafc7b64f70dfad3cde15375e75775",
+      "sources": [
+        {
+          "title": "字通 · 日 (comparison)",
+          "url": "https://kotobank.jp/word/%E6%97%A5-109713#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 火 (comparison)",
+          "url": "https://kotobank.jp/word/%E7%81%AB-118747#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 晃 (comparison)",
+          "url": "https://kotobank.jp/word/%E6%99%83-493847#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 光 (comparison)",
+          "url": "https://kotobank.jp/word/%E5%85%89-119206#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 寒 (comparison)",
+          "url": "https://kotobank.jp/word/%E5%AF%92-468994#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        },
+        {
+          "title": "字通 · 吹 (comparison)",
+          "url": "https://kotobank.jp/word/%E5%90%B9-539443#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+          "work": "普及版 字通",
+          "author": "白川静",
+          "accessed": "2026-12-22",
+          "publisher": "Heibonsha / Kotobank"
+        }
+      ]
+    }
+  ],
+  "supplemental": {
+    "headword": "免.",
+    "file": "json/免_17660002.json",
+    "decision": "revised",
+    "evidence": "headword",
+    "original_sha256": "22d0d0e9546ed64da612331223a775b79f633ee7b97a5ea99938256589eb87ac",
+    "revised_sha256": "66df2fd8a0c8bc769812b2eb4fca4af4b433b1f2fd4fabcdb002b5dbd68783a5",
+    "sources": [
+      {
+        "title": "字通 · 免",
+        "url": "https://kotobank.jp/word/%E5%85%8D-644470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+        "work": "普及版 字通",
+        "author": "白川静",
+        "accessed": "2026-12-22",
+        "publisher": "Heibonsha / Kotobank"
+      },
+      {
+        "title": "常用字解 · 免 (opening quotation)",
+        "url": "https://gaus.livedoor.biz/archives/26244490.html",
+        "work": "常用字解",
+        "author": "白川静",
+        "accessed": "2026-12-22"
+      }
+    ]
+  }
+}

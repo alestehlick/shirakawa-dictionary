@@ -13,5 +13,36 @@
     "hair",
     "head hair"
   ],
-  "explanation": "Originally written 髮, the character goes back to a bronze-inscription form that combines 首 “head” with 犬 “dog,” evoking an apotropaic rite in which a dog was offered to avert calamity. The later character is built as a phonetic–semantic graph: the long-hair radical conveys the image of streaming tresses, while 發 (hatsu) provides the sound, giving the on reading hatsu. In use it denotes kami, kaminoke—hair of the head—and even calls to mind hyō, the fluttering of long hair, which the radical’s form vividly suggests."
+  "explanation": "髪 is the hair of the head. The distinction from 毛, which can be said of the whole coat of an animal, is visible in the older 髮. The upper part 髟 shows long hair hanging down, and 犮 below it gives the sound.\n\nA curious older form survives on bronzes. It brings a head, 首, together with a dog, 犬, apparently the victim of a sacrifice to avert misfortune. The writing seems to preserve the memory of that rite. How the word came to be used of the hair itself is less clear.\n\nThe fineness of a single hair made it a measure of the very small. As a unit of length 髮 was a hundredth of a 寸.",
+  "sources": [
+    {
+      "title": "字通 · 髪",
+      "url": "https://kotobank.jp/word/%E9%AB%AA-466313#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 髪 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/23228133.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 毛",
+      "url": "https://kotobank.jp/word/%E6%AF%9B-58506#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

@@ -19,5 +19,36 @@
     "to reproach",
     "to scold"
   ],
-  "explanation": "詰 joins the speech element 言 with 吉 as its phonetic and guiding idea. In Shirakawa’s reading, 吉 shows a sacred axe set upon a covenant vessel (sai) that held written prayers, an image of sealing and preserving the efficacy of a petition. From this ritual act comes the sense of packing or filling something tight, and, by extension, of pressing for a result. When paired with 言, the character depicts pressing someone with words—crowding them verbally—so it comes to mean to cram, to demand an answer, to question closely, and to reproach or scold."
+  "explanation": "In 吉 the head of a sacred axe rests across the mouth of the vessel in which a prayer has been placed. Nothing of the prayer’s efficacy is to escape. In 詰, 吉 supplies the sound and preserves this sense of closing something in so tightly that no room is left. We still use 詰める for packing things close together.\n\nThere is another side to the sealing of the prayer. One who took such pains to keep its power intact was pressing for a good outcome, insisting that what had been asked for should come to pass.\n\nWith 言, words, at the left, we can follow that insistence into speech. A question can be put so persistently that the person questioned is pressed for an answer. This is 詰問, and the questioning can have the force of a reproach.",
+  "sources": [
+    {
+      "title": "字通 · 詰",
+      "url": "https://kotobank.jp/word/%E8%A9%B0-474634#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 詰 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8906522.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 吉",
+      "url": "https://kotobank.jp/word/%E5%90%89-474532#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

@@ -21,5 +21,45 @@
     "to chill",
     "to grow cold"
   ],
-  "explanation": "冷 is a phono-semantic character: the “ice” element points to coldness, while 令 serves as the phonetic and provides the on reading rei. The ancient lexicon Shuowen defines its core sense simply as “cold,” the chill of kanrei, from which its uses spread naturally to states and actions—being cold, growing cold, and cooling or letting something cool. In Japanese it lives on in everyday words such as hie (a chill), hiya (chilled water or sake), and hiyakasu (to banter), preserving the idea of coolness both as sensation and as a figurative tone."
+  "explanation": "The two strokes 冫 are the sign for ice. With 令 to give the sound, 冷 belongs to a little group of words close to one another in sound as well as in sense. There is the coolness of 涼, the sharp, bracing cold of 凜, and the cold one feels on touching something chilled, 冷.\n\nThe word can describe what happens as warmth leaves a thing and also what we do in allowing it to cool. Where the warmth we look for is the warmth of another person, a reception can be cold, 冷待, and even a smile, 冷笑, can convey contempt.",
+  "sources": [
+    {
+      "title": "字通 · 冷",
+      "url": "https://kotobank.jp/word/%E5%86%B7-660814#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 氷",
+      "url": "https://kotobank.jp/word/%E6%B0%B7-63492#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 涼",
+      "url": "https://kotobank.jp/word/%E6%B6%BC-149896#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 凜",
+      "url": "https://kotobank.jp/word/%E5%87%9C-659857#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

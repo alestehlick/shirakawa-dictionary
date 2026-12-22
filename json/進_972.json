@@ -15,5 +15,28 @@
     "promote",
     "recommend"
   ],
-  "explanation": "進 is a phono-semantic character: the movement radical 辶 signals going or proceeding, while 隹 depicts a small bird and supplies the sound. In early usage it evoked the commander’s decision point—whether to advance or withdraw the army—made after observing omens and then ordering the troops forward. The bird component reflects the reading of avian signs, like the tail-wagging wagtail in the Book of Odes (Minor Odes, “Chang Di”), taken as a sudden portent in times of distress. From this sense of proceeding in response to such signs, the character came to mean to advance, and by extension to promote or to recommend."
+  "explanation": "Whether an army should go forward or turn back was a question that might be put to the gods. The answer was sought in the behaviour of birds. Even a flight of the hunting hawk could be observed for this purpose.\n\n隹, a bird, gives the sound of 進. With the sign of movement 辶 beside it, the figure probably refers to the decision to advance. A commander sends the army forward, 進める. The army advances, 進む.\n\nThe distinction survives far from the battlefield. To bring food forward and set it before a god is to offer it, as in 進饌. When we speak of 進歩, the steps a person takes forward mark an advance in understanding or skill.",
+  "sources": [
+    {
+      "title": "字通 · 進",
+      "url": "https://kotobank.jp/word/%E9%80%B2-536558#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 進 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/13936329.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

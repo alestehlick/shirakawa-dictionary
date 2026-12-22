@@ -16,5 +16,44 @@
     "to assign",
     "appointment"
   ],
-  "explanation": "任 is a picto-phonetic character: the person radical 亻 combines with the phonetic 壬. In ancient forms, 壬 depicts a stout stand set into an earthen floor, used when forging metal and shaping vessels—its thickened middle shows something made to withstand heavy force and weight. Placed beside 亻, it portrays a person capable of bearing a load and standing up to pressure, which naturally extends to taking charge, attending to tasks, and shouldering responsibilities. From this image arise the senses “to entrust/leave to someone,” as in委任, along with ideas of duty, service, and work. 壬 also supplies the on reading for the character."
+  "explanation": "On the bronzes 壬 resembles 工 with the upright thickened midway along its length. It appears to be the block on which metal was hammered into shape. Its virtue lay in what it could withstand, the weight laid upon it and the repeated blows of the hammer.\n\n壬 gives 任 its sound. With a person, 亻, beside it, the question is what that person can bear. An 任 may be quite literally a load to be carried. A person equal to the weight of an undertaking can be given charge of it, and 任 comes to express both assuming a charge and entrusting it to another.\n\nThe two halves of 責任 meet here. 責 is what can rightfully be required of someone. 任 is the charge that person bears.",
+  "sources": [
+    {
+      "title": "字通 · 任",
+      "url": "https://kotobank.jp/word/%E4%BB%BB-593610#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 任 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/22452308.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 壬",
+      "url": "https://kotobank.jp/word/%E5%A3%AC-536581#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 責",
+      "url": "https://kotobank.jp/word/%E8%B2%AC-546979#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

@@ -11,21 +11,28 @@
   ],
   "category": "",
   "meanings": [
-    "metal ingots",
+    "copper ingots",
     "backbone",
-    "musical pitch",
-    "ro"
+    "one of the six yin pitches"
   ],
-  "explanation": "In his analysis of the early forms, Shirakawa identifies 呂 with blocks of copper used for making bronze vessels. Oracle-bone and bronze writings show separate blocks; the connecting line familiar in the later character is absent. A bronze inscription listing selected casting metals provides part of his support for reading the graph as metal stock.\n\nHe discusses the inherited explanation of 呂 as a backbone, given in the Shuowen, and its association with 膂, the back or bodily strength. His form-analysis section treats the copper-ingot reading as primary and the spinal sense as a later interchange. The entry also retains the traditional association in its discussion of related words, so those two strands should not be silently collapsed.\n\n呂 additionally names the six yin pitches in the traditional system of twelve pitch standards, paired with 律. Modern uses in musical terminology and names belong to this subsequent history of the character.",
+  "explanation": "The two little blocks in 呂 were once quite separate. The short stroke that joins them is absent both from the oracle bones and from the bronze inscriptions. In an inscription that tells of the choice of metal for casting a vessel, we have a clue to what the blocks are. They are ingots of copper.\n\nThe explanation of 呂 as a drawing of the vertebrae is easier to understand if one looks only at the later, joined form. 呂 did come to be used for the backbone, in place of 膂, the word we meet in 膂力, the strength of the back. But this use of one character for the other is later than the drawing of the ingots.\n\nIn the language of music the twelve standard pitches are divided into two sets of six. Of the pair 律 and 呂, the latter names the six assigned to 陰.",
   "sources": [
     {
-      "title": "Shirakawa, 普及版 字通 — 呂",
+      "title": "字通 · 呂",
       "url": "https://kotobank.jp/word/%E5%91%82-149890#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
-      "note": "",
-      "accessed": "2026-11-07"
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "joyo": true,
   "frequency_rank": 508,
-  "editorial_status": "source-checked English supplement"
+  "editorial_status": "source-checked English supplement",
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

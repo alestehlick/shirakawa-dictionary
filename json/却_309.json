@@ -15,5 +15,29 @@
     "to discard",
     "to retreat"
   ],
-  "explanation": "却 is a compound of 去 and 卩. 卩 depicts a kneeling, bowing person. 去, in Shirakawa’s reading, originally means “to throw away”: in ancient ordeal-style trials conducted under the gods, the convicted loser (shown by 大) was cast off together with a ritual covenant vessel whose lid had been removed, because the prayers were found false. This same idea appears in 法, which shows the loser being thrown into water. Placing 卩 beside 去 gives the image of a person bowing before what is being cast off or driven away. From this scene comes the sense of 却: to reject, drive away, cut off, avoid, or refuse, and by extension to retreat."
+  "explanation": "To understand the kneeling figure, 卩, in 却, one has to look at what lies before it. 去 preserves part of the procedure by which a dispute was submitted to divine judgement. Each claim was bound up with the oath by which it had been affirmed.\n\nWhen judgement went against a man, the lid of the vessel containing the words of his oath was broken and the vessel was cast into the water. In 却 we see a person bowed before this act of rejection.\n\nThe decision and the movement of the person obliged to yield to it give the word its two directions. One can turn someone away, *shirizokeru*, or draw back oneself, *shirizoku*. In 棄却 it is still a claim that is dismissed.",
+  "sources": [
+    {
+      "title": "字通 · 却",
+      "url": "https://kotobank.jp/word/%E5%8D%B4-475954#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 去",
+      "url": "https://kotobank.jp/word/%E5%8E%BB-477522#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

@@ -14,5 +14,36 @@
     "to answer",
     "reply"
   ],
-  "explanation": "Shirakawa parses 答 as a phono-semantic graph with 合 as its phonetic core. In early usage, 合 itself bore the sense “to respond,” and bronze inscriptions even show it in phrases meaning “to respond to virtue.” The form of 合 depicts a lid set upon a ritual receptacle 口—a covenant vessel that held written prayers—evoking the precise fitting of lid and container, and by extension the idea of a response that matches what is asked. This phonetic value of 合 is shared by characters such as 荅 (tō). Over time, 答 became the established character for answering in the context of a question."
+  "explanation": "The lid in 合 is poised over the vessel that holds the words of a prayer or an oath. Each is made to fit the other. To fit and to answer were once written with this same 合.\n\nOn a bronze vessel we find 合 where the later expression is 答揚, to acknowledge and extol a favour received. Here the answer is the grateful recognition that a gift calls forth. In answering a question, it is what has been asked that determines what will count as a fitting reply.\n\nWhen 答 came to be written with 竹 above it, 合 remained entire beneath, giving the sound as well as the old sense of correspondence.",
+  "sources": [
+    {
+      "title": "字通 · 答",
+      "url": "https://kotobank.jp/word/%E7%AD%94-502116#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 答 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/21780216.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 合",
+      "url": "https://kotobank.jp/word/%E5%90%88-61351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

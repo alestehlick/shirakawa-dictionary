@@ -13,5 +13,36 @@
     "base",
     "sole"
   ],
-  "explanation": "底 is a phono-semantic character. The element 广 sketches the roof of a building, signaling a structure or dwelling. The phonetic 氐 not only supplies the sound but also evokes the action of planing or chipping a base flat with a handled blade, making an even surface. Together they depict the flattened ground at the foot of a building—the bottom or base upon which one settles and places a roof. From this image, the character naturally came to mean bottom and sole."
+  "explanation": "In 氐 a small knife with a handle is being drawn along the underside of something. A little is pared away until the lower edge is even. The distinction between the cutting and the surface left by the blade helps us read 底.\n\nUnder 广, the roof of a building, 氐 supplies the sound and the idea of levelling the base. 底 is the low, flat part on which the structure rests. Compare 低, where the same 氐 beside a person suggests a lowered posture.\n\nIn speaking of the bottom of a vessel one can mean the underside that rests on the ground or the deepest part of the interior. Both belong to 底. The latter sense is especially clear in 心の底, the depths of the heart.",
+  "sources": [
+    {
+      "title": "字通 · 底",
+      "url": "https://kotobank.jp/word/%E5%BA%95-99708#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 底 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/20239202.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 低",
+      "url": "https://kotobank.jp/word/%E4%BD%8E-573297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

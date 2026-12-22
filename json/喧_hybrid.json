@@ -1,0 +1,57 @@
+{
+  "id": "U+55A7",
+  "kanji": "喧",
+  "on_readings_romaji": [
+    "ken",
+    "kan"
+  ],
+  "kun_readings_romaji": [
+    "yakamashii"
+  ],
+  "meanings": [
+    "clamorous",
+    "noisy",
+    "loud"
+  ],
+  "explanation": "The Japanese word *koe*, 声, belongs as readily to the cry of a bird as to a human voice. Either can make a place 喧しい, *yakamashii*. An old expression for the clamour of birds is 鳥喧.\n\nIn 喧 the mouth, 口, stands beside 宣, which gives the sound. The same word could be written 諠 with 言, speech. A related word for crying out in prayer was written with two vessels for prayers set side by side. In that setting it is the loudness of the appeal that the word conveys.\n\nIn 喧騒 it is the general din one hears. In 喧嘩 the voices are raised in protest or dispute.",
+  "sources": [
+    {
+      "title": "字通 · 喧",
+      "url": "https://kotobank.jp/word/%E5%96%A7-491297#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 諠",
+      "url": "https://kotobank.jp/word/%E8%AB%A0-491313#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 喧嘩",
+      "url": "https://kotobank.jp/word/%E3%81%91%E3%82%93%E3%81%8B-1530817",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "note": "The discussion of raised voices in けんか."
+    },
+    {
+      "title": "字訓 · こゑ, p. 309",
+      "url": "https://mercuredesarts.com/2024/12/14/sounded_voice_voiced_sound-dead_aliving_aliving_death-kuwabara/",
+      "work": "字訓",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "note": "Quoted passage on the Japanese word for voice."
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
+}

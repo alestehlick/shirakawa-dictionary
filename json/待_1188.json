@@ -14,5 +14,36 @@
     "to prepare",
     "to treat"
   ],
-  "explanation": "A phono-semantic character: the left side 彳 suggests moving or proceeding—and by extension the passage of time—while the right side 寺 serves as the phonetic and also evokes the idea of holding or sustaining a condition. Together they express keeping oneself in a poised state as time goes by, hence “to wait” and “to await,” and by extension “to prepare (for)” and “to treat/receive” others. Shirakawa further notes that this graph appears to have differentiated from an earlier form written like 祉, which in oracle-bone inscriptions bore the value “shi” with the sense of “long,” and in bronze inscriptions the value “ku” with the sense “to go”; 待 then settled into the specialized notion of awaiting in readiness."
+  "explanation": "An inscription on one of the stone drums speaks of a fine bow awaiting the shot. The word ‘await’ is written 寺. A bronze inscription uses the same character where we should now write 持, ‘to hold.’ What the two uses have in common is the keeping of something in a given condition as time passes.\n\nIn 待 the sign of the road 彳 has been added and 寺 gives the sound. One holds oneself in readiness for what is to come. To wait for a guest may involve preparing for his arrival and seeing to his comfort when he comes. In 接待 what matters is the welcome the guest receives. 待遇 has the wider sense of the treatment one accords a person.",
+  "sources": [
+    {
+      "title": "字通 · 待",
+      "url": "https://kotobank.jp/word/%E5%BE%85-556236#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 待 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15580868.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 寺",
+      "url": "https://kotobank.jp/word/%E5%AF%BA-515287#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

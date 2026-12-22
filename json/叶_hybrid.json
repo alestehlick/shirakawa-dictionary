@@ -1,0 +1,48 @@
+{
+  "id": "U+53F6",
+  "kanji": "叶",
+  "on_readings_romaji": [
+    "kyou"
+  ],
+  "kun_readings_romaji": [
+    "kanau"
+  ],
+  "meanings": [
+    "to accord",
+    "to come true",
+    "to be in harmony"
+  ],
+  "explanation": "In the old writing 叶 the small square is a vessel containing the words of a prayer. The occasion seems to have been a consultation of the oracle. An event was said to accord with the oracle when it fulfilled what had been foretold.\n\n叶 is an early form of 協. In the fuller character the three 力 are ploughs brought together for work in common. The accord of people acting together and the agreement of an event with an oracle belong to the same family of meanings.\n\nThe force of *kanau* is particularly clear in 願いが叶う. What one had asked for in the wish and what has actually come about now coincide.",
+  "sources": [
+    {
+      "title": "字通 · 叶",
+      "url": "https://kotobank.jp/word/%E5%8F%B6-2785839#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 協",
+      "url": "https://kotobank.jp/word/%E5%8D%94-477607#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 合",
+      "url": "https://kotobank.jp/word/%E5%90%88-61351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
+}

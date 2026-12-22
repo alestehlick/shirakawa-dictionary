@@ -1,0 +1,52 @@
+{
+  "id": "U+5618",
+  "kanji": "嘘",
+  "on_readings_romaji": [
+    "kyo",
+    "ko"
+  ],
+  "kun_readings_romaji": [
+    "nageku",
+    "usobuku",
+    "uso"
+  ],
+  "meanings": [
+    "to sigh",
+    "to breathe out slowly",
+    "a lie in Japanese"
+  ],
+  "explanation": "The difference between 吹 and 嘘 can be felt in a single breath. Let the air out quickly and one blows, 吹. Let it escape slowly, as it does in a sigh of regret, and one has the older sense of 嘘.\n\n虚, written 虛 in the older 噓, gives the sound. A 虚 is the site of a settlement after the settlement itself has disappeared. Here, beside 口, the mouth, it suggests what little there is to hear. The breath has left the lips without quite taking shape as a word.\n\nIn Japanese 嘘 also writes *uso*, a lie. The sigh in the older use need carry no suggestion of deceit.",
+  "sources": [
+    {
+      "title": "字通 · 噓（嘘）",
+      "url": "https://kotobank.jp/word/%E3%81%8D%E3%82%88%E3%81%93%E3%81%AA%E3%81%92%E3%81%8F%E3%81%86%E3%81%9D%E3%81%B6%E3%81%8F%E3%81%86%E3%81%9D-2785818#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank",
+      "note": "Listed under キョ・コ・なげく・うそぶく・うそ, 15 strokes."
+    },
+    {
+      "title": "字通 · 吹",
+      "url": "https://kotobank.jp/word/%E5%90%B9-539443#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 虚",
+      "url": "https://kotobank.jp/word/%E8%99%9A-442312#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "variant",
+    "date": "2026-12-22"
+  }
+}

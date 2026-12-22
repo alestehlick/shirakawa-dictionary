@@ -19,5 +19,36 @@
     "pole",
     "to go to the limit"
   ],
-  "explanation": "A phono-semantic character, 極 takes its sound from 亟, which points to the on readings kyoku and goku. Shirakawa sees 亟 as formed from elements suggesting a narrow gap with a person forced in, a covenant vessel (sai) set in front bearing a curse text, and a hand pressing from behind—together depicting a method of shutting someone in for punishment. Pushed to its utmost, that punishment becomes 殛, execution; 亟 is the original graph of 殛. 極 names the site of such execution, a dead-end terminus, and from this idea of reaching the farthest point it came to mean to carry something to the limit (kiwameru), to reach an extreme (kiwamaru), the height or apex (kiwami), and by extension the ultimate or finest grade, as in gokujo."
+  "explanation": "In 亟 the two horizontal strokes leave just enough room for a human figure between them. In front of the prisoner stands a vessel containing a written curse. From behind, a hand presses the prisoner forward. There is nowhere left to move. This was a punishment that could end in death.\n\nThe name of the place where the sentence was carried out was written 極, with 木 beside 亟. The latter gives the sound and preserves the idea of driving someone to the last possible point. Thus 極まる is to reach the limit, 極める to pursue something to its furthest extent, and 極めて to an extreme degree.\n\nThere is a remarkable double aspect to the 北極, the northern pole. It marks the northern extremity, yet in the sky it is the fixed centre about which the stars appear to turn. 極 can designate a centre as well as an extreme. Its use for the ridgepole, the highest timber in a roof, is later.",
+  "sources": [
+    {
+      "title": "字通 · 極",
+      "url": "https://kotobank.jp/word/%E6%A5%B5-53196#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 極 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9509696.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 亟",
+      "url": "https://kotobank.jp/word/%E4%BA%9F-2785961#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

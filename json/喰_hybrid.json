@@ -1,0 +1,37 @@
+{
+  "id": "U+55B0",
+  "kanji": "喰",
+  "on_readings_romaji": [],
+  "kun_readings_romaji": [
+    "kuu"
+  ],
+  "meanings": [
+    "to eat",
+    "comparison with 食"
+  ],
+  "explanation": "In the Japanese verb 喰う, *kū*, the whole of 食 is still visible beside the mouth, 口. It is worth looking closely at 食 on its own. What the early drawing shows is the vessel in which the food was served, with its lid in place.\n\n食 can name the contents of that vessel, the meal itself, or the act of eating it. In the two spellings 食う and 喰う it is the last that we hear. The two parts of 喰 bring the mouth of the eater and the dish of food side by side.",
+  "sources": [
+    {
+      "title": "字通 · 食 (comparison)",
+      "url": "https://kotobank.jp/word/%E9%A3%9F-161022#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 口 (comparison)",
+      "url": "https://kotobank.jp/word/%E5%8F%A3-55470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "The comparison follows the articles on 食 and 口. No independent account of the origin of 喰 was verified. The reading belongs to the Japanese verb 喰う.",
+  "review_2026_12_22": {
+    "decision": "added",
+    "evidence": "comparison only",
+    "date": "2026-12-22"
+  }
+}

@@ -16,5 +16,44 @@
     "eyeball",
     "pupil"
   ],
-  "explanation": "眼 is a phono-semantic compound: the left side 目 shows the eye, while 艮 serves as the sound indicator for gan/gen and also carries an image Shirakawa links to ritual power. He illustrates this with the related graph 限, which depicts setting up an apotropaic eye before the gods’ ladder to heaven as a ward, a scene that makes intruders recoil and turn back. From this ritual backdrop, 眼 denotes the eye endowed with such potent, spellbinding force. In usage, manako names the central part of the eye, seen as the source of penetrating vision and the basis for expressions like ganriki or ganryoku, the power of sight."
+  "explanation": "目 is a drawing of the eye. What distinguishes 眼 is the power once attributed to the gaze. In 艮 an eye has been set up to bar the approach to a sacred place. Anyone who ventured too near was exposed to the harm its gaze could inflict and turned back in fear.\n\nCompare 限, where the eye guards the sacred stairway, marking the limit beyond which one must not go. In 眼 the same 艮 gives the sound, and the addition of 目 singles out the formidable eye itself.\n\nIn ordinary use 眼 is the eye as the seat of sight. The word can also pick out the point on which everything depends, the main consideration in 主眼.",
+  "sources": [
+    {
+      "title": "字通 · 眼",
+      "url": "https://kotobank.jp/word/%E7%9C%BC-141030#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 眼 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/8619012.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 艮",
+      "url": "https://kotobank.jp/word/%E8%89%AE-505794#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 限",
+      "url": "https://kotobank.jp/word/%E9%99%90-491351#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

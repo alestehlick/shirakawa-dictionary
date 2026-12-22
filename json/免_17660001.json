@@ -2,18 +2,48 @@
   "id": "U+514D",
   "kanji": "免",
   "kun_readings_romaji": [
+    "nugu",
     "manugareru",
-    "manukareru"
+    "manukareru",
+    "yurusu",
+    "umu"
   ],
   "on_readings_romaji": [
-    "men"
+    "men",
+    "ben",
+    "fu",
+    "bun"
   ],
   "category": "",
   "meanings": [
-    "to avoid",
+    "to take off",
+    "to escape",
     "to be exempt",
     "to excuse",
-    "exemption"
+    "to give birth"
   ],
-  "explanation": "This character began as a pictograph of removing a helmet. Early forms show the headgear being lifted off—a gesture of formal respect when troops greeted each other in formation. From that concrete act of taking something off grew the senses of being freed from it: to escape, be spared, or be exempt, and by extension to excuse or grant permission. Though ancient writings preserve two graphic lineages of the form, both point back to the same image of a helmet being taken away."
+  "explanation": "In one of the old forms of 免 a man takes off his helmet. An early account describes the men to the left and right taking off their helmets as they step down. The same word was used of taking off a cap.\n\nOnce the head is free of what covered it, the sense of removal passes readily into that of release. One may be relieved of a duty or spared a penalty. From the side of the person with authority to lift the obligation, 免 means to excuse or exempt someone.\n\nAnother figure, very like the first, shows a woman with her thighs parted as the child is born. This too came to be written 免. The two drawings had grown so much alike that a single character served for both. The addition of 女 in 娩 distinguishes the word for giving birth.",
+  "sources": [
+    {
+      "title": "字通 · 免",
+      "url": "https://kotobank.jp/word/%E5%85%8D-644470#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 免 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/26244490.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

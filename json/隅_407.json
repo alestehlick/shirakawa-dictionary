@@ -2,7 +2,8 @@
   "id": "U+9685",
   "kanji": "隅",
   "kun_readings_romaji": [
-    "sumi"
+    "sumi",
+    "kuma"
   ],
   "on_readings_romaji": [
     "guu"
@@ -15,5 +16,36 @@
     "angle",
     "edge"
   ],
-  "explanation": "隅 is a phono-semantic character. The right component 禺 supplies the sound and depicts a crouching animal-like figure with an enlarged head—an uncanny image akin to clay or wooden effigies that inspired awe and fear. The left component 阝 (from 阜) is understood as the divine ladder by which gods descend and ascend. Placing the numinous figure of 禺 on this sacred ladder marks a spot set apart and not to be approached. From this sense of a sanctified, withdrawn place arose the meanings of a corner or nook—hidden recesses where paths or rivers turn in—and, by extension, angles and edges."
+  "explanation": "Where the slopes of a mountain fold in upon one another they form a recess. Such a place, withdrawn from the paths of men, was thought to be a favourite haunt of spirits. It is a 隅, in Japanese *kuma*.\n\nThe left side, 阝, is 阜, the ladder by which the gods ascended and descended. Beside it crouches the strange, motionless animal drawn in 禺. Its presence at the foot of the ladder marks a place one should be slow to approach. 禺 also gives the sound.\n\nThe ground need only turn in upon itself to form such a recess. The word can be used of the angle where two sides meet, the corner of a room, or a place a little apart at the edge of things.",
+  "sources": [
+    {
+      "title": "字通 · 隅",
+      "url": "https://kotobank.jp/word/%E9%9A%85-482280#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 隅 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/9764397.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 禺",
+      "url": "https://kotobank.jp/word/%E7%A6%BA-2786069#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

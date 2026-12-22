@@ -6,7 +6,9 @@
     "shirusu"
   ],
   "on_readings_romaji": [
-    "shiki"
+    "shiki",
+    "shoku",
+    "shi"
   ],
   "category": "",
   "meanings": [
@@ -16,5 +18,28 @@
     "to mark",
     "sign"
   ],
-  "explanation": "In its original form 識 combines the speech element with a right-hand component depicting a halberd adorned with an attached emblem—a decorated weapon used as a standard or marker. That ornament was likely red silk, a nuance that links this component to related graphs such as 熾, evoking blazing brilliance, and 幟, a banner fixed to a pole. The right element thus both provides the sound and conjures the idea of a conspicuous sign. From the notion that one can distinguish and identify things by such a mark, the character’s meaning extends from “sign; to mark” to “to know, to recognize,” and by further development to “knowledge” (知識) and “discernment, sound judgment” (見識)."
+  "explanation": "In 戠 a red ornament endowed with the power of a charm is fastened to the shaft of a halberd 戈. The weapon so adorned serves as a distinguishing mark. Much the same purpose was served by the pattern woven into a banner. The same 戠 gives the sound in 識 and in 織, to weave.\n\nA mark has a double use. One puts it on a thing to distinguish it from others. On seeing it again one knows the thing by its mark. With 言 at the left, 識 can express both the marking of a thing and its recognition.\n\nIn the inscriptions on bronzes the characters that stand out in relief are called 識. In speaking of a person, the word can mean to know him on sight, to be acquainted with him. The power of distinguishing one thing from another is at the heart of the wider sense of knowledge and discernment.",
+  "sources": [
+    {
+      "title": "字通 · 識",
+      "url": "https://kotobank.jp/word/%E8%AD%98-72541#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 識 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/12585226.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

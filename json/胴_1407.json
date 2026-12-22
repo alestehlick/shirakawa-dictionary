@@ -12,5 +12,36 @@
     "central hollow part",
     "body (of an instrument or vehicle)"
   ],
-  "explanation": "Shirakawa sees 胴 as a phono-semantic character. The phonetic element 同 originally depicted a tubular wine vessel and thus suggested the idea of something shaped like a tube. Combined with the flesh radical 月, which marks a bodily part, the graph points to the body’s central cylinder—the torso (胴体). From this core sense it broadened to name the central, hollow section of things: the shell of a drum, the body of a shamisen or koto, and by extension the hull of a ship or the fuselage of an aircraft."
+  "explanation": "同, which gives the sound of 胴, was originally a cylindrical vessel for wine. The shape of the vessel is still suggested by 筒, a tube. In 胴 the 月 at the left is 肉, flesh, and the rounded form belongs to the human body.\n\nThe 胴 is the trunk, especially the full part about the belly. In a stringed instrument, too, the body over which the strings are stretched is called the 胴.",
+  "sources": [
+    {
+      "title": "字通 · 胴",
+      "url": "https://kotobank.jp/word/%E8%83%B4-579417#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 胴 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/21991395.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 同",
+      "url": "https://kotobank.jp/word/%E5%90%8C-579416#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

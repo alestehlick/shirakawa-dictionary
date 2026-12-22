@@ -17,5 +17,37 @@
     "to arrange",
     "enumeration"
   ],
-  "explanation": "This character is built by combining the graph for a net, 网, with 維. In oracle-bone and bronze forms, the net is shown cast over a bird, and with the later addition of the silk radical 糸 the graph comes to depict both casting a net and securing what is caught. From this it means “net” and “to net.” Because the mesh evokes fine, translucent textiles, the word broadened to denote thin silk, patterned silk, and crepe. By analogy with laying out a mesh, it also came to mean arranging or lining things up, as in 羅列. Related characters inherit the same image: 邏 for patrolling—moving around like the interlinking mesh—and 罹 for being ensnared and thus afflicted."
+  "explanation": "An oracle form shows a bird under a net. In the later 羅 the net, 罒, still stretches overhead. Below it one can pick out the bird, 隹, and the thread, 糸, that holds it fast. Together these two make 維, to tether.\n\nAn old poem speaks of taking birds with a 畢 and with a 羅. The first was a hand net on a shaft. The second was stretched out over a wide space, so that many birds could be caught at once. Hence 網羅, to take in the whole range of something at a sweep.\n\nLook instead at the open spaces between the threads. It was the likeness of this fine mesh to the weave of a delicate silk that gave 羅 its other familiar sense, gauze.",
+  "sources": [
+    {
+      "title": "字通 · 羅",
+      "url": "https://kotobank.jp/word/%E7%BE%85-146657#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 維",
+      "url": "https://kotobank.jp/word/%E7%B6%AD-429932#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 置",
+      "url": "https://kotobank.jp/word/%E7%BD%AE-39859#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

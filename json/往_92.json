@@ -14,5 +14,36 @@
     "to proceed",
     "past"
   ],
-  "explanation": "In bronze inscriptions, 往 is a picto‑phonetic graph: on the left is 彳, the sign of walking, and on the right a component formed by placing the footprint sign 之 atop 王, the head of the ceremonial broadax that symbolized royal authority. Before departing on the king’s command, one would ritually set one’s feet upon this sacred axe to take on its numinous power; accordingly that right-hand element itself conveyed “to go” and also served as the phonetic. Combined with 彳, it yields the meaning “to go, to set out.” This idea of going was later extended to time, giving the sense “the past.”"
+  "explanation": "Before setting out on the king’s business a man placed his foot upon a sacred axe. Its power was to pass into him and give him the strength to make the journey. In the old figure 㞷 the foot is immediately above 王, the head of the axe that was the emblem of the king’s authority.\n\nThe figure of the rite could itself be read ‘to go.’ In 往 it gives the sound and is joined by 彳, part of the figure of a road. The direction of the journey is clearest in 往来. From where one stands, 往 is the going away and 来 the coming back.\n\nOf time, too, one speaks of what has gone by. 往事 are the events of the past.",
+  "sources": [
+    {
+      "title": "字通 · 往",
+      "url": "https://kotobank.jp/word/%E5%BE%80-448696#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 往 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/5702839.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 王",
+      "url": "https://kotobank.jp/word/%E7%8E%8B-448674#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

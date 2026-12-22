@@ -4,33 +4,50 @@
   "on_readings_romaji": [],
   "kun_readings_romaji": [],
   "meanings": [
-    "石 and 各 (component study)"
+    "石 and 各",
+    "硌硌 in the Mawangdui Laozi",
+    "component study"
   ],
-  "explanation": "The two sides of 硌 are easier to distinguish beside the very similar 珞. On the left of 硌 is 石, a stone. On the left of 珞 is 玉, jade. The two characters have 各 in common.\n\nIn 珞 the right side gives the sound *raku*, as it does in 洛 and 絡. A 瓔珞 is a jewelled ornament, while the doubled word 珞珞 can describe a place strewn with small stones. These are uses of 珞. The resemblance of the two forms leaves the particular history of 硌 open.",
+  "explanation": "Read the two halves of the line together, 禄禄若玉　硌硌若石. The first ends in 玉, jade. In the second, 石 has appeared twice before we reach the final word, stone. It is the left side of each 硌.\n\nA small change on the left gives a particularly instructive comparison. In 珞 one finds jade, 玉, in the form 王 that it takes on the left of a character. 各 gives 珞 the sound *raku*. A single 珞 can name a jewelled ornament, yet the doubled word 珞珞 describes a place thick with little stones.\n\nThe two writings are close enough to illuminate the play of jade and stone in the line. The gloss for 珞珞 belongs to that spelling. It leaves open the precise quality of stone evoked by 硌硌.",
   "sources": [
     {
       "title": "字通 · 石 (comparison)",
       "url": "https://kotobank.jp/word/%E7%9F%B3-11420#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
-      "publisher": "Heibonsha / Kotobank",
-      "note": "Comparison of forms only. No separate article by Shirakawa on 硌 could be verified."
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
     },
     {
       "title": "字通 · 各 (comparison)",
       "url": "https://kotobank.jp/word/%E5%90%84-453793#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     },
     {
       "title": "字通 · 珞 (comparison)",
-      "url": "https://kotobank.jp/word/%E7%8F%9E-2791017",
+      "url": "https://kotobank.jp/word/%E7%8F%9E-2791017#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 珞珞",
+      "url": "https://kotobank.jp/word/%E7%8F%9E%E7%8F%9E-2871046",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "note": "The repeated word written with 玉."
+    },
+    {
+      "title": "字通 · 玉 (comparison)",
+      "url": "https://kotobank.jp/word/%E7%8E%89-53197#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     }
   ],
@@ -40,5 +57,11 @@
     "order": 434,
     "decision": "created",
     "evidence": "comparison only"
+  },
+  "source_intro": "The illustration is from the Japanese reading text of the Mawangdui Laozi, chapter 39 in the received numbering. The lexical evidence concerns 石, 各, 珞 and 珞珞. An independent article on 硌 could not be verified.",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "comparison only",
+    "date": "2026-12-22"
   }
 }

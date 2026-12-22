@@ -20,7 +20,7 @@
       "url": "https://kotobank.jp/word/%E5%AE%B9-652695#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     },
     {
@@ -28,8 +28,31 @@
       "url": "https://gaus.livedoor.biz/archives/27149592.html",
       "work": "常用字解",
       "author": "白川静",
-      "accessed": "2026-12-16",
-      "scope": "Only the quotation explicitly attributed to 白川静."
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 谷",
+      "url": "https://kotobank.jp/word/%E8%B0%B7-93905#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 浴",
+      "url": "https://kotobank.jp/word/%E6%B5%B4-653669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 欲",
+      "url": "https://kotobank.jp/word/%E6%AC%B2-653651#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "editorial_revision": {
@@ -43,5 +66,11 @@
     "order": 590,
     "decision": "revised",
     "evidence": "headword"
+  },
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "retained",
+    "evidence": "headword",
+    "date": "2026-12-22"
   }
 }

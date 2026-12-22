@@ -39,3 +39,9 @@ On 2026-12-15 all 200 hybrid entries were audited against the first 400 and the 
 The 81 chapters contain 779 distinct characters. The supplement accounts for the 124 absent from the earlier index. Chapter numbers follow the received numbering and appear in the order of this study reading. The study text draws on both silk witnesses.
 
 The dictionary articles use 字通, with selected passages from 字統, 字訓 and 常用字解. The notes on 兕朘嚘潚銼恍甾纆渢 identify the expressions, passages or related forms on which their explanations rest. Seven of these notes leave the independent reading blank. In the other two the reading applies within an expression. Witness comparisons and editorial decisions about the study text are given separately in the reader. See editorial/mawangdui-reading-2026.json for the linked sources.
+
+## Review of 73 characters, 22 December 2026
+
+The review covers 64 rewritten explanations, seven additions and two retained explanations (仲 and 容). The separate page labelled 免. remains available under its original address. Its readings and gloss now concern childbirth. Both histories appear under 免.
+
+The direct articles include 噓 for 嘘 and the variant of 譁 for 嘩. The explanations for 喰, 硌 and 炅 are comparisons. Their source notes distinguish the articles actually consulted from the examples in Japanese and in the Mawangdui reading text. Source links and editorial decisions are recorded in editorial/review-2026-12-22.json.

@@ -14,5 +14,36 @@
     "to bestow",
     "give alms"
   ],
-  "explanation": "Shirakawa treats 貸 as a phono-semantic character, with 代 functioning as the sound element that signals the on reading tai. Early lexica gloss it as acts of bestowal—giving alms or granting aid—akin to the senses of 施 and 予, and this older value is preserved in compounds such as 貸救 and 貸施. Over time the usage shifted from charitable giving to the transactional realm, yielding the familiar sense of lending seen in terms like 貸借, 貸与, and 賃貸; the everyday kun reading kasu reflects this later development."
+  "explanation": "The old explanations of 貸 speak simply of giving something to a person in need. The shells, 貝, stand for the wealth one can draw on. 代 gives the sound and has its familiar sense of taking someone’s place. One does on his behalf what he cannot do for himself.\n\nThe gift might be outright. In the more particular use that has become familiar, what one gives is the use of something for a time. To let another person have it on these terms is to lend it, 貸す, *kasu*.",
+  "sources": [
+    {
+      "title": "字通 · 貸",
+      "url": "https://kotobank.jp/word/%E8%B2%B8-556248#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 貸 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15800532.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 代",
+      "url": "https://kotobank.jp/word/%E4%BB%A3-81136#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

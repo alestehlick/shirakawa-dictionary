@@ -14,5 +14,29 @@
     "distant",
     "long-lasting"
   ],
-  "explanation": "悠 is a phono-semantic character with 攸 as its phonetic. In ancient form, 攸 shows water being poured to wash a person’s back—a scene of ritual purification—so it carries the sense of cleansing. With the heart/mind element, the character comes to express the condition after such ablutions: a spirit calmed, loosened, and unhurried. From this it naturally yields meanings like gentle, tranquil, and leisurely, and by extension the ideas of distance and long duration, as in 悠遠 (remote) and 悠久 (enduring). A further nuance of sustained contemplation, seen in expressions like 悠思, also fostered associations with grieving; the Shuowen even glosses it with 憂, “to grieve.”"
+  "explanation": "In 攸 the water is being poured down a person’s back. It is the washing of the body in a rite of purification, *misogi*. In 悠 the rite is already over. With 心 beneath 攸, what the character gives us is the feeling of the person who has come out of the water, refreshed and at ease. 攸 also supplies the sound.\n\nIn 悠々 the word is doubled. There is time to spare, no occasion to hurry. The same amplitude belongs to a stretch of time whose end one cannot see, 悠久, and to a distance that reaches far beyond us, 悠遠.",
+  "sources": [
+    {
+      "title": "字通 · 悠",
+      "url": "https://kotobank.jp/word/%E6%82%A0-650181#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 攸",
+      "url": "https://kotobank.jp/word/%E6%94%B8-2790815#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

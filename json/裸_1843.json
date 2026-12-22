@@ -14,5 +14,29 @@
     "bare",
     "nudity"
   ],
-  "explanation": "Shirakawa explains 裸 as a phono-semantic character: the left element 衣 points to clothing and its removal, while the right element 果 serves as the phonetic, giving the sound ra. The graph 倮 (“person” + 果) already expressed human nakedness; by replacing the person with 衣, 裸 highlights the condition of the body after clothes have been taken off. Ancient glosses describe concrete actions such as “stripping to the waist” or “baring a shoulder,” capturing the sense of a body laid bare once garments are removed."
+  "explanation": "One can be 裸 by baring a shoulder. The old verb *katanugu* describes slipping the garment off it, and the 衣 at the left of the character, written 衤, brings just such an act of undressing to mind. The skin that was covered is now in full view.\n\nThe sound element appears to have been shortened to 果 in this writing. The word belongs close to 露 in the sense of exposing something to view. What matters in both is the absence of an outer covering. Even an animal whose hair was too short to conceal its skin could be counted among the 裸獣. In 裸足 it is the feet that are bare.",
+  "sources": [
+    {
+      "title": "字通 · 裸",
+      "url": "https://kotobank.jp/word/%E8%A3%B8-601669#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 果",
+      "url": "https://kotobank.jp/word/%E6%9E%9C-456261#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

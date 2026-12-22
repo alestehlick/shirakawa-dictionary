@@ -17,5 +17,36 @@
     "to conceal",
     "to save"
   ],
-  "explanation": "Originally written 藏, this character is phono-semantic: 臧 supplies the sound. Shirakawa understands 臧 as built from 臣, a person serving the gods, and 戕, a ritual pike used in purification, lending an auspicious sense of “all right, proper” along with the reading. The 艸 “grass” in 藏 conjures the image of a person or goods hidden among grasses, which underlies its oldest literary use “to conceal.” From that image it naturally broadened to “to save up” and, by extension, “storehouse.”"
+  "explanation": "An old explanation of 葬, to bury, turns on the meaning of 蔵, to hide. What has been laid in the earth is withdrawn from the eyes of the living.\n\nA thing put away may be something one intends to keep. 蔵 is thus used of laying up provisions or preserving a treasure, and the place where such things are kept is itself a 蔵, in Japanese a *kura*.\n\nIn the older writing 藏 the lower part 臧 gives the sound. With 艹 above it one might imagine a man concealed in the grass. The word for hiding is older than the surviving forms of 藏, however, and the reason for adding the grass is uncertain.",
+  "sources": [
+    {
+      "title": "字通 · 蔵",
+      "url": "https://kotobank.jp/word/%E8%94%B5-485321#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 蔵 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/15264508.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 臧",
+      "url": "https://kotobank.jp/word/%E8%87%A7-2788639#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

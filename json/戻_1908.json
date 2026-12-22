@@ -3,7 +3,8 @@
   "kanji": "戻",
   "kun_readings_romaji": [
     "modoru",
-    "modosu"
+    "modosu",
+    "motoru"
   ],
   "on_readings_romaji": [
     "rei"
@@ -11,18 +12,18 @@
   "category": "",
   "meanings": [
     "to return",
-    "to go back",
     "to put back",
-    "to send back"
+    "to transgress",
+    "to arrive"
   ],
-  "explanation": "In 戾 a dog lies beneath the entrance. A dog was buried there as a sacrifice to keep harmful spirits from passing the threshold. Crossing a place protected by such a rite was a serious transgression. 戾 could therefore write the act of going against a prohibition or incurring a grave fault.\n\nOld texts could also use it for arriving at a place. Japanese has the now-familiar pair ‘return’ (*modoru*) and ‘put back’ (*modosu*), both written 戻.",
+  "explanation": "In the older 戾 the stroke that distinguishes 犬 from 大 is still there. A dog lies beneath 戶, the entrance to the house. At Shang sites sacrificial victims have been found buried under thresholds, the very places where a harmful spirit might gain entry.\n\nThe rite set a prohibition on passage. To violate it was to commit a grave offence. This is the force of 戻る when read *motoru*, to transgress or go against what is right. The threshold may also help explain an apparently remote use of the word. It is the point one reaches and at which one comes to a halt. Old poems use 戾 of arriving, even of a bird in flight reaching the sky.\n\nThe familiar Japanese *modoru*, to return, and *modosu*, to put back, form a pair of their own.",
   "sources": [
     {
       "title": "字通 · 戻",
       "url": "https://kotobank.jp/word/%E6%88%BB-660816#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
       "work": "普及版 字通",
       "author": "白川静",
-      "accessed": "2026-12-16",
+      "accessed": "2026-12-22",
       "publisher": "Heibonsha / Kotobank"
     },
     {
@@ -30,8 +31,15 @@
       "url": "https://gaus.livedoor.biz/archives/28540203.html",
       "work": "常用字解",
       "author": "白川静",
-      "accessed": "2026-12-16",
-      "scope": "Only the quotation explicitly attributed to 白川静."
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 犬",
+      "url": "https://kotobank.jp/word/%E7%8A%AC-435259#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
     }
   ],
   "editorial_revision": {
@@ -46,5 +54,11 @@
     "order": 455,
     "decision": "retained",
     "evidence": "headword"
+  },
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
   }
 }

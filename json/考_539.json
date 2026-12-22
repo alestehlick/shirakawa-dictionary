@@ -14,5 +14,44 @@
     "examine",
     "deceased father"
   ],
-  "explanation": "Shirakawa analyzes 考 as a phono-semantic graph. Its core shape matches the upper part of 老, picturing the long hair of an elderly person seen in profile; to this a phonetic element supplying the sound kō was added. In its earliest sense the character named the deceased father, paired with 妣 for the deceased mother; the binome 考妣 thus evokes parents who have passed away and, by association, the deep despondency of mourning. The familiar verbal senses—‘to think,’ ‘to compare,’ and ‘to examine’—developed later, following the kō reading and aligning with the sense of 校, and they came to dominate everyday usage."
+  "explanation": "The bent figure with long hair at the top of 考 is an old man seen in profile. It is the upper part of 老. Below it stands 丂, which gives the sound. The old books explain 考 by 老 and 老 by 考.\n\nIn the language of the ancestral rites there was a distinction between the father one addressed in life and the father to whom one made an offering after his death. In life he was 父. In the dedication on a bronze vessel he is 考, often 文考, ‘my honoured father.’\n\nThe word for examining a matter was also written 校. To examine is to set things beside one another and consider how far they agree. It is through the common sound of the two characters that 考 came to write this word and acquired its familiar sense of thinking something over.",
+  "sources": [
+    {
+      "title": "字通 · 考",
+      "url": "https://kotobank.jp/word/%E8%80%83-493742#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 考 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10852890.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "字通 · 老",
+      "url": "https://kotobank.jp/word/%E8%80%81-662427#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "字通 · 校",
+      "url": "https://kotobank.jp/word/%E6%A0%A1-493763#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }

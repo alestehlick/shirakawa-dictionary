@@ -16,7 +16,31 @@
     "to face",
     "to head toward",
     "direction",
-    "opposite side"
+    "opposite side",
+    "window"
   ],
-  "explanation": "Shirakawa reads 向 as a graph built from a window-like frame and the square 口, which here represents sai, the sacred container for covenantal writings offered to the gods. In the loess regions of northern China, semi-subterranean dwellings often had a single window, and the shaft of light entering that opening was felt as the advent of a deity. People placed offerings at the window to greet and worship the divine presence. Thus, the original sense of 向 is the window as a place of welcoming and veneration. Only later was the character used for 嚮, extending to meanings such as to face, to turn toward, and by association, ahead or what lies before one."
+  "explanation": "In the old dwellings dug into the loess of northern China, rooms opened off a central court sunk below the level of the ground. A room might have only one window. The light that entered by it was received as the visit of a god.\n\nThe outer strokes of 向 draw the window. Inside the opening is 口, the vessel containing the prayer set there to welcome the god. The window at which the worship took place was itself called a 向.\n\nThe act of turning towards the window was written 嚮. The two writings came to be used for one another, and 向 took on the sense of facing something, then of setting out in its direction.",
+  "sources": [
+    {
+      "title": "字通 · 向",
+      "url": "https://kotobank.jp/word/%E5%90%91-477599#E6.99.AE.E5.8F.8A.E7.89.88.20.E5.AD.97.E9.80.9A",
+      "work": "普及版 字通",
+      "author": "白川静",
+      "accessed": "2026-12-22",
+      "publisher": "Heibonsha / Kotobank"
+    },
+    {
+      "title": "常用字解 · 向 (opening quotation)",
+      "url": "https://gaus.livedoor.biz/archives/10823079.html",
+      "work": "常用字解",
+      "author": "白川静",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "source_intro": "",
+  "review_2026_12_22": {
+    "decision": "revised",
+    "evidence": "headword",
+    "date": "2026-12-22"
+  }
 }
